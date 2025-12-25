@@ -1,0 +1,167 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 14,
+                            "durationMicroseconds": 59,
+                            "functionName": "buttons",
+                            "line": 21,
+                            "message": "Cannot access value for name Dialog"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 28,
+                            "durationMicroseconds": 1142,
+                            "functionName": "onCompleted",
+                            "line": 27,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 0,
+                            "functionName": "modeValue",
+                            "line": 53,
+                            "message": "Could not find property \"modeValue\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 0,
+                            "functionName": "modeValue",
+                            "line": 58,
+                            "message": "Could not find property \"modeValue\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 0,
+                            "functionName": "modeValue",
+                            "line": 63,
+                            "message": "Could not find property \"modeValue\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 0,
+                            "functionName": "modeValue",
+                            "line": 68,
+                            "message": "Could not find property \"modeValue\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 0,
+                            "functionName": "modeValue",
+                            "line": 73,
+                            "message": "Could not find property \"modeValue\"."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 18,
+                            "durationMicroseconds": 2906,
+                            "functionName": "spacing",
+                            "line": 78,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "checked",
+                            "line": 85,
+                            "message": "Could not find property \"checked\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 28,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 110,
+                            "message": "Could not find signal \"clicked\"."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 77,
+                            "functionName": "radius",
+                            "line": 88,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 429,
+                            "functionName": "color",
+                            "line": 89,
+                            "message": "Cannot access value for name pressed"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 143,
+                            "functionName": "text",
+                            "line": 97,
+                            "message": "Cannot access value for name modeName"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 600,
+                            "functionName": "color",
+                            "line": 98,
+                            "message": "Cannot access value for name pressed"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 76,
+                            "functionName": "width",
+                            "line": 102,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 96,
+                            "functionName": "text",
+                            "line": 103,
+                            "message": "Cannot access value for name help"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 92,
+                            "functionName": "wrapMode",
+                            "line": 104,
+                            "message": "Cannot access value for name Label"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 19,
+                            "functionName": "color",
+                            "line": 106,
+                            "message": "Cannot access value for name modeNameLabel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 49,
+                            "functionName": "pointSize",
+                            "line": 105,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "/qgc/src/QmlControls/AltModeDialog.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Controls(QGroundControlControlsModule)"
+        }
+    ]
+}

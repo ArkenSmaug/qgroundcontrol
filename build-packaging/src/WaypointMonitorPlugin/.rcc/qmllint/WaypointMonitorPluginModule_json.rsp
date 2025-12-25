@@ -1,0 +1,16 @@
+--bare
+-I
+/qgc/build-packaging/qml
+-I
+/qgc/build-packaging/qml
+-I
+/qt/6.10.1/gcc_64/qml
+--resource
+/qgc/build-packaging/src/WaypointMonitorPlugin/.qt/rcc/qmake_QGroundControl_WaypointMonitorPlugin.qrc
+--resource
+/qgc/build-packaging/src/WaypointMonitorPlugin/.qt/rcc/WaypointMonitorPluginModule_raw_qml_0.qrc
+/qgc/src/WaypointMonitorPlugin/WaypointMonitor.qml
+/qgc/src/WaypointMonitorPlugin/WaypointViolationWarning.qml
+/qgc/src/WaypointMonitorPlugin/WaypointViolationOverlay.qml
+--json
+/qgc/build-packaging/WaypointMonitorPluginModule_qmllint.json

@@ -1,0 +1,15 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The download step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+method=git
+command=/usr/local/bin/cmake;-P;/qgc/build-packaging/_deps/sdl3-subbuild/sdl3-populate-prefix/tmp/sdl3-populate-gitclone.cmake
+source_dir=/qgc/build-packaging/cpm_modules/sdl3/95f24d82c7ab00e0bb7614663367fd264365dc99
+work_dir=/qgc/build-packaging/cpm_modules/sdl3
+repository=https://github.com/libsdl-org/SDL.git
+remote=origin
+init_submodules=TRUE
+recurse_submodules=--recursive
+submodules=
+CMP0097=NEW
+

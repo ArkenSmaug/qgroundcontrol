@@ -1,0 +1,5 @@
+--resource
+/qgc/build-packaging/src/.qt/rcc/qmake_QGroundControl.qrc
+--resource
+/qgc/build-packaging/src/.qt/rcc/QGroundControlModule_raw_qml_0.qrc
+/qml/QGroundControl/MainWindow.qml

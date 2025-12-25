@@ -1,0 +1,143 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 17,
+                            "durationMicroseconds": 2296,
+                            "functionName": "spacing",
+                            "line": 21,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 152,
+                            "functionName": "activeVehicle",
+                            "line": 33,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 103,
+                            "functionName": "parametersReady",
+                            "line": 34,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 31,
+                            "durationMicroseconds": 70,
+                            "functionName": "_loadPages",
+                            "line": 36,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 31,
+                            "functionName": "visible",
+                            "line": 40,
+                            "message": "Cannot access value for name waitForParameters"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 27,
+                            "functionName": "sourceComponent",
+                            "line": 46,
+                            "message": "Cannot access value for name _loadPages"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 38,
+                            "durationMicroseconds": 45,
+                            "functionName": "pageProperties",
+                            "line": 48,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 47,
+                            "functionName": "alignment",
+                            "line": 45,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 108,
+                            "functionName": "color",
+                            "line": 55,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 11,
+                            "functionName": "visible",
+                            "line": 56,
+                            "message": "Cannot access value for name expanded"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 59,
+                            "functionName": "preferredWidth",
+                            "line": 53,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 13,
+                            "functionName": "visible",
+                            "line": 63,
+                            "message": "Cannot access value for name expanded"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 22,
+                            "functionName": "sourceComponent",
+                            "line": 64,
+                            "message": "Cannot access value for name expanded"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 38,
+                            "durationMicroseconds": 39,
+                            "functionName": "pageProperties",
+                            "line": 66,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 32,
+                            "functionName": "alignment",
+                            "line": 61,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 49,
+                            "functionName": "preferredWidth",
+                            "line": 62,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "/qgc/src/QmlControls/ToolIndicatorPage.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Controls(QGroundControlControlsModule)"
+        }
+    ]
+}

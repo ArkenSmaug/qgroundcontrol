@@ -1,0 +1,775 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 101,
+                            "functionName": "totalToolInsets",
+                            "line": 31,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 168,
+                            "functionName": "_activeVehicle",
+                            "line": 35,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 96,
+                            "functionName": "_planMasterController",
+                            "line": 36,
+                            "message": "Cannot access value for name globals"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 12,
+                            "functionName": "_missionController",
+                            "line": 37,
+                            "message": "Cannot load property missionController from (component in /qgc/src/FlightDisplay/FlyViewWidgetLayer.qml)::_planMasterController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 7,
+                            "functionName": "_geoFenceController",
+                            "line": 38,
+                            "message": "Cannot load property geoFenceController from (component in /qgc/src/FlightDisplay/FlyViewWidgetLayer.qml)::_planMasterController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 6,
+                            "functionName": "_rallyPointController",
+                            "line": 39,
+                            "message": "Cannot load property rallyPointController from (component in /qgc/src/FlightDisplay/FlyViewWidgetLayer.qml)::_planMasterController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 78,
+                            "functionName": "_guidedController",
+                            "line": 40,
+                            "message": "Cannot access value for name globals"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 2629,
+                            "functionName": "_margins",
+                            "line": 41,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 78,
+                            "functionName": "_toolsMargin",
+                            "line": 42,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 140,
+                            "functionName": "_centerViewport",
+                            "line": 43,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 63,
+                            "functionName": "_rightPanelWidth",
+                            "line": 44,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 58,
+                            "functionName": "_layoutMargin",
+                            "line": 45,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 41,
+                            "functionName": "_layoutSpacing",
+                            "line": 46,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 49,
+                            "functionName": "leftEdgeTopInset",
+                            "line": 53,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 39,
+                            "functionName": "leftEdgeCenterInset",
+                            "line": 54,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 51,
+                            "functionName": "leftEdgeBottomInset",
+                            "line": 55,
+                            "message": "Cannot access value for name parentToolInsets"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 44,
+                            "functionName": "rightEdgeTopInset",
+                            "line": 56,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 38,
+                            "functionName": "rightEdgeCenterInset",
+                            "line": 57,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 42,
+                            "functionName": "rightEdgeBottomInset",
+                            "line": 58,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 51,
+                            "functionName": "topEdgeLeftInset",
+                            "line": 59,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 46,
+                            "functionName": "topEdgeCenterInset",
+                            "line": 60,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 39,
+                            "functionName": "topEdgeRightInset",
+                            "line": 61,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 43,
+                            "functionName": "bottomEdgeLeftInset",
+                            "line": 62,
+                            "message": "Cannot access value for name parentToolInsets"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 48,
+                            "functionName": "bottomEdgeCenterInset",
+                            "line": 63,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 147,
+                            "functionName": "bottomEdgeRightInset",
+                            "line": 64,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 44,
+                            "functionName": "maximumHeight",
+                            "line": 71,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 17,
+                            "functionName": "topEdgeRightInset",
+                            "line": 73,
+                            "message": "Cannot access value for name _layoutMargin"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 14,
+                            "functionName": "rightEdgeTopInset",
+                            "line": 74,
+                            "message": "Cannot access value for name _layoutMargin"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 36,
+                            "functionName": "rightEdgeCenterInset",
+                            "line": 75,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 66,
+                            "functionName": "top",
+                            "line": 69,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 53,
+                            "functionName": "right",
+                            "line": 70,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 20,
+                            "functionName": "spacing",
+                            "line": 83,
+                            "message": "Cannot access value for name _layoutSpacing"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 74,
+                            "functionName": "visible",
+                            "line": 84,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 29,
+                            "functionName": "topEdgeRightInset",
+                            "line": 86,
+                            "message": "Cannot access value for name _layoutMargin"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 18,
+                            "functionName": "rightEdgeTopInset",
+                            "line": 87,
+                            "message": "Cannot access value for name _layoutMargin"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 38,
+                            "functionName": "rightEdgeCenterInset",
+                            "line": 88,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 60,
+                            "functionName": "top",
+                            "line": 80,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 45,
+                            "functionName": "bottom",
+                            "line": 81,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 39,
+                            "functionName": "right",
+                            "line": 82,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 16,
+                            "functionName": "spacing",
+                            "line": 95,
+                            "message": "Cannot access value for name _layoutSpacing"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 16,
+                            "functionName": "bottomEdgeRightInset",
+                            "line": 97,
+                            "message": "Cannot access value for name _layoutMargin"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 31,
+                            "functionName": "bottomEdgeCenterInset",
+                            "line": 98,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 16,
+                            "functionName": "rightEdgeBottomInset",
+                            "line": 99,
+                            "message": "Cannot access value for name _layoutMargin"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 66,
+                            "functionName": "bottom",
+                            "line": 93,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 55,
+                            "functionName": "right",
+                            "line": 94,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 17,
+                            "functionName": "missionController",
+                            "line": 103,
+                            "message": "Cannot access value for name _missionController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 9,
+                            "functionName": "geoFenceController",
+                            "line": 104,
+                            "message": "Cannot access value for name _geoFenceController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 9,
+                            "functionName": "rallyPointController",
+                            "line": 105,
+                            "message": "Cannot access value for name _rallyPointController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 209,
+                            "functionName": "z",
+                            "line": 111,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 15,
+                            "functionName": "guidedController",
+                            "line": 112,
+                            "message": "Cannot access value for name _guidedController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 139,
+                            "functionName": "guidedValueSlider",
+                            "line": 113,
+                            "message": "Cannot access value for name _guidedValueSlider"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 13,
+                            "functionName": "utmspSliderTrigger",
+                            "line": 114,
+                            "message": "Cannot access value for name utmspActTrigger"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 54,
+                            "functionName": "top",
+                            "line": 109,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 47,
+                            "functionName": "horizontalCenter",
+                            "line": 110,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 192,
+                            "functionName": "z",
+                            "line": 120,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 189,
+                            "functionName": "height",
+                            "line": 123,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 201,
+                            "functionName": "visible",
+                            "line": 124,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 36,
+                            "functionName": "active",
+                            "line": 130,
+                            "message": "Cannot access value for name _activeVehicle"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 48,
+                            "durationMicroseconds": 72,
+                            "functionName": "bottomEdgeLeftInset",
+                            "line": 132,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 159,
+                            "functionName": "autoCenterThrottle",
+                            "line": 133,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 114,
+                            "functionName": "leftHandedMode",
+                            "line": 134,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 113,
+                            "functionName": "_virtualJoystickEnabled",
+                            "line": 135,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 48,
+                            "durationMicroseconds": 71,
+                            "functionName": "bottomEdgeRightInset",
+                            "line": 136,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 181,
+                            "functionName": "_pipViewMargin",
+                            "line": 137,
+                            "message": "Cannot access value for name _pipView"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 48,
+                            "durationMicroseconds": 236,
+                            "functionName": "bottomLoaderMargin",
+                            "line": 140,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 241,
+                            "functionName": "leftEdgeBottomInset",
+                            "line": 143,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 223,
+                            "functionName": "rightEdgeBottomInset",
+                            "line": 144,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 45,
+                            "functionName": "rootWidth",
+                            "line": 145,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 51,
+                            "functionName": "itemX",
+                            "line": 146,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 55,
+                            "functionName": "onRootWidthChanged",
+                            "line": 148,
+                            "message": "Type QQuickLoader::item with type QObject does not have a property uiTotalWidth for writing"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 48,
+                            "functionName": "onItemXChanged",
+                            "line": 149,
+                            "message": "Type QQuickLoader::item with type QObject does not have a property uiRealX for writing"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 19,
+                            "durationMicroseconds": 67,
+                            "functionName": "onLoaded",
+                            "line": 152,
+                            "message": "Type QQuickLoader::item with type QObject does not have a property calibration for writing"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 71,
+                            "functionName": "right",
+                            "line": 121,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 48,
+                            "functionName": "rightMargin",
+                            "line": 122,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 51,
+                            "functionName": "bottom",
+                            "line": 125,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 36,
+                            "functionName": "bottomMargin",
+                            "line": 126,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 57,
+                            "functionName": "left",
+                            "line": 127,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 384,
+                            "functionName": "leftMargin",
+                            "line": 128,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 166,
+                            "functionName": "z",
+                            "line": 167,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 46,
+                            "functionName": "maxHeight",
+                            "line": 168,
+                            "message": "Cannot access value for name parentToolInsets"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 117,
+                            "functionName": "visible",
+                            "line": 169,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 40,
+                            "functionName": "onDisplayPreFlightChecklist",
+                            "line": 171,
+                            "message": "Type QQuickLoader::item with type QObject does not have a property open for calling"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 102,
+                            "functionName": "topEdgeLeftInset",
+                            "line": 178,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 116,
+                            "functionName": "leftEdgeTopInset",
+                            "line": 179,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 29,
+                            "functionName": "leftEdgeCenterInset",
+                            "line": 180,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 69,
+                            "functionName": "left",
+                            "line": 165,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 53,
+                            "functionName": "top",
+                            "line": 166,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 160,
+                            "functionName": "z",
+                            "line": 185,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 36,
+                            "functionName": "centerIn",
+                            "line": 184,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 119,
+                            "functionName": "mapControl",
+                            "line": 192,
+                            "message": "Cannot access value for name _mapControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 166,
+                            "functionName": "visible",
+                            "line": 196,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 43,
+                            "durationMicroseconds": 96,
+                            "functionName": "topEdgeCenterInset",
+                            "line": 198,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 57,
+                            "functionName": "left",
+                            "line": 190,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 57,
+                            "functionName": "top",
+                            "line": 191,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 39,
+                            "functionName": "sourceComponent",
+                            "line": 203,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "/qgc/src/FlightDisplay/FlyViewWidgetLayer.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.FlightDisplay(FlightDisplayModule)"
+        }
+    ]
+}

@@ -1,0 +1,551 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 401,
+                            "functionName": "pageComponent",
+                            "line": 25,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 29,
+                            "functionName": "width",
+                            "line": 31,
+                            "message": "Cannot access value for name availableWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 27,
+                            "functionName": "_atcInputTCAvailable",
+                            "line": 35,
+                            "message": "Cannot retrieve a non-object type by ID: controller"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_atcInputTC",
+                            "line": 36,
+                            "message": "Cannot resolve property type Fact for binding on _atcInputTC."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_rateRollP",
+                            "line": 37,
+                            "message": "Cannot resolve property type Fact for binding on _rateRollP."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_rateRollI",
+                            "line": 38,
+                            "message": "Cannot resolve property type Fact for binding on _rateRollI."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_ratePitchP",
+                            "line": 39,
+                            "message": "Cannot resolve property type Fact for binding on _ratePitchP."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_ratePitchI",
+                            "line": 40,
+                            "message": "Cannot resolve property type Fact for binding on _ratePitchI."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_rateClimbP",
+                            "line": 41,
+                            "message": "Cannot resolve property type Fact for binding on _rateClimbP."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_rateClimbI",
+                            "line": 42,
+                            "message": "Cannot resolve property type Fact for binding on _rateClimbI."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_motSpinArm",
+                            "line": 43,
+                            "message": "Cannot resolve property type Fact for binding on _motSpinArm."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_motSpinMin",
+                            "line": 44,
+                            "message": "Cannot resolve property type Fact for binding on _motSpinMin."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "_ch7Opt",
+                            "line": 46,
+                            "message": "Cannot resolve property type Fact for binding on _ch7Opt."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "_ch8Opt",
+                            "line": 47,
+                            "message": "Cannot resolve property type Fact for binding on _ch8Opt."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "_ch9Opt",
+                            "line": 48,
+                            "message": "Cannot resolve property type Fact for binding on _ch9Opt."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "_ch10Opt",
+                            "line": 49,
+                            "message": "Cannot resolve property type Fact for binding on _ch10Opt."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "_ch11Opt",
+                            "line": 50,
+                            "message": "Cannot resolve property type Fact for binding on _ch11Opt."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "_ch12Opt",
+                            "line": 51,
+                            "message": "Cannot resolve property type Fact for binding on _ch12Opt."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 61,
+                            "durationMicroseconds": 0,
+                            "functionName": "_autoTuneAxes",
+                            "line": 56,
+                            "message": "Cannot resolve property type Fact for binding on _autoTuneAxes."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 2200,
+                            "functionName": "_margins",
+                            "line": 60,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 13,
+                            "durationMicroseconds": 225,
+                            "functionName": "calcAutoTuneChannel",
+                            "line": 73,
+                            "message": "Cannot retrieve a non-object type by ID: controller"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 13,
+                            "durationMicroseconds": 0,
+                            "functionName": "setChannelAutoTuneOption",
+                            "line": 85,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 36,
+                            "durationMicroseconds": 33,
+                            "functionName": "onCompleted",
+                            "line": 64,
+                            "message": "Cannot find name showAdvanced"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 12,
+                            "functionName": "target",
+                            "line": 101,
+                            "message": "Cannot access value for name _ch7Opt"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 101,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 9,
+                            "functionName": "target",
+                            "line": 102,
+                            "message": "Cannot access value for name _ch8Opt"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 102,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 10,
+                            "functionName": "target",
+                            "line": 103,
+                            "message": "Cannot access value for name _ch9Opt"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 103,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 9,
+                            "functionName": "target",
+                            "line": 104,
+                            "message": "Cannot access value for name _ch10Opt"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 104,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 9,
+                            "functionName": "target",
+                            "line": 105,
+                            "message": "Cannot access value for name _ch11Opt"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 105,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 9,
+                            "functionName": "target",
+                            "line": 106,
+                            "message": "Cannot access value for name _ch12Opt"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 106,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 12,
+                            "functionName": "spacing",
+                            "line": 110,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 11,
+                            "functionName": "visible",
+                            "line": 111,
+                            "message": "Cannot access value for name advanced"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 125,
+                            "message": "Cannot resolve property type Fact for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 46,
+                            "functionName": "onValueChanged",
+                            "line": 127,
+                            "message": "Cannot access value for name _rateRollI"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 147,
+                            "message": "Cannot resolve property type Fact for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 19,
+                            "functionName": "onValueChanged",
+                            "line": 148,
+                            "message": "Cannot access value for name _rateClimbI"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 14,
+                            "functionName": "from",
+                            "line": 160,
+                            "message": "Cannot access value for name _atcInputTC"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 11,
+                            "functionName": "to",
+                            "line": 161,
+                            "message": "Cannot access value for name _atcInputTC"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 12,
+                            "functionName": "majorTickStepSize",
+                            "line": 162,
+                            "message": "Cannot access value for name _atcInputTC"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 165,
+                            "message": "Cannot resolve property type Fact for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 180,
+                            "message": "Cannot resolve property type Fact for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 195,
+                            "message": "Cannot resolve property type Fact for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 13,
+                            "functionName": "spacing",
+                            "line": 202,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 42,
+                            "durationMicroseconds": 15,
+                            "functionName": "spacing",
+                            "line": 209,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 212,
+                            "message": "Cannot resolve property type Fact for binding on fact."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 65,
+                            "functionName": "width",
+                            "line": 217,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 222,
+                            "functionName": "model",
+                            "line": 219,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 25,
+                            "functionName": "currentIndex",
+                            "line": 220,
+                            "message": "Cannot access value for name _autoTuneSwitchChannelIndex"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 46,
+                            "durationMicroseconds": 173,
+                            "functionName": "onActivated",
+                            "line": 222,
+                            "message": "method setChannelAutoTuneOption cannot be resolved."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 46,
+                            "durationMicroseconds": 20,
+                            "functionName": "onActivated",
+                            "line": 222,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 38,
+                            "durationMicroseconds": 36,
+                            "functionName": "spacing",
+                            "line": 239,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 50,
+                            "functionName": "width",
+                            "line": 243,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 245,
+                            "message": "Cannot resolve property type  for binding on fact."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 42,
+                            "durationMicroseconds": 31,
+                            "functionName": "spacing",
+                            "line": 250,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 61,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 256,
+                            "message": "Cannot resolve property type  for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 61,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 263,
+                            "message": "Cannot resolve property type  for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 27,
+                            "functionName": "sourceComponent",
+                            "line": 273,
+                            "message": "Cannot access value for name advanced"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 118,
+                            "functionName": "tuningMode",
+                            "line": 398,
+                            "message": "Cannot access value for name Vehicle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 27,
+                            "durationMicroseconds": 72,
+                            "functionName": "axis",
+                            "line": 400,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 63,
+                            "functionName": "plot",
+                            "line": 284,
+                            "message": "Cannot access value for name globals"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 51,
+                            "functionName": "plot",
+                            "line": 325,
+                            "message": "Cannot access value for name globals"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 53,
+                            "functionName": "plot",
+                            "line": 366,
+                            "message": "Cannot access value for name globals"
+                        }
+                    ],
+                    "filePath": "/qgc/src/AutoPilotPlugins/APM/APMTuningComponentCopter.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.AutoPilotPlugins.APM(AutoPilotPluginsAPMModule)"
+        }
+    ]
+}

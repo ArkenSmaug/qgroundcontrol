@@ -1,0 +1,111 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 175,
+                            "functionName": "activeVehicle",
+                            "line": 20,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 42,
+                            "durationMicroseconds": 76,
+                            "functionName": "_armingBatteryVoltage",
+                            "line": 26,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 45,
+                            "functionName": "_initializeLogFile",
+                            "line": 40,
+                            "message": "Cannot retrieve a non-object type by ID: fileWriter"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "_writeLogEntry",
+                            "line": 49,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 112,
+                            "functionName": "_getCurrentTimestamp",
+                            "line": 59,
+                            "message": "function without return type annotation returns QString. This may prevent proper compilation to Cpp."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 92,
+                            "functionName": "_getBatteryVoltage",
+                            "line": 72,
+                            "message": "Cannot load property batteries from (component in /qgc/src/MissionLogPlugin/MissionLogMonitor.qml)::activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "_formatBatteryVoltage",
+                            "line": 87,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 28,
+                            "durationMicroseconds": 20,
+                            "functionName": "onCompleted",
+                            "line": 33,
+                            "message": "Cannot load property armed from (component in /qgc/src/MissionLogPlugin/MissionLogMonitor.qml)::activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 15,
+                            "functionName": "target",
+                            "line": 95,
+                            "message": "Cannot access value for name activeVehicle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 345,
+                            "functionName": "onArmedChanged",
+                            "line": 97,
+                            "message": "Cannot access value for name activeVehicle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 33,
+                            "functionName": "target",
+                            "line": 135,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 0,
+                            "functionName": "onActiveVehicleChanged",
+                            "line": 137,
+                            "message": "Functions without type annotations won't be compiled"
+                        }
+                    ],
+                    "filePath": "/qgc/src/MissionLogPlugin/MissionLogMonitor.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.MissionLogPlugin(MissionLogPluginModule)"
+        }
+    ]
+}

@@ -1,0 +1,39 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 17,
+                            "message": "Could not find property \"visible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 51,
+                            "functionName": "_activeVehicle",
+                            "line": 19,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 26,
+                            "functionName": "_gripperAvailable",
+                            "line": 20,
+                            "message": "Cannot load property hasGripper from (component in /qgc/src/FlightDisplay/FlyViewGripperButton.qml)::_activeVehicle with type QVariant."
+                        }
+                    ],
+                    "filePath": "/qgc/src/FlightDisplay/FlyViewGripperButton.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.FlightDisplay(FlightDisplayModule)"
+        }
+    ]
+}

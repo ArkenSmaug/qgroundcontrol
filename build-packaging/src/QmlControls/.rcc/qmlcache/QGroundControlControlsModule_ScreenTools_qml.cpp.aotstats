@@ -1,0 +1,399 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 129,
+                            "functionName": "largeFontPixelHeight",
+                            "line": 43,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 58,
+                            "functionName": "mediumFontPixelHeight",
+                            "line": 44,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 54,
+                            "functionName": "smallFontPixelHeight",
+                            "line": 45,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 49,
+                            "functionName": "largeFontPixelWidth",
+                            "line": 51,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 49,
+                            "functionName": "mediumFontPixelWidth",
+                            "line": 52,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 49,
+                            "functionName": "smallFontPixelWidth",
+                            "line": 53,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 48,
+                            "durationMicroseconds": 49,
+                            "functionName": "defaultDialogControlSpacing",
+                            "line": 59,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 506,
+                            "functionName": "realPixelDensity",
+                            "line": 68,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 268,
+                            "functionName": "screenWidth",
+                            "line": 87,
+                            "message": "Cannot access value for name ScreenToolsController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 258,
+                            "functionName": "screenHeight",
+                            "line": 88,
+                            "message": "Cannot access value for name ScreenToolsController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 225,
+                            "functionName": "isAndroid",
+                            "line": 90,
+                            "message": "Cannot access value for name ScreenToolsController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 209,
+                            "functionName": "isiOS",
+                            "line": 91,
+                            "message": "Cannot access value for name ScreenToolsController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 204,
+                            "functionName": "isMobile",
+                            "line": 92,
+                            "message": "Cannot access value for name ScreenToolsController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 202,
+                            "functionName": "isFakeMobile",
+                            "line": 93,
+                            "message": "Cannot access value for name ScreenToolsController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 200,
+                            "functionName": "isWindows",
+                            "line": 94,
+                            "message": "Cannot access value for name ScreenToolsController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 205,
+                            "functionName": "isDebug",
+                            "line": 95,
+                            "message": "Cannot access value for name ScreenToolsController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 212,
+                            "functionName": "isMac",
+                            "line": 96,
+                            "message": "Cannot access value for name ScreenToolsController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 211,
+                            "functionName": "isLinux",
+                            "line": 97,
+                            "message": "Cannot access value for name ScreenToolsController"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 119,
+                            "functionName": "isTinyScreen",
+                            "line": 98,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 299,
+                            "functionName": "isShortScreen",
+                            "line": 99,
+                            "message": "Cannot access value for name ScreenToolsController"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 121,
+                            "functionName": "isHugeScreen",
+                            "line": 100,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 233,
+                            "functionName": "isSerialAvailable",
+                            "line": 101,
+                            "message": "Cannot access value for name ScreenToolsController"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 155,
+                            "functionName": "implicitButtonWidth",
+                            "line": 107,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 136,
+                            "functionName": "implicitButtonHeight",
+                            "line": 108,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 138,
+                            "functionName": "implicitCheckBoxHeight",
+                            "line": 109,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 33,
+                            "functionName": "implicitRadioButtonHeight",
+                            "line": 110,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 49,
+                            "functionName": "implicitTextFieldWidth",
+                            "line": 111,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 140,
+                            "functionName": "implicitTextFieldHeight",
+                            "line": 112,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 128,
+                            "functionName": "implicitComboBoxHeight",
+                            "line": 113,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 125,
+                            "functionName": "implicitComboBoxWidth",
+                            "line": 114,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 24,
+                            "functionName": "comboBoxPadding",
+                            "line": 115,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 146,
+                            "functionName": "implicitSliderHeight",
+                            "line": 116,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 48,
+                            "functionName": "buttonBorderRadius",
+                            "line": 117,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 199,
+                            "functionName": "checkBoxIndicatorSize",
+                            "line": 119,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 29,
+                            "functionName": "radioButtonIndicatorSize",
+                            "line": 120,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 260,
+                            "functionName": "normalFontFamily",
+                            "line": 122,
+                            "message": "Cannot access value for name ScreenToolsController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 231,
+                            "functionName": "fixedFontFamily",
+                            "line": 123,
+                            "message": "Cannot access value for name ScreenToolsController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 63,
+                            "functionName": "onRealPixelDensityChanged",
+                            "line": 134,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 5,
+                            "durationMicroseconds": 196,
+                            "functionName": "printScreenStats",
+                            "line": 138,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 240,
+                            "functionName": "mouseX",
+                            "line": 143,
+                            "message": "Cannot access value for name ScreenToolsController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 226,
+                            "functionName": "mouseY",
+                            "line": 148,
+                            "message": "Cannot access value for name ScreenToolsController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "_setBasePointSize",
+                            "line": 153,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 38,
+                            "functionName": "target",
+                            "line": 128,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 54,
+                            "functionName": "onValueChanged",
+                            "line": 129,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 39,
+                            "durationMicroseconds": 32,
+                            "functionName": "fontWidth",
+                            "line": 180,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 39,
+                            "durationMicroseconds": 21,
+                            "functionName": "fontHeight",
+                            "line": 181,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 15,
+                            "functionName": "family",
+                            "line": 179,
+                            "message": "Cannot access value for name normalFontFamily"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 909,
+                            "functionName": "onCompleted",
+                            "line": 182,
+                            "message": "Cannot access value for name ScreenToolsController"
+                        }
+                    ],
+                    "filePath": "/qgc/src/QmlControls/ScreenTools.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Controls(QGroundControlControlsModule)"
+        }
+    ]
+}

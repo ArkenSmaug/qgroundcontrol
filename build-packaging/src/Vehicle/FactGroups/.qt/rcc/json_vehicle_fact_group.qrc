@@ -1,0 +1,23 @@
+<RCC>
+  <qresource prefix="/json/Vehicle">
+    <file alias="RPMFact.json">/qgc/src/Vehicle/FactGroups/RPMFact.json</file>
+    <file alias="TemperatureFact.json">/qgc/src/Vehicle/FactGroups/TemperatureFact.json</file>
+    <file alias="GPSFact.json">/qgc/src/Vehicle/FactGroups/GPSFact.json</file>
+    <file alias="EscStatusFactGroup.json">/qgc/src/Vehicle/FactGroups/EscStatusFactGroup.json</file>
+    <file alias="LocalPositionFact.json">/qgc/src/Vehicle/FactGroups/LocalPositionFact.json</file>
+    <file alias="EstimatorStatusFactGroup.json">/qgc/src/Vehicle/FactGroups/EstimatorStatusFactGroup.json</file>
+    <file alias="EFIFact.json">/qgc/src/Vehicle/FactGroups/EFIFact.json</file>
+    <file alias="BatteryFact.json">/qgc/src/Vehicle/FactGroups/BatteryFact.json</file>
+    <file alias="ClockFact.json">/qgc/src/Vehicle/FactGroups/ClockFact.json</file>
+    <file alias="SubmarineFact.json">/qgc/src/Vehicle/FactGroups/SubmarineFact.json</file>
+    <file alias="SetpointFact.json">/qgc/src/Vehicle/FactGroups/SetpointFact.json</file>
+    <file alias="DistanceSensorFact.json">/qgc/src/Vehicle/FactGroups/DistanceSensorFact.json</file>
+    <file alias="GeneratorFact.json">/qgc/src/Vehicle/FactGroups/GeneratorFact.json</file>
+    <file alias="HygrometerFact.json">/qgc/src/Vehicle/FactGroups/HygrometerFact.json</file>
+    <file alias="TerrainFactGroup.json">/qgc/src/Vehicle/FactGroups/TerrainFactGroup.json</file>
+    <file alias="VehicleFact.json">/qgc/src/Vehicle/FactGroups/VehicleFact.json</file>
+    <file alias="VibrationFact.json">/qgc/src/Vehicle/FactGroups/VibrationFact.json</file>
+    <file alias="WindFact.json">/qgc/src/Vehicle/FactGroups/WindFact.json</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,13 @@
+ulog_cpp_autogen/timestamp: \
+	/qgc/build-packaging/cpm_modules/ulog_cpp/7a69708ff89747582667f268eeaee7cd22ba9f41/ulog_cpp/CMakeLists.txt \
+	/qgc/build-packaging/cpm_modules/ulog_cpp/7a69708ff89747582667f268eeaee7cd22ba9f41/ulog_cpp/data_container.cpp \
+	/qgc/build-packaging/cpm_modules/ulog_cpp/7a69708ff89747582667f268eeaee7cd22ba9f41/ulog_cpp/data_container.hpp \
+	/qgc/build-packaging/cpm_modules/ulog_cpp/7a69708ff89747582667f268eeaee7cd22ba9f41/ulog_cpp/messages.cpp \
+	/qgc/build-packaging/cpm_modules/ulog_cpp/7a69708ff89747582667f268eeaee7cd22ba9f41/ulog_cpp/messages.hpp \
+	/qgc/build-packaging/cpm_modules/ulog_cpp/7a69708ff89747582667f268eeaee7cd22ba9f41/ulog_cpp/reader.cpp \
+	/qgc/build-packaging/cpm_modules/ulog_cpp/7a69708ff89747582667f268eeaee7cd22ba9f41/ulog_cpp/reader.hpp \
+	/qgc/build-packaging/cpm_modules/ulog_cpp/7a69708ff89747582667f268eeaee7cd22ba9f41/ulog_cpp/simple_writer.cpp \
+	/qgc/build-packaging/cpm_modules/ulog_cpp/7a69708ff89747582667f268eeaee7cd22ba9f41/ulog_cpp/simple_writer.hpp \
+	/qgc/build-packaging/cpm_modules/ulog_cpp/7a69708ff89747582667f268eeaee7cd22ba9f41/ulog_cpp/writer.cpp \
+	/qgc/build-packaging/cpm_modules/ulog_cpp/7a69708ff89747582667f268eeaee7cd22ba9f41/ulog_cpp/writer.hpp \
+	/usr/local/bin/cmake

@@ -1,0 +1,95 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "mapRollFact",
+                            "line": 15,
+                            "message": "Cannot resolve property type Fact for binding on mapRollFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "mapPitchFact",
+                            "line": 16,
+                            "message": "Cannot resolve property type Fact for binding on mapPitchFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "mapYawFact",
+                            "line": 17,
+                            "message": "Cannot resolve property type Fact for binding on mapYawFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "mapThrottleFact",
+                            "line": 18,
+                            "message": "Cannot resolve property type Fact for binding on mapThrottleFact."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 59,
+                            "functionName": "fill",
+                            "line": 11,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 26,
+                            "functionName": "fill",
+                            "line": 21,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 81,
+                            "functionName": "valueText",
+                            "line": 25,
+                            "message": "Cannot access value for name mapRollFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 54,
+                            "functionName": "valueText",
+                            "line": 30,
+                            "message": "Cannot access value for name mapPitchFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 51,
+                            "functionName": "valueText",
+                            "line": 35,
+                            "message": "Cannot access value for name mapYawFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 51,
+                            "functionName": "valueText",
+                            "line": 40,
+                            "message": "Cannot access value for name mapThrottleFact"
+                        }
+                    ],
+                    "filePath": "/qgc/src/AutoPilotPlugins/APM/APMRadioComponentSummary.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.AutoPilotPlugins.APM(AutoPilotPluginsAPMModule)"
+        }
+    ]
+}

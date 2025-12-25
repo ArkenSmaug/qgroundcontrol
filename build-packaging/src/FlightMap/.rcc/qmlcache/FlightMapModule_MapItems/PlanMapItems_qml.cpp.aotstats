@@ -1,0 +1,159 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 91,
+                            "functionName": "_map",
+                            "line": 28,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 27,
+                            "functionName": "_vehicle",
+                            "line": 29,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 13,
+                            "functionName": "_missionController",
+                            "line": 30,
+                            "message": "Cannot load property missionController from (component in /qgc/src/FlightMap/MapItems/PlanMapItems.qml)::planMasterController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 6,
+                            "functionName": "_geoFenceController",
+                            "line": 31,
+                            "message": "Cannot load property geoFenceController from (component in /qgc/src/FlightMap/MapItems/PlanMapItems.qml)::planMasterController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 6,
+                            "functionName": "_rallyPointController",
+                            "line": 32,
+                            "message": "Cannot load property rallyPointController from (component in /qgc/src/FlightMap/MapItems/PlanMapItems.qml)::planMasterController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 95,
+                            "functionName": "_guidedController",
+                            "line": 33,
+                            "message": "Cannot access value for name globals"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 28,
+                            "durationMicroseconds": 6,
+                            "functionName": "fmode",
+                            "line": 36,
+                            "message": "Cannot load property flightMode from (component in /qgc/src/FlightMap/MapItems/PlanMapItems.qml)::vehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 16,
+                            "durationMicroseconds": 33,
+                            "functionName": "model",
+                            "line": 40,
+                            "message": "Cannot access value for name largeMapView"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 11,
+                            "functionName": "map",
+                            "line": 43,
+                            "message": "Cannot access value for name _map"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 9,
+                            "functionName": "vehicle",
+                            "line": 44,
+                            "message": "Cannot access value for name _vehicle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 94,
+                            "functionName": "onClicked",
+                            "line": 45,
+                            "message": "Cannot access value for name _guidedController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 28,
+                            "durationMicroseconds": 67,
+                            "functionName": "onCompleted",
+                            "line": 49,
+                            "message": "Cannot load property status from (component in /qgc/src/FlightMap/MapItems/PlanMapItems.qml)::_missionLineViewComponent with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 30,
+                            "durationMicroseconds": 121,
+                            "functionName": "onDestruction",
+                            "line": 56,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 18,
+                            "functionName": "model",
+                            "line": 69,
+                            "message": "Cannot access value for name _missionController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 13,
+                            "functionName": "model",
+                            "line": 73,
+                            "message": "Cannot access value for name _missionController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 155,
+                            "functionName": "fromCoord",
+                            "line": 76,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 118,
+                            "functionName": "toCoord",
+                            "line": 77,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 93,
+                            "functionName": "z",
+                            "line": 79,
+                            "message": "Cannot access value for name QGroundControl"
+                        }
+                    ],
+                    "filePath": "/qgc/src/FlightMap/MapItems/PlanMapItems.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.FlightMap(FlightMapModule)"
+        }
+    ]
+}

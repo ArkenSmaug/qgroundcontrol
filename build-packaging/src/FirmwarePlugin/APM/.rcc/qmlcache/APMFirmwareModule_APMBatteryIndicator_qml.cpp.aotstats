@@ -1,0 +1,119 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "batt1Monitor",
+                            "line": 20,
+                            "message": "Cannot resolve property type Fact for binding on batt1Monitor."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 55,
+                            "functionName": "visible",
+                            "line": 26,
+                            "message": "Cannot access value for name batt1Monitor"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 30,
+                            "message": "Cannot resolve property type  for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 47,
+                            "functionName": "label",
+                            "line": 36,
+                            "message": "Cannot access value for name disabledString"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 37,
+                            "message": "Cannot resolve property type Fact for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 33,
+                            "functionName": "label",
+                            "line": 45,
+                            "message": "Cannot access value for name disabledString"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 46,
+                            "message": "Cannot resolve property type Fact for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 22,
+                            "functionName": "visible",
+                            "line": 56,
+                            "message": "Cannot access value for name batt1Monitor"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 60,
+                            "message": "Cannot resolve property type  for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 31,
+                            "functionName": "label",
+                            "line": 66,
+                            "message": "Cannot access value for name disabledString"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 67,
+                            "message": "Cannot resolve property type Fact for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 29,
+                            "functionName": "label",
+                            "line": 75,
+                            "message": "Cannot access value for name disabledString"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 76,
+                            "message": "Cannot resolve property type Fact for binding on fact."
+                        }
+                    ],
+                    "filePath": "/qgc/src/FirmwarePlugin/APM/APMBatteryIndicator.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.FirmwarePlugin.APM(APMFirmwareModule)"
+        }
+    ]
+}

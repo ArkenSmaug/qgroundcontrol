@@ -1,0 +1,31 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 39,
+                            "durationMicroseconds": 102,
+                            "functionName": "anyActionAvailable",
+                            "line": 15,
+                            "message": "Cannot load property showStartMission from (component in /qgc/src/FlightDisplay/FlyViewAdditionalActionsList.qml)::guidedController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 128,
+                            "functionName": "model",
+                            "line": 17,
+                            "message": "Cannot load property startMissionTitle from (component in /qgc/src/FlightDisplay/FlyViewAdditionalActionsList.qml)::guidedController with type QVariant."
+                        }
+                    ],
+                    "filePath": "/qgc/src/FlightDisplay/FlyViewAdditionalActionsList.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.FlightDisplay(FlightDisplayModule)"
+        }
+    ]
+}

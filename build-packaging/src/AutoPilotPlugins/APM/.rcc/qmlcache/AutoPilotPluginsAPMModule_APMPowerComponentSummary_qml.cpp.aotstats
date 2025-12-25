@@ -1,0 +1,151 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "_batt1Monitor",
+                            "line": 24,
+                            "message": "Cannot resolve property type Fact for binding on _batt1Monitor."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "_batt2Monitor",
+                            "line": 25,
+                            "message": "Cannot resolve property type Fact for binding on _batt2Monitor."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 44,
+                            "functionName": "_batt2MonitorAvailable",
+                            "line": 26,
+                            "message": "Cannot retrieve a non-object type by ID: controller"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 18,
+                            "functionName": "_batt1MonitorEnabled",
+                            "line": 27,
+                            "message": "Cannot access value for name _batt1Monitor"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 20,
+                            "functionName": "_batt2MonitorEnabled",
+                            "line": 28,
+                            "message": "Cannot access value for name _batt2Monitor"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "_battCapacity",
+                            "line": 29,
+                            "message": "Cannot resolve property type Fact for binding on _battCapacity."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "_batt2Capacity",
+                            "line": 30,
+                            "message": "Cannot resolve property type Fact for binding on _batt2Capacity."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 13,
+                            "functionName": "_battCapacityAvailable",
+                            "line": 31,
+                            "message": "Cannot retrieve a non-object type by ID: controller"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 69,
+                            "functionName": "fill",
+                            "line": 20,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 23,
+                            "functionName": "fill",
+                            "line": 34,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 20,
+                            "functionName": "valueText",
+                            "line": 38,
+                            "message": "Cannot access value for name _batt1Monitor"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 45,
+                            "functionName": "valueText",
+                            "line": 43,
+                            "message": "Cannot access value for name _batt1MonitorEnabled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 9,
+                            "functionName": "visible",
+                            "line": 44,
+                            "message": "Cannot access value for name _batt1MonitorEnabled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 26,
+                            "functionName": "valueText",
+                            "line": 49,
+                            "message": "Cannot access value for name _batt2MonitorAvailable"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 10,
+                            "functionName": "visible",
+                            "line": 50,
+                            "message": "Cannot access value for name _batt2MonitorAvailable"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 42,
+                            "functionName": "valueText",
+                            "line": 55,
+                            "message": "Cannot access value for name _batt2MonitorEnabled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 9,
+                            "functionName": "visible",
+                            "line": 56,
+                            "message": "Cannot access value for name _batt2MonitorEnabled"
+                        }
+                    ],
+                    "filePath": "/qgc/src/AutoPilotPlugins/APM/APMPowerComponentSummary.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.AutoPilotPlugins.APM(AutoPilotPluginsAPMModule)"
+        }
+    ]
+}

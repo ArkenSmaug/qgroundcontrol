@@ -1,0 +1,311 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 108,
+                            "functionName": "pipState",
+                            "line": 21,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 64,
+                            "functionName": "pipView",
+                            "line": 28,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 30,
+                            "durationMicroseconds": 165,
+                            "functionName": "onWindowAboutToOpen",
+                            "line": 31,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 31,
+                            "durationMicroseconds": 110,
+                            "functionName": "onWindowAboutToClose",
+                            "line": 36,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 141,
+                            "functionName": "onStateChanged",
+                            "line": 41,
+                            "message": "Cannot load property state from (component in /qgc/src/FlightDisplay/FlyViewVideo.qml)::pipState with type QString."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 23,
+                            "durationMicroseconds": 45,
+                            "functionName": "onTriggered",
+                            "line": 53,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 45,
+                            "functionName": "useSmallFont",
+                            "line": 60,
+                            "message": "Cannot load property fullState from (component in /qgc/src/FlightDisplay/FlyViewVideo.qml)::pipState with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 119,
+                            "functionName": "visible",
+                            "line": 61,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 39,
+                            "functionName": "fill",
+                            "line": 59,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 118,
+                            "functionName": "visible",
+                            "line": 67,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 105,
+                            "functionName": "source",
+                            "line": 68,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 40,
+                            "functionName": "fill",
+                            "line": 66,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 18,
+                            "durationMicroseconds": 190,
+                            "functionName": "visible",
+                            "line": 74,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 114,
+                            "functionName": "onVisibleChanged",
+                            "line": 77,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 2582,
+                            "functionName": "pointSize",
+                            "line": 73,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 33,
+                            "functionName": "centerIn",
+                            "line": 75,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 44,
+                            "functionName": "type",
+                            "line": 88,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 34,
+                            "durationMicroseconds": 53,
+                            "functionName": "screenX",
+                            "line": 95,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 34,
+                            "durationMicroseconds": 44,
+                            "functionName": "screenY",
+                            "line": 96,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 28,
+                            "functionName": "cameraTrackingEnabled",
+                            "line": 97,
+                            "message": "Cannot load property trackingEnabled from FlightDisplayViewVideo::_camera with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 34,
+                            "durationMicroseconds": 32,
+                            "functionName": "fill",
+                            "line": 94,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 42,
+                            "functionName": "enabled",
+                            "line": 103,
+                            "message": "Cannot access value for name pipState"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 38,
+                            "durationMicroseconds": 109,
+                            "functionName": "trackingStatus",
+                            "line": 114,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 62,
+                            "functionName": "onClicked",
+                            "line": 116,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 26,
+                            "durationMicroseconds": 305,
+                            "functionName": "onDoubleClicked",
+                            "line": 117,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 19,
+                            "durationMicroseconds": 117,
+                            "functionName": "onPressed",
+                            "line": 119,
+                            "message": "Cannot find name _track_rec_x"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 19,
+                            "durationMicroseconds": 27,
+                            "functionName": "onPressed",
+                            "line": 119,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 28,
+                            "durationMicroseconds": 218,
+                            "functionName": "onPositionChanged",
+                            "line": 135,
+                            "message": "Cannot load property x from (component in /qgc/src/FlightDisplay/FlyViewVideo.qml)::trackingROI with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 26,
+                            "functionName": "onPositionChanged",
+                            "line": 135,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 710,
+                            "functionName": "onReleased",
+                            "line": 152,
+                            "message": "Cannot load property trackingEnabled from FlightDisplayViewVideo::_camera with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 26,
+                            "functionName": "onReleased",
+                            "line": 152,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 33,
+                            "functionName": "fill",
+                            "line": 102,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 148,
+                            "functionName": "color",
+                            "line": 202,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 26,
+                            "durationMicroseconds": 354,
+                            "functionName": "onTriggered",
+                            "line": 224,
+                            "message": "Cannot load property trackingEnabled from FlightDisplayViewVideo::_camera with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 129,
+                            "functionName": "vehicle",
+                            "line": 253,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 40,
+                            "functionName": "fill",
+                            "line": 252,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 19,
+                            "durationMicroseconds": 38,
+                            "functionName": "showText",
+                            "line": 258,
+                            "message": "Cannot access value for name pipState"
+                        }
+                    ],
+                    "filePath": "/qgc/src/FlightDisplay/FlyViewVideo.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.FlightDisplay(FlightDisplayModule)"
+        }
+    ]
+}

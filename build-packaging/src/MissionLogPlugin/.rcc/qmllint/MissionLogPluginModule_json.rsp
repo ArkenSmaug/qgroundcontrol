@@ -1,0 +1,14 @@
+--bare
+-I
+/qgc/build-packaging/qml
+-I
+/qgc/build-packaging/qml
+-I
+/qt/6.10.1/gcc_64/qml
+--resource
+/qgc/build-packaging/src/MissionLogPlugin/.qt/rcc/qmake_QGroundControl_MissionLogPlugin.qrc
+--resource
+/qgc/build-packaging/src/MissionLogPlugin/.qt/rcc/MissionLogPluginModule_raw_qml_0.qrc
+/qgc/src/MissionLogPlugin/MissionLogMonitor.qml
+--json
+/qgc/build-packaging/MissionLogPluginModule_qmllint.json

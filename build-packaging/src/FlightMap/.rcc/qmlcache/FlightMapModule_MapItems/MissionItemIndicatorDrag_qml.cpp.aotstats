@@ -1,0 +1,223 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 113,
+                            "functionName": "x",
+                            "line": 20,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 47,
+                            "functionName": "y",
+                            "line": 21,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 64,
+                            "functionName": "width",
+                            "line": 22,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 57,
+                            "functionName": "height",
+                            "line": 23,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 160,
+                            "functionName": "z",
+                            "line": 25,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 20,
+                            "functionName": "_itemIndicatorX",
+                            "line": 38,
+                            "message": "Cannot load property x from (component in /qgc/src/FlightMap/MapItems/MissionItemIndicatorDrag.qml)::itemIndicator with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 11,
+                            "functionName": "_itemIndicatorY",
+                            "line": 39,
+                            "message": "Cannot load property y from (component in /qgc/src/FlightMap/MapItems/MissionItemIndicatorDrag.qml)::itemIndicator with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 9,
+                            "functionName": "_itemIndicatorWidth",
+                            "line": 40,
+                            "message": "Cannot load property width from (component in /qgc/src/FlightMap/MapItems/MissionItemIndicatorDrag.qml)::itemIndicator with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 9,
+                            "functionName": "_itemIndicatorHeight",
+                            "line": 41,
+                            "message": "Cannot load property height from (component in /qgc/src/FlightMap/MapItems/MissionItemIndicatorDrag.qml)::itemIndicator with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 2373,
+                            "functionName": "_mobile",
+                            "line": 42,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 92,
+                            "functionName": "_touchWidth",
+                            "line": 43,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 78,
+                            "functionName": "_touchHeight",
+                            "line": 44,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 115,
+                            "functionName": "_touchMarginHorizontal",
+                            "line": 45,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 89,
+                            "functionName": "_touchMarginVertical",
+                            "line": 46,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 17,
+                            "durationMicroseconds": 37,
+                            "functionName": "onXChanged",
+                            "line": 49,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 17,
+                            "durationMicroseconds": 25,
+                            "functionName": "onYChanged",
+                            "line": 50,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 170,
+                            "functionName": "liveDrag",
+                            "line": 52,
+                            "message": "Cannot load property anchorPoint from (component in /qgc/src/FlightMap/MapItems/MissionItemIndicatorDrag.qml)::itemIndicator with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 18,
+                            "durationMicroseconds": 54,
+                            "functionName": "active",
+                            "line": 63,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 40,
+                            "functionName": "enabled",
+                            "line": 74,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 20,
+                            "durationMicroseconds": 73,
+                            "functionName": "onClicked",
+                            "line": 76,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 35,
+                            "functionName": "dragActive",
+                            "line": 81,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 30,
+                            "durationMicroseconds": 293,
+                            "functionName": "onDragActiveChanged",
+                            "line": 82,
+                            "message": "Cannot access value for name _dragStartSignalled"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 32,
+                            "functionName": "fill",
+                            "line": 67,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 25,
+                            "functionName": "target",
+                            "line": 68,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 78,
+                            "functionName": "maximumX",
+                            "line": 71,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 75,
+                            "functionName": "maximumY",
+                            "line": 72,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "/qgc/src/FlightMap/MapItems/MissionItemIndicatorDrag.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.FlightMap(FlightMapModule)"
+        }
+    ]
+}

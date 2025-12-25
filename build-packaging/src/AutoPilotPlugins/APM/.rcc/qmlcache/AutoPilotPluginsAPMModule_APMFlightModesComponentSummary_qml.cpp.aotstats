@@ -1,0 +1,143 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 40,
+                            "functionName": "_vehicle",
+                            "line": 15,
+                            "message": "Cannot retrieve a non-object type by ID: controller"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 19,
+                            "functionName": "_roverFirmware",
+                            "line": 16,
+                            "message": "Cannot retrieve a non-object type by ID: controller"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "flightMode1",
+                            "line": 18,
+                            "message": "Cannot resolve property type Fact for binding on flightMode1."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "flightMode2",
+                            "line": 19,
+                            "message": "Cannot resolve property type Fact for binding on flightMode2."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "flightMode3",
+                            "line": 20,
+                            "message": "Cannot resolve property type Fact for binding on flightMode3."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "flightMode4",
+                            "line": 21,
+                            "message": "Cannot resolve property type Fact for binding on flightMode4."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "flightMode5",
+                            "line": 22,
+                            "message": "Cannot resolve property type Fact for binding on flightMode5."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "flightMode6",
+                            "line": 23,
+                            "message": "Cannot resolve property type Fact for binding on flightMode6."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 72,
+                            "functionName": "fill",
+                            "line": 11,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 23,
+                            "functionName": "fill",
+                            "line": 26,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 20,
+                            "functionName": "valueText",
+                            "line": 30,
+                            "message": "Cannot access value for name flightMode1"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 13,
+                            "functionName": "valueText",
+                            "line": 35,
+                            "message": "Cannot access value for name flightMode2"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 11,
+                            "functionName": "valueText",
+                            "line": 40,
+                            "message": "Cannot access value for name flightMode3"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 12,
+                            "functionName": "valueText",
+                            "line": 45,
+                            "message": "Cannot access value for name flightMode4"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 11,
+                            "functionName": "valueText",
+                            "line": 50,
+                            "message": "Cannot access value for name flightMode5"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 11,
+                            "functionName": "valueText",
+                            "line": 55,
+                            "message": "Cannot access value for name flightMode6"
+                        }
+                    ],
+                    "filePath": "/qgc/src/AutoPilotPlugins/APM/APMFlightModesComponentSummary.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.AutoPilotPlugins.APM(AutoPilotPluginsAPMModule)"
+        }
+    ]
+}

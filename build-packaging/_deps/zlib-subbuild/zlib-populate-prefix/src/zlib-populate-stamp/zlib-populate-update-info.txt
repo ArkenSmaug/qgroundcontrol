@@ -1,0 +1,7 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The patch step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+command (connected)=/usr/local/bin/cmake;-Dcan_fetch=YES;-P;/qgc/build-packaging/_deps/zlib-subbuild/zlib-populate-prefix/tmp/zlib-populate-gitupdate.cmake
+command (disconnected)=/usr/local/bin/cmake;-Dcan_fetch=NO;-P;/qgc/build-packaging/_deps/zlib-subbuild/zlib-populate-prefix/tmp/zlib-populate-gitupdate.cmake
+work_dir=/qgc/build-packaging/cpm_modules/zlib/b6adfce2bc5987edc7cfab3490c73021e521991f

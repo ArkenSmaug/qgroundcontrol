@@ -1,0 +1,11 @@
+<RCC>
+  <qresource prefix="/json">
+    <file alias="APM-MavCmdInfoCommon.json">/qgc/src/FirmwarePlugin/APM/APM-MavCmdInfoCommon.json</file>
+    <file alias="APM-MavCmdInfoFixedWing.json">/qgc/src/FirmwarePlugin/APM/APM-MavCmdInfoFixedWing.json</file>
+    <file alias="APM-MavCmdInfoMultiRotor.json">/qgc/src/FirmwarePlugin/APM/APM-MavCmdInfoMultiRotor.json</file>
+    <file alias="APM-MavCmdInfoRover.json">/qgc/src/FirmwarePlugin/APM/APM-MavCmdInfoRover.json</file>
+    <file alias="APM-MavCmdInfoSub.json">/qgc/src/FirmwarePlugin/APM/APM-MavCmdInfoSub.json</file>
+    <file alias="APM-MavCmdInfoVTOL.json">/qgc/src/FirmwarePlugin/APM/APM-MavCmdInfoVTOL.json</file>
+  </qresource>
+</RCC>
+

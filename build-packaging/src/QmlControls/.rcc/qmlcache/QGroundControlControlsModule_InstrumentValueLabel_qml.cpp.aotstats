@@ -1,0 +1,255 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 2622,
+                            "functionName": "_rgFontSizes",
+                            "line": 22,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 140,
+                            "functionName": "_rgFontSizeRatios",
+                            "line": 23,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 64,
+                            "functionName": "_doubleDescent",
+                            "line": 24,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 60,
+                            "functionName": "_tightDefaultFontHeight",
+                            "line": 25,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 355,
+                            "functionName": "_rgFontSizeTightHeights",
+                            "line": 26,
+                            "message": "Cannot generate efficient code for LoadElement with non-list base type (component in /qgc/src/QmlControls/InstrumentValueLabel.qml)::_rgFontSizeRatios with type QVariant (adjusted to QJSValue, stored as QJSValue)"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 21,
+                            "functionName": "_tightHeight",
+                            "line": 27,
+                            "message": "Cannot load property factValueGrid from (component in /qgc/src/QmlControls/InstrumentValueLabel.qml)::instrumentValueData with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 180,
+                            "functionName": "_iconVisible",
+                            "line": 28,
+                            "message": "Cannot load property rangeType from (component in /qgc/src/QmlControls/InstrumentValueLabel.qml)::instrumentValueData with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 42,
+                            "functionName": "_color",
+                            "line": 29,
+                            "message": "Cannot load property currentColor from (component in /qgc/src/QmlControls/InstrumentValueLabel.qml)::instrumentValueData with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "colorGroupEnabled",
+                            "line": 31,
+                            "message": "Could not find property \"colorGroupEnabled\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 23,
+                            "functionName": "height",
+                            "line": 36,
+                            "message": "Cannot access value for name _tightHeight"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 13,
+                            "functionName": "width",
+                            "line": 37,
+                            "message": "Cannot access value for name _tightHeight"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 53,
+                            "functionName": "fillMode",
+                            "line": 39,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 15,
+                            "functionName": "color",
+                            "line": 42,
+                            "message": "Cannot access value for name _color"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 15,
+                            "functionName": "opacity",
+                            "line": 43,
+                            "message": "Cannot access value for name instrumentValueData"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 11,
+                            "functionName": "visible",
+                            "line": 44,
+                            "message": "Cannot access value for name _iconVisible"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 270,
+                            "functionName": "updateIcon",
+                            "line": 48,
+                            "message": "Cannot access value for name instrumentValueData"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 44,
+                            "functionName": "alignment",
+                            "line": 35,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 35,
+                            "functionName": "height",
+                            "line": 38,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 18,
+                            "functionName": "target",
+                            "line": 59,
+                            "message": "Cannot access value for name instrumentValueData"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 13,
+                            "durationMicroseconds": 58,
+                            "functionName": "onRangeTypeChanged",
+                            "line": 60,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 13,
+                            "durationMicroseconds": 47,
+                            "functionName": "onCurrentIconChanged",
+                            "line": 61,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 13,
+                            "durationMicroseconds": 42,
+                            "functionName": "onIconChanged",
+                            "line": 62,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 38,
+                            "functionName": "onCompleted",
+                            "line": 64,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 18,
+                            "functionName": "height",
+                            "line": 69,
+                            "message": "Cannot access value for name _tightHeight"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 15,
+                            "functionName": "text",
+                            "line": 71,
+                            "message": "Cannot access value for name instrumentValueData"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 11,
+                            "functionName": "color",
+                            "line": 72,
+                            "message": "Cannot access value for name _color"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 14,
+                            "functionName": "opacity",
+                            "line": 73,
+                            "message": "Cannot access value for name instrumentValueData"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 14,
+                            "functionName": "visible",
+                            "line": 74,
+                            "message": "Cannot access value for name _iconVisible"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 52,
+                            "functionName": "alignment",
+                            "line": 68,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 49,
+                            "functionName": "pointSize",
+                            "line": 70,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "/qgc/src/QmlControls/InstrumentValueLabel.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Controls(QGroundControlControlsModule)"
+        }
+    ]
+}

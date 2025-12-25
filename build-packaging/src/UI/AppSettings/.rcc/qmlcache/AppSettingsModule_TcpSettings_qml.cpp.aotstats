@@ -1,0 +1,119 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 144,
+                            "functionName": "rowSpacing",
+                            "line": 19,
+                            "message": "Cannot access value for name _rowSpacing"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 88,
+                            "functionName": "columnSpacing",
+                            "line": 20,
+                            "message": "Cannot access value for name _colSpacing"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 242,
+                            "functionName": "saveSettings",
+                            "line": 22,
+                            "message": "Cannot access value for name subEditConfig"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 31,
+                            "message": "Could not find property \"text\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 33,
+                            "functionName": "preferredWidth",
+                            "line": 30,
+                            "message": "Cannot access value for name _secondColumnWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 90,
+                            "functionName": "regularExpression",
+                            "line": 38,
+                            "message": "Cannot generate efficient code for MoveRegExp"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 46,
+                            "message": "Could not find property \"text\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "inputMethodHints",
+                            "line": 47,
+                            "message": "Could not find property \"inputMethodHints\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 35,
+                            "functionName": "preferredWidth",
+                            "line": 45,
+                            "message": "Cannot access value for name _secondColumnWidth"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 53,
+                            "functionName": "wrapMode",
+                            "line": 62,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 119,
+                            "functionName": "color",
+                            "line": 64,
+                            "message": "Cannot access value for name qgcPal"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 164,
+                            "functionName": "preferredWidth",
+                            "line": 59,
+                            "message": "Cannot access value for name _secondColumnWidth"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 2944,
+                            "functionName": "pointSize",
+                            "line": 61,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "/qgc/src/UI/AppSettings/TcpSettings.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.AppSettings(AppSettingsModule)"
+        }
+    ]
+}

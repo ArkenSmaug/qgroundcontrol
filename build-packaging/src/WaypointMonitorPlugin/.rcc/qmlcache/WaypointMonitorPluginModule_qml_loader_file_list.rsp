@@ -1,0 +1,7 @@
+--resource
+/qgc/build-packaging/src/WaypointMonitorPlugin/.qt/rcc/qmake_QGroundControl_WaypointMonitorPlugin.qrc
+--resource
+/qgc/build-packaging/src/WaypointMonitorPlugin/.qt/rcc/WaypointMonitorPluginModule_raw_qml_0.qrc
+/qml/QGroundControl/WaypointMonitorPlugin/WaypointMonitor.qml
+/qml/QGroundControl/WaypointMonitorPlugin/WaypointViolationWarning.qml
+/qml/QGroundControl/WaypointMonitorPlugin/WaypointViolationOverlay.qml

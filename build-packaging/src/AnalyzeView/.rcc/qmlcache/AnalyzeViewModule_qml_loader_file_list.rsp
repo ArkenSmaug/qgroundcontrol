@@ -1,0 +1,10 @@
+--resource
+/qgc/build-packaging/src/AnalyzeView/.qt/rcc/qmake_QGroundControl_AnalyzeView.qrc
+--resource
+/qgc/build-packaging/src/AnalyzeView/.qt/rcc/AnalyzeViewModule_raw_qml_0.qrc
+/qml/QGroundControl/AnalyzeView/AnalyzeView.qml
+/qml/QGroundControl/AnalyzeView/GeoTagPage.qml
+/qml/QGroundControl/AnalyzeView/LogDownloadPage.qml
+/qml/QGroundControl/AnalyzeView/MAVLinkConsolePage.qml
+/qml/QGroundControl/AnalyzeView/MAVLinkInspectorPage.qml
+/qml/QGroundControl/AnalyzeView/VibrationPage.qml

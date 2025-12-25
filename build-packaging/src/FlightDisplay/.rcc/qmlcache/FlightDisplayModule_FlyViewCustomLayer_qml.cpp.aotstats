@@ -1,0 +1,119 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 101,
+                            "functionName": "totalToolInsets",
+                            "line": 36,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 36,
+                            "functionName": "leftEdgeTopInset",
+                            "line": 42,
+                            "message": "Cannot access value for name parentToolInsets"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 14,
+                            "functionName": "leftEdgeCenterInset",
+                            "line": 43,
+                            "message": "Cannot access value for name parentToolInsets"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 13,
+                            "functionName": "leftEdgeBottomInset",
+                            "line": 44,
+                            "message": "Cannot access value for name parentToolInsets"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 12,
+                            "functionName": "rightEdgeTopInset",
+                            "line": 45,
+                            "message": "Cannot access value for name parentToolInsets"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 12,
+                            "functionName": "rightEdgeCenterInset",
+                            "line": 46,
+                            "message": "Cannot access value for name parentToolInsets"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 12,
+                            "functionName": "rightEdgeBottomInset",
+                            "line": 47,
+                            "message": "Cannot access value for name parentToolInsets"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 12,
+                            "functionName": "topEdgeLeftInset",
+                            "line": 48,
+                            "message": "Cannot access value for name parentToolInsets"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 12,
+                            "functionName": "topEdgeCenterInset",
+                            "line": 49,
+                            "message": "Cannot access value for name parentToolInsets"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 12,
+                            "functionName": "topEdgeRightInset",
+                            "line": 50,
+                            "message": "Cannot access value for name parentToolInsets"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 12,
+                            "functionName": "bottomEdgeLeftInset",
+                            "line": 51,
+                            "message": "Cannot access value for name parentToolInsets"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 12,
+                            "functionName": "bottomEdgeCenterInset",
+                            "line": 52,
+                            "message": "Cannot access value for name parentToolInsets"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 12,
+                            "functionName": "bottomEdgeRightInset",
+                            "line": 53,
+                            "message": "Cannot access value for name parentToolInsets"
+                        }
+                    ],
+                    "filePath": "/qgc/src/FlightDisplay/FlyViewCustomLayer.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.FlightDisplay(FlightDisplayModule)"
+        }
+    ]
+}

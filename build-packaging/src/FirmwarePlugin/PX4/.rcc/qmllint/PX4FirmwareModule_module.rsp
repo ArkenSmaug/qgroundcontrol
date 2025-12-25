@@ -1,0 +1,12 @@
+-I
+/qgc/build-packaging/qml
+-I
+/qgc/build-packaging/qml
+-I
+/qt/6.10.1/gcc_64/qml
+--resource
+/qgc/build-packaging/src/FirmwarePlugin/PX4/.qt/rcc/qmake_QGroundControl_FirmwarePlugin_PX4.qrc
+--resource
+/qgc/build-packaging/src/FirmwarePlugin/PX4/.qt/rcc/PX4FirmwareModule_raw_qml_0.qrc
+--module
+QGroundControl.FirmwarePlugin.PX4

@@ -1,0 +1,271 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 194,
+                            "functionName": "gpsRef",
+                            "line": 20,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 31,
+                            "functionName": "roll",
+                            "line": 22,
+                            "message": "Cannot load property roll from (component in /qgc/src/Viewer3D/Viewer3DQml/Drones/DroneModelDjiF450.qml)::vehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 16,
+                            "functionName": "pitch",
+                            "line": 23,
+                            "message": "Cannot load property pitch from (component in /qgc/src/Viewer3D/Viewer3DQml/Drones/DroneModelDjiF450.qml)::vehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 59,
+                            "functionName": "heading",
+                            "line": 24,
+                            "message": "Cannot load property heading from (component in /qgc/src/Viewer3D/Viewer3DQml/Drones/DroneModelDjiF450.qml)::vehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 50,
+                            "functionName": "pose_y",
+                            "line": 26,
+                            "message": "Cannot retrieve a non-object type by ID: geo2Enu"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 30,
+                            "functionName": "pose_z",
+                            "line": 27,
+                            "message": "Cannot load property altitudeRelative from (component in /qgc/src/Viewer3D/Viewer3DQml/Drones/DroneModelDjiF450.qml)::vehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 38,
+                            "functionName": "pose_x",
+                            "line": 28,
+                            "message": "Cannot retrieve a non-object type by ID: geo2Enu"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 15,
+                            "durationMicroseconds": 233,
+                            "functionName": "rotation",
+                            "line": 65,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method fromEulerAngles, returning QQuaternion -> call to method fromEulerAngles, returning QQuaternion"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 0,
+                            "functionName": "gpsRef",
+                            "line": 36,
+                            "message": "Could not find property \"gpsRef\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 0,
+                            "functionName": "coordinate",
+                            "line": 37,
+                            "message": "Could not find property \"coordinate\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 23,
+                            "durationMicroseconds": 37,
+                            "functionName": "text",
+                            "line": 47,
+                            "message": "Cannot access value for name vehicle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 23,
+                            "durationMicroseconds": 14,
+                            "functionName": "duration",
+                            "line": 72,
+                            "message": "Cannot access value for name _angleAnimationDuration"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 49,
+                            "functionName": "type",
+                            "line": 69,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 12,
+                            "durationMicroseconds": 44,
+                            "functionName": "x",
+                            "line": 77,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 12,
+                            "durationMicroseconds": 40,
+                            "functionName": "y",
+                            "line": 78,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 12,
+                            "durationMicroseconds": 40,
+                            "functionName": "z",
+                            "line": 79,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 27,
+                            "durationMicroseconds": 19,
+                            "functionName": "duration",
+                            "line": 86,
+                            "message": "Cannot access value for name _poseAnimationDuration"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 44,
+                            "functionName": "type",
+                            "line": 83,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 27,
+                            "durationMicroseconds": 15,
+                            "functionName": "duration",
+                            "line": 95,
+                            "message": "Cannot access value for name _poseAnimationDuration"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 65,
+                            "functionName": "type",
+                            "line": 92,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 27,
+                            "durationMicroseconds": 16,
+                            "functionName": "duration",
+                            "line": 104,
+                            "message": "Cannot access value for name _poseAnimationDuration"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 48,
+                            "functionName": "type",
+                            "line": 101,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 19,
+                            "durationMicroseconds": 261,
+                            "functionName": "rotation",
+                            "line": 114,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method fromEulerAngles, returning QQuaternion -> call to method fromEulerAngles, returning QQuaternion"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 27,
+                            "durationMicroseconds": 17,
+                            "functionName": "duration",
+                            "line": 121,
+                            "message": "Cannot access value for name _angleAnimationDuration"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 37,
+                            "functionName": "type",
+                            "line": 118,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 116,
+                            "functionName": "eulerRotation",
+                            "line": 133,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method vector3d, returning QVariant -> QVector3D stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 31,
+                            "durationMicroseconds": 112,
+                            "functionName": "position",
+                            "line": 135,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method vector3d, returning QVariant -> QVector3D stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 36,
+                            "durationMicroseconds": 97,
+                            "functionName": "eulerRotation",
+                            "line": 136,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method vector3d, returning QVariant -> QVector3D stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 38,
+                            "functionName": "flightMode",
+                            "line": 179,
+                            "message": "Cannot access value for name vehicle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 33,
+                            "functionName": "flightMode",
+                            "line": 182,
+                            "message": "Cannot access value for name vehicle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 31,
+                            "functionName": "flightMode",
+                            "line": 186,
+                            "message": "Cannot access value for name vehicle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 39,
+                            "functionName": "flightMode",
+                            "line": 190,
+                            "message": "Cannot access value for name vehicle"
+                        }
+                    ],
+                    "filePath": "/qgc/src/Viewer3D/Viewer3DQml/Drones/DroneModelDjiF450.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Viewer3D(Viewer3DModule)"
+        }
+    ]
+}

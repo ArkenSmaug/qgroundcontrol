@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="gamecontrollerdb.txt">/qgc/build-packaging/cpm_modules/sdl_gamecontrollerdb/df26e45208ba3957c7751b0f686509f2e22f9a5f/gamecontrollerdb.txt</file>
+  </qresource>
+</RCC>
+

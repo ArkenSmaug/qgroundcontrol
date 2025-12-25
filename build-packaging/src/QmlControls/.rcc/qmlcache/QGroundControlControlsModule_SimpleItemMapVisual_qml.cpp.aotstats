@@ -1,0 +1,383 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 110,
+                            "functionName": "_missionItem",
+                            "line": 29,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 5,
+                            "durationMicroseconds": 150,
+                            "functionName": "hideItemVisuals",
+                            "line": 35,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 5,
+                            "durationMicroseconds": 99,
+                            "functionName": "showItemVisuals",
+                            "line": 43,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 5,
+                            "durationMicroseconds": 65,
+                            "functionName": "hideDragArea",
+                            "line": 51,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 5,
+                            "durationMicroseconds": 69,
+                            "functionName": "showDragArea",
+                            "line": 58,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 39,
+                            "functionName": "updateDragArea",
+                            "line": 65,
+                            "message": "Cannot load property isCurrentItem from (component in /qgc/src/QmlControls/SimpleItemMapVisual.qml)::_missionItem with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 43,
+                            "functionName": "onCompleted",
+                            "line": 73,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 20,
+                            "functionName": "target",
+                            "line": 79,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 30,
+                            "functionName": "onIsCurrentItemChanged",
+                            "line": 81,
+                            "message": "method updateDragArea cannot be resolved."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 23,
+                            "functionName": "onSpecifiesCoordinateChanged",
+                            "line": 82,
+                            "message": "method updateDragArea cannot be resolved."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 33,
+                            "functionName": "target",
+                            "line": 86,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 0,
+                            "functionName": "onLoiterRadiusChanged",
+                            "line": 88,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 0,
+                            "functionName": "onCoordinateChanged",
+                            "line": 94,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 43,
+                            "functionName": "sourceComponent",
+                            "line": 107,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 19,
+                            "durationMicroseconds": 29,
+                            "functionName": "onLoaded",
+                            "line": 109,
+                            "message": "Cannot access value for name map"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 31,
+                            "functionName": "sourceComponent",
+                            "line": 122,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 19,
+                            "durationMicroseconds": 44,
+                            "functionName": "onLoaded",
+                            "line": 124,
+                            "message": "Cannot access value for name map"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 46,
+                            "functionName": "sourceComponent",
+                            "line": 138,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 19,
+                            "durationMicroseconds": 193,
+                            "functionName": "onLoaded",
+                            "line": 140,
+                            "message": "Cannot access value for name map"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 18,
+                            "functionName": "mapControl",
+                            "line": 153,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 14,
+                            "functionName": "itemIndicator",
+                            "line": 154,
+                            "message": "Cannot access value for name itemVisualLoader"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 14,
+                            "functionName": "itemCoordinate",
+                            "line": 155,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 13,
+                            "functionName": "visible",
+                            "line": 156,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 17,
+                            "functionName": "onItemCoordinateChanged",
+                            "line": 157,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 14,
+                            "functionName": "coordinate",
+                            "line": 165,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 12,
+                            "functionName": "visible",
+                            "line": 166,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 160,
+                            "functionName": "z",
+                            "line": 167,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 11,
+                            "functionName": "missionItem",
+                            "line": 168,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 12,
+                            "functionName": "sequenceNumber",
+                            "line": 169,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 50,
+                            "functionName": "onClicked",
+                            "line": 170,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 13,
+                            "functionName": "opacity",
+                            "line": 171,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 16,
+                            "functionName": "coordinate",
+                            "line": 180,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 39,
+                            "functionName": "visible",
+                            "line": 181,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 13,
+                            "durationMicroseconds": 62,
+                            "functionName": "handleLoiterRadiusChange",
+                            "line": 187,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 13,
+                            "durationMicroseconds": 14,
+                            "functionName": "handleCoordinateChange",
+                            "line": 194,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 15,
+                            "functionName": "onCoordinateChanged",
+                            "line": 198,
+                            "message": "Cannot retrieve a non-object type by ID: _mapCircle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 42,
+                            "durationMicroseconds": 15,
+                            "functionName": "mapControl",
+                            "line": 202,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 42,
+                            "durationMicroseconds": 6,
+                            "functionName": "mapCircle",
+                            "line": 203,
+                            "message": "Cannot retrieve a non-object type by ID: _mapCircle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 42,
+                            "durationMicroseconds": 170,
+                            "functionName": "borderColor",
+                            "line": 205,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 53,
+                            "functionName": "updateMissionItem",
+                            "line": 209,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "center",
+                            "line": 215,
+                            "message": "Could not find property \"center\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "interactive",
+                            "line": 216,
+                            "message": "Could not find property \"interactive\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClockwiseRotationChanged",
+                            "line": 218,
+                            "message": "Could not find signal \"clockwiseRotationChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 40,
+                            "durationMicroseconds": 13,
+                            "functionName": "target",
+                            "line": 222,
+                            "message": "Cannot retrieve a non-object type by ID: _mapCircle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 32,
+                            "functionName": "onRawValueChanged",
+                            "line": 223,
+                            "message": "Cannot access value for name blockSignals"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 36,
+                            "durationMicroseconds": 48,
+                            "functionName": "onCompleted",
+                            "line": 229,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "/qgc/src/QmlControls/SimpleItemMapVisual.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Controls(QGroundControlControlsModule)"
+        }
+    ]
+}

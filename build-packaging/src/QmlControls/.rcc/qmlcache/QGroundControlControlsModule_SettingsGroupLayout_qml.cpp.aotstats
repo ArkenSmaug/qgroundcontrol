@@ -1,0 +1,263 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 97,
+                            "functionName": "spacing",
+                            "line": 10,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 148,
+                            "functionName": "implicitWidth",
+                            "line": 11,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 84,
+                            "functionName": "implicitHeight",
+                            "line": 12,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 43,
+                            "durationMicroseconds": 149,
+                            "functionName": "defaultBorderColor",
+                            "line": 18,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 43,
+                            "durationMicroseconds": 29,
+                            "functionName": "outerBorderColor",
+                            "line": 19,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 2429,
+                            "functionName": "defaultHeadingPointSize",
+                            "line": 21,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 28,
+                            "functionName": "headingPointSize",
+                            "line": 22,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 54,
+                            "functionName": "_margins",
+                            "line": 29,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 25,
+                            "functionName": "visible",
+                            "line": 35,
+                            "message": "Cannot access value for name heading"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 13,
+                            "functionName": "leftMargin",
+                            "line": 32,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 12,
+                            "functionName": "text",
+                            "line": 38,
+                            "message": "Cannot access value for name heading"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 10,
+                            "functionName": "pointSize",
+                            "line": 39,
+                            "message": "Cannot access value for name headingPointSize"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 13,
+                            "functionName": "text",
+                            "line": 45,
+                            "message": "Cannot access value for name headingDescription"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 53,
+                            "functionName": "wrapMode",
+                            "line": 46,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 14,
+                            "functionName": "visible",
+                            "line": 48,
+                            "message": "Cannot access value for name headingDescription"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 38,
+                            "functionName": "pointSize",
+                            "line": 47,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 45,
+                            "functionName": "implicitWidth",
+                            "line": 55,
+                            "message": "Cannot access value for name showBorder"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 28,
+                            "functionName": "implicitHeight",
+                            "line": 56,
+                            "message": "Cannot access value for name showBorder"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 55,
+                            "functionName": "radius",
+                            "line": 60,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 13,
+                            "functionName": "color",
+                            "line": 58,
+                            "message": "Cannot access value for name outerBorderColor"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 14,
+                            "functionName": "width",
+                            "line": 59,
+                            "message": "Cannot access value for name showBorder"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 20,
+                            "durationMicroseconds": 44,
+                            "functionName": "model",
+                            "line": 63,
+                            "message": "Cannot access value for name showDividers"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 25,
+                            "functionName": "x",
+                            "line": 66,
+                            "message": "Cannot access value for name showBorder"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 51,
+                            "functionName": "y",
+                            "line": 67,
+                            "message": "Cannot load property y from (component in /qgc/src/QmlControls/SettingsGroupLayout.qml)::_contentItem with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 28,
+                            "functionName": "width",
+                            "line": 68,
+                            "message": "Cannot access value for name showBorder"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 116,
+                            "functionName": "color",
+                            "line": 70,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 24,
+                            "functionName": "_contentItem",
+                            "line": 72,
+                            "message": "Cannot access value for name _contentLayout"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 24,
+                            "functionName": "x",
+                            "line": 78,
+                            "message": "Cannot access value for name showBorder"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 20,
+                            "functionName": "y",
+                            "line": 79,
+                            "message": "Cannot access value for name showBorder"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 29,
+                            "functionName": "width",
+                            "line": 80,
+                            "message": "Cannot access value for name showBorder"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 23,
+                            "functionName": "spacing",
+                            "line": 81,
+                            "message": "Cannot access value for name _margins"
+                        }
+                    ],
+                    "filePath": "/qgc/src/QmlControls/SettingsGroupLayout.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Controls(QGroundControlControlsModule)"
+        }
+    ]
+}

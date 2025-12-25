@@ -1,0 +1,439 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 99,
+                            "functionName": "_gpsRef",
+                            "line": 19,
+                            "message": "Cannot load property qmlBackend from (component in /qgc/src/Viewer3D/Viewer3DQml/Models3D/Viewer3DModel.qml)::viewer3DManager with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 204,
+                            "functionName": "_viewer3DEnabled",
+                            "line": 24,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "movementSpeedAdjustment",
+                            "line": 27,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 72,
+                            "functionName": "rotateCamera",
+                            "line": 32,
+                            "message": "Cannot load property x from call to method vector2d, returning QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 1371,
+                            "functionName": "moveCamera",
+                            "line": 42,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "zoomCamera",
+                            "line": 61,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 32,
+                            "durationMicroseconds": 166,
+                            "functionName": "on_Viewer3DEnabledChanged",
+                            "line": 76,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 108,
+                            "functionName": "on_GpsRefChanged",
+                            "line": 84,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 13,
+                            "durationMicroseconds": 43,
+                            "functionName": "camera",
+                            "line": 90,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 31,
+                            "durationMicroseconds": 105,
+                            "functionName": "onViewer3DManagerChanged",
+                            "line": 216,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 46,
+                            "functionName": "backgroundMode",
+                            "line": 99,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 3230,
+                            "functionName": "width",
+                            "line": 109,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 60,
+                            "functionName": "bottom",
+                            "line": 105,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 31,
+                            "durationMicroseconds": 45,
+                            "functionName": "horizontalCenter",
+                            "line": 106,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 38,
+                            "functionName": "margins",
+                            "line": 107,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 17,
+                            "durationMicroseconds": 37,
+                            "functionName": "target",
+                            "line": 114,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 16,
+                            "durationMicroseconds": 41,
+                            "functionName": "value",
+                            "line": 116,
+                            "message": "Cannot load property textureDownloadProgress from QQuick3DLoader::item with type QObject."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 15,
+                            "durationMicroseconds": 78,
+                            "functionName": "when",
+                            "line": 117,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 22,
+                            "functionName": "textureDownloadProgress",
+                            "line": 124,
+                            "message": "Cannot retrieve a non-object type by ID: _terrainTextureManager"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 101,
+                            "functionName": "scale",
+                            "line": 129,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method vector3d, returning QVariant -> QVector3D stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "osmParser",
+                            "line": 133,
+                            "message": "Could not find property \"osmParser\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 95,
+                            "functionName": "scale",
+                            "line": 151,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method vector3d, returning QVariant -> QVector3D stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 36,
+                            "durationMicroseconds": 0,
+                            "functionName": "refCoordinate",
+                            "line": 155,
+                            "message": "Could not find property \"refCoordinate\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 42,
+                            "durationMicroseconds": 24,
+                            "functionName": "textureData",
+                            "line": 163,
+                            "message": "Cannot retrieve a non-object type by ID: _terrainTextureManager"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 28,
+                            "durationMicroseconds": 0,
+                            "functionName": "osmParser",
+                            "line": 171,
+                            "message": "Could not find property \"osmParser\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 0,
+                            "functionName": "onTextureGeometryDoneChanged",
+                            "line": 173,
+                            "message": "Could not find signal \"textureGeometryDoneChanged\"."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 45,
+                            "functionName": "sourceComponent",
+                            "line": 189,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 20,
+                            "durationMicroseconds": 161,
+                            "functionName": "model",
+                            "line": 195,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 27,
+                            "durationMicroseconds": 85,
+                            "functionName": "_vehicle",
+                            "line": 198,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 30,
+                            "durationMicroseconds": 35,
+                            "functionName": "_backendQml",
+                            "line": 199,
+                            "message": "Cannot access value for name viewer3DManager"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 40,
+                            "durationMicroseconds": 8,
+                            "functionName": "_planMasterController",
+                            "line": 200,
+                            "message": "Cannot retrieve a non-object type by ID: masterController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 28,
+                            "functionName": "onCompleted",
+                            "line": 204,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 38,
+                            "functionName": "sourceComponent",
+                            "line": 213,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 71,
+                            "functionName": "acceptedModifiers",
+                            "line": 229,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 66,
+                            "functionName": "acceptedButtons",
+                            "line": 230,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 18,
+                            "durationMicroseconds": 19,
+                            "functionName": "enabled",
+                            "line": 231,
+                            "message": "Cannot access value for name isViewer3DOpen"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 28,
+                            "durationMicroseconds": 236,
+                            "functionName": "onCentroidChanged",
+                            "line": 233,
+                            "message": "method moveCamera cannot be resolved."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 354,
+                            "functionName": "onActiveChanged",
+                            "line": 240,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 53,
+                            "functionName": "acceptedModifiers",
+                            "line": 256,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 60,
+                            "functionName": "acceptedButtons",
+                            "line": 257,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 130,
+                            "functionName": "acceptedDevices",
+                            "line": 258,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 18,
+                            "durationMicroseconds": 20,
+                            "functionName": "enabled",
+                            "line": 259,
+                            "message": "Cannot access value for name isViewer3DOpen"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 28,
+                            "durationMicroseconds": 225,
+                            "functionName": "onCentroidChanged",
+                            "line": 261,
+                            "message": "method rotateCamera cannot be resolved."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 385,
+                            "functionName": "onActiveChanged",
+                            "line": 268,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 18,
+                            "durationMicroseconds": 19,
+                            "functionName": "enabled",
+                            "line": 285,
+                            "message": "Cannot access value for name isViewer3DOpen"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 28,
+                            "durationMicroseconds": 210,
+                            "functionName": "onCentroidChanged",
+                            "line": 287,
+                            "message": "method rotateCamera cannot be resolved."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 392,
+                            "functionName": "onActiveChanged",
+                            "line": 294,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 31,
+                            "durationMicroseconds": 115,
+                            "functionName": "onActiveScaleChanged",
+                            "line": 303,
+                            "message": "method zoomCamera cannot be resolved."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 63,
+                            "functionName": "orientation",
+                            "line": 312,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 84,
+                            "functionName": "acceptedDevices",
+                            "line": 314,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 18,
+                            "durationMicroseconds": 18,
+                            "functionName": "enabled",
+                            "line": 315,
+                            "message": "Cannot access value for name isViewer3DOpen"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 18,
+                            "durationMicroseconds": 80,
+                            "functionName": "onWheel",
+                            "line": 317,
+                            "message": "method zoomCamera cannot be resolved."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 18,
+                            "durationMicroseconds": 24,
+                            "functionName": "onWheel",
+                            "line": 317,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "/qgc/src/Viewer3D/Viewer3DQml/Models3D/Viewer3DModel.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Viewer3D(Viewer3DModule)"
+        }
+    ]
+}

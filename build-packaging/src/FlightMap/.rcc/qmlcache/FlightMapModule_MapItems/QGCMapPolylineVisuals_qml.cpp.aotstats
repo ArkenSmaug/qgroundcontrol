@@ -1,0 +1,599 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 28,
+                            "functionName": "interactive",
+                            "line": 28,
+                            "message": "Cannot load property interactive from (component in /qgc/src/FlightMap/MapItems/QGCMapPolylineVisuals.qml)::mapPolyline with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 65,
+                            "functionName": "_instructionText",
+                            "line": 34,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 138,
+                            "functionName": "_zorderDragHandle",
+                            "line": 35,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 100,
+                            "functionName": "_zorderSplitHandle",
+                            "line": 36,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 33,
+                            "functionName": "_savedVertices",
+                            "line": 37,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 168,
+                            "functionName": "_addCommonVisuals",
+                            "line": 42,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 186,
+                            "functionName": "_addInteractiveVisuals",
+                            "line": 48,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 82,
+                            "functionName": "_defaultPolylineVertices",
+                            "line": 55,
+                            "message": "Cannot load property centerViewport from (component in /qgc/src/FlightMap/MapItems/QGCMapPolylineVisuals.qml)::mapControl with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 208,
+                            "functionName": "_resetPolyline",
+                            "line": 64,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 115,
+                            "functionName": "_saveCurrentVertices",
+                            "line": 73,
+                            "message": "Cannot load property count from (component in /qgc/src/FlightMap/MapItems/QGCMapPolylineVisuals.qml)::mapPolyline with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 169,
+                            "functionName": "_restorePreviousVertices",
+                            "line": 80,
+                            "message": "Cannot load property length from (component in /qgc/src/FlightMap/MapItems/QGCMapPolylineVisuals.qml)::_savedVertices with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 133,
+                            "functionName": "onInteractiveChanged",
+                            "line": 89,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 19,
+                            "functionName": "target",
+                            "line": 98,
+                            "message": "Cannot access value for name mapPolyline"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 0,
+                            "functionName": "onTraceModeChanged",
+                            "line": 99,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 80,
+                            "functionName": "onCompleted",
+                            "line": 110,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 30,
+                            "durationMicroseconds": 11,
+                            "functionName": "onDestruction",
+                            "line": 116,
+                            "message": "Type (component in /qgc/src/FlightMap/MapItems/QGCMapPolylineVisuals.qml)::mapPolyline with type QVariant does not have a property traceMode for writing"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 28,
+                            "durationMicroseconds": 171,
+                            "functionName": "onAcceptedForLoad",
+                            "line": 128,
+                            "message": "Cannot access value for name mapPolyline"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 29,
+                            "functionName": "onAcceptedForLoad",
+                            "line": 128,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 0,
+                            "functionName": "popUpWithIndex",
+                            "line": 139,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 0,
+                            "functionName": "onTriggered",
+                            "line": 148,
+                            "message": "Could not find signal \"triggered\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 0,
+                            "functionName": "onTriggered",
+                            "line": 153,
+                            "message": "Could not find signal \"triggered\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 38,
+                            "functionName": "onCoordinateChanged",
+                            "line": 161,
+                            "message": "Cannot access value for name mapPolyline"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 16,
+                            "functionName": "path",
+                            "line": 171,
+                            "message": "Cannot access value for name mapPolyline"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 12,
+                            "functionName": "visible",
+                            "line": 172,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 11,
+                            "functionName": "opacity",
+                            "line": 173,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 13,
+                            "functionName": "width",
+                            "line": 169,
+                            "message": "Cannot access value for name lineWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 9,
+                            "functionName": "color",
+                            "line": 170,
+                            "message": "Cannot access value for name lineColor"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 13,
+                            "functionName": "z",
+                            "line": 184,
+                            "message": "Cannot access value for name _zorderSplitHandle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 11,
+                            "functionName": "opacity",
+                            "line": 185,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 82,
+                            "functionName": "x",
+                            "line": 182,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 63,
+                            "functionName": "y",
+                            "line": 183,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 25,
+                            "functionName": "onClicked",
+                            "line": 190,
+                            "message": "Cannot access value for name mapPolyline"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 20,
+                            "durationMicroseconds": 15,
+                            "functionName": "model",
+                            "line": 199,
+                            "message": "Cannot access value for name mapPolyline"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 14,
+                            "functionName": "_vertices",
+                            "line": 203,
+                            "message": "Cannot access value for name mapPolyline"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 12,
+                            "functionName": "opacity",
+                            "line": 205,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 83,
+                            "functionName": "_setHandlePosition",
+                            "line": 207,
+                            "message": "Cannot access value for name index"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 40,
+                            "durationMicroseconds": 98,
+                            "functionName": "onCompleted",
+                            "line": 214,
+                            "message": "Cannot access value for name index"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 42,
+                            "durationMicroseconds": 104,
+                            "functionName": "onDestruction",
+                            "line": 223,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 20,
+                            "functionName": "mapControl",
+                            "line": 237,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 11,
+                            "functionName": "z",
+                            "line": 239,
+                            "message": "Cannot access value for name _zorderDragHandle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 11,
+                            "functionName": "opacity",
+                            "line": 240,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 39,
+                            "functionName": "onItemCoordinateChanged",
+                            "line": 248,
+                            "message": "Cannot access value for name mapPolyline"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 15,
+                            "functionName": "onClicked",
+                            "line": 255,
+                            "message": "Cannot access value for name menu"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 36,
+                            "durationMicroseconds": 41,
+                            "functionName": "onCompleted",
+                            "line": 246,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 14,
+                            "functionName": "z",
+                            "line": 269,
+                            "message": "Cannot access value for name _zorderDragHandle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 12,
+                            "functionName": "opacity",
+                            "line": 270,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 79,
+                            "functionName": "x",
+                            "line": 267,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 63,
+                            "functionName": "y",
+                            "line": 268,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 2799,
+                            "functionName": "width",
+                            "line": 276,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 29,
+                            "functionName": "height",
+                            "line": 277,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 39,
+                            "functionName": "radius",
+                            "line": 278,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 107,
+                            "functionName": "color",
+                            "line": 279,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 88,
+                            "functionName": "color",
+                            "line": 280,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 20,
+                            "durationMicroseconds": 26,
+                            "functionName": "model",
+                            "line": 291,
+                            "message": "Cannot access value for name mapPolyline"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 40,
+                            "durationMicroseconds": 29,
+                            "functionName": "_visuals",
+                            "line": 294,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 17,
+                            "functionName": "opacity",
+                            "line": 296,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 40,
+                            "durationMicroseconds": 183,
+                            "functionName": "onCompleted",
+                            "line": 298,
+                            "message": "Cannot access value for name dragHandleComponent"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 42,
+                            "durationMicroseconds": 123,
+                            "functionName": "onDestruction",
+                            "line": 309,
+                            "message": "Cannot load property length from (component in /qgc/src/FlightMap/MapItems/QGCMapPolylineVisuals.qml)::_visuals with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 22,
+                            "functionName": "y",
+                            "line": 325,
+                            "message": "Cannot access value for name mapControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 102,
+                            "functionName": "z",
+                            "line": 326,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 15,
+                            "functionName": "availableWidth",
+                            "line": 327,
+                            "message": "Cannot access value for name mapControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 13,
+                            "functionName": "horizontalCenter",
+                            "line": 323,
+                            "message": "Cannot access value for name mapControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 28,
+                            "functionName": "horizontalCenterOffset",
+                            "line": 324,
+                            "message": "Cannot access value for name mapControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 332,
+                            "message": "Could not find property \"visible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 333,
+                            "message": "Could not find signal \"clicked\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 338,
+                            "message": "Could not find property \"text\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 28,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 339,
+                            "message": "Could not find signal \"clicked\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 356,
+                            "message": "Could not find signal \"clicked\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 357,
+                            "message": "Could not find property \"visible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 164,
+                            "functionName": "z",
+                            "line": 369,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 133,
+                            "functionName": "onClicked",
+                            "line": 371,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 27,
+                            "functionName": "onClicked",
+                            "line": 371,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 17,
+                            "functionName": "fill",
+                            "line": 367,
+                            "message": "Cannot access value for name mapControl"
+                        }
+                    ],
+                    "filePath": "/qgc/src/FlightMap/MapItems/QGCMapPolylineVisuals.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.FlightMap(FlightMapModule)"
+        }
+    ]
+}

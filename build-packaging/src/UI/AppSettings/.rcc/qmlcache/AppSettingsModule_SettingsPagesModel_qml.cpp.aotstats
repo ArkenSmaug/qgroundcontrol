@@ -1,0 +1,271 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 20,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 20,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 27,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 27,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 34,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 34,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 41,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 41,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 48,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 48,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 55,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 55,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 61,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 61,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 70,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 70,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 77,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 77,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 84,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 84,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 96,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 96,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 103,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 103,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 110,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 110,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 117,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 117,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 124,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 124,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 131,
+                            "message": "Could not find property \"pageVisible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "pageVisible",
+                            "line": 131,
+                            "message": "Could not find property \"pageVisible\"."
+                        }
+                    ],
+                    "filePath": "/qgc/src/UI/AppSettings/SettingsPagesModel.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.AppSettings(AppSettingsModule)"
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 14,
+                            "durationMicroseconds": 2437,
+                            "functionName": "spacing",
+                            "line": 22,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 27,
+                            "functionName": "preferredWidth",
+                            "line": 31,
+                            "message": "Cannot access value for name labelPreferredWidth"
+                        }
+                    ],
+                    "filePath": "/qgc/src/QmlControls/LabelledLabel.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Controls(QGroundControlControlsModule)"
+        }
+    ]
+}

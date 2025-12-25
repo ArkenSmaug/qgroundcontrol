@@ -1,0 +1,255 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 153,
+                            "functionName": "_firmware34",
+                            "line": 13,
+                            "message": "Cannot access value for name globals"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafeBatteryEnable",
+                            "line": 18,
+                            "message": "Cannot resolve property type Fact for binding on _failsafeBatteryEnable."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafeEKFEnable",
+                            "line": 19,
+                            "message": "Cannot resolve property type Fact for binding on _failsafeEKFEnable."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafeGCSEnable",
+                            "line": 20,
+                            "message": "Cannot resolve property type Fact for binding on _failsafeGCSEnable."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafeLeakEnable",
+                            "line": 21,
+                            "message": "Cannot resolve property type Fact for binding on _failsafeLeakEnable."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafePilotEnable",
+                            "line": 22,
+                            "message": "Cannot resolve property type Fact for binding on _failsafePilotEnable."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafePressureEnable",
+                            "line": 23,
+                            "message": "Cannot resolve property type Fact for binding on _failsafePressureEnable."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafeTemperatureEnable",
+                            "line": 24,
+                            "message": "Cannot resolve property type Fact for binding on _failsafeTemperatureEnable."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafePressureThreshold",
+                            "line": 27,
+                            "message": "Cannot resolve property type Fact for binding on _failsafePressureThreshold."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafeTemperatureThreshold",
+                            "line": 28,
+                            "message": "Cannot resolve property type Fact for binding on _failsafeTemperatureThreshold."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafePilotTimeout",
+                            "line": 29,
+                            "message": "Cannot resolve property type Fact for binding on _failsafePilotTimeout."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafeLeakPin",
+                            "line": 30,
+                            "message": "Cannot resolve property type Fact for binding on _failsafeLeakPin."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafeLeakLogic",
+                            "line": 31,
+                            "message": "Cannot resolve property type Fact for binding on _failsafeLeakLogic."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafeEKFThreshold",
+                            "line": 32,
+                            "message": "Cannot resolve property type Fact for binding on _failsafeEKFThreshold."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafeBatteryVoltage",
+                            "line": 33,
+                            "message": "Cannot resolve property type Fact for binding on _failsafeBatteryVoltage."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafeBatteryCapacity",
+                            "line": 34,
+                            "message": "Cannot resolve property type Fact for binding on _failsafeBatteryCapacity."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "_armingCheck",
+                            "line": 36,
+                            "message": "Cannot resolve property type Fact for binding on _armingCheck."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 74,
+                            "functionName": "fill",
+                            "line": 11,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 27,
+                            "functionName": "fill",
+                            "line": 39,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 48,
+                            "functionName": "valueText",
+                            "line": 43,
+                            "message": "Cannot access value for name _armingCheck"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 17,
+                            "functionName": "valueText",
+                            "line": 47,
+                            "message": "Cannot access value for name _failsafeGCSEnable"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 14,
+                            "functionName": "valueText",
+                            "line": 51,
+                            "message": "Cannot access value for name _failsafeLeakEnable"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 13,
+                            "functionName": "visible",
+                            "line": 54,
+                            "message": "Cannot access value for name _firmware34"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 41,
+                            "functionName": "valueText",
+                            "line": 56,
+                            "message": "Cannot access value for name _firmware34"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 12,
+                            "functionName": "visible",
+                            "line": 69,
+                            "message": "Cannot access value for name _firmware34"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 27,
+                            "functionName": "valueText",
+                            "line": 71,
+                            "message": "Cannot access value for name _firmware34"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 13,
+                            "functionName": "visible",
+                            "line": 74,
+                            "message": "Cannot access value for name _firmware34"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 27,
+                            "functionName": "valueText",
+                            "line": 76,
+                            "message": "Cannot access value for name _firmware34"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 13,
+                            "functionName": "valueText",
+                            "line": 80,
+                            "message": "Cannot access value for name _failsafeTemperatureEnable"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 14,
+                            "functionName": "valueText",
+                            "line": 84,
+                            "message": "Cannot access value for name _failsafePressureEnable"
+                        }
+                    ],
+                    "filePath": "/qgc/src/AutoPilotPlugins/APM/APMSafetyComponentSummarySub.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.AutoPilotPlugins.APM(AutoPilotPluginsAPMModule)"
+        }
+    ]
+}

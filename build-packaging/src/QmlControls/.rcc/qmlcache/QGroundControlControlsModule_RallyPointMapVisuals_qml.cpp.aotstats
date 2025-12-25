@@ -1,0 +1,183 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 8,
+                            "durationMicroseconds": 142,
+                            "functionName": "z",
+                            "line": 24,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 67,
+                            "functionName": "_interactive",
+                            "line": 31,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 11,
+                            "functionName": "_rallyPointsSupported",
+                            "line": 33,
+                            "message": "Cannot load property supported from (component in /qgc/src/QmlControls/RallyPointMapVisuals.qml)::myRallyPointController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 6,
+                            "functionName": "_rallyPoints",
+                            "line": 34,
+                            "message": "Cannot load property points from (component in /qgc/src/QmlControls/RallyPointMapVisuals.qml)::myRallyPointController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 99,
+                            "functionName": "onCompleted",
+                            "line": 36,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 30,
+                            "durationMicroseconds": 47,
+                            "functionName": "onDestruction",
+                            "line": 40,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 20,
+                            "functionName": "mapControl",
+                            "line": 48,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 6,
+                            "functionName": "itemCoordinate",
+                            "line": 49,
+                            "message": "Cannot load property coordinate from (component in /qgc/src/QmlControls/RallyPointMapVisuals.qml)::rallyPointObject with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 38,
+                            "functionName": "visible",
+                            "line": 50,
+                            "message": "Cannot access value for name myRallyPointController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 10,
+                            "functionName": "onItemCoordinateChanged",
+                            "line": 54,
+                            "message": "Type (component in /qgc/src/QmlControls/RallyPointMapVisuals.qml)::rallyPointObject with type QVariant does not have a property coordinate for writing"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 109,
+                            "functionName": "z",
+                            "line": 65,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 12,
+                            "functionName": "opacity",
+                            "line": 66,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 31,
+                            "functionName": "x",
+                            "line": 63,
+                            "message": "Cannot load property anchorPointX from (component in /qgc/src/QmlControls/RallyPointMapVisuals.qml)::sourceItem with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 25,
+                            "functionName": "y",
+                            "line": 64,
+                            "message": "Cannot load property anchorPointY from (component in /qgc/src/QmlControls/RallyPointMapVisuals.qml)::sourceItem with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 344,
+                            "functionName": "checked",
+                            "line": 73,
+                            "message": "Cannot access value for name _editingLayer"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 25,
+                            "functionName": "onClicked",
+                            "line": 75,
+                            "message": "Cannot access value for name myRallyPointController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 20,
+                            "durationMicroseconds": 10,
+                            "functionName": "model",
+                            "line": 85,
+                            "message": "Cannot access value for name _rallyPoints"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 13,
+                            "functionName": "opacity",
+                            "line": 88,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 40,
+                            "durationMicroseconds": 32,
+                            "functionName": "_visuals",
+                            "line": 89,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 40,
+                            "durationMicroseconds": 143,
+                            "functionName": "onCompleted",
+                            "line": 91,
+                            "message": "Cannot access value for name rallyPointComponent"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 42,
+                            "durationMicroseconds": 108,
+                            "functionName": "onDestruction",
+                            "line": 102,
+                            "message": "Cannot load property length from (component in /qgc/src/QmlControls/RallyPointMapVisuals.qml)::_visuals with type QVariant."
+                        }
+                    ],
+                    "filePath": "/qgc/src/QmlControls/RallyPointMapVisuals.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Controls(QGroundControlControlsModule)"
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+AutoPilotPluginsAPMModule_autogen/timestamp: \
+	/qgc/src/AutoPilotPlugins/APM/CMakeLists.txt \
+	/qt/6.10.1/gcc_64/lib/cmake/Qt6Core/Qt6CoreConfigureFileTemplate.in \
+	/qt/6.10.1/gcc_64/lib/cmake/Qt6Core/Qt6CoreResourceInit.in.cpp \
+	/qt/6.10.1/gcc_64/lib/cmake/Qt6Qml/Qt6QmlModuleDirMappingTemplate.qrc.in \
+	/qt/6.10.1/gcc_64/lib/cmake/Qt6Qml/Qt6qmldirTemplate.cmake.in \
+	/usr/local/bin/cmake

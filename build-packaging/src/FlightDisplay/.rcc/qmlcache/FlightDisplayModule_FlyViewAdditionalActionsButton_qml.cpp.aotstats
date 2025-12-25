@@ -1,0 +1,87 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 23,
+                            "message": "Could not find property \"visible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 47,
+                            "functionName": "_guidedController",
+                            "line": 26,
+                            "message": "Cannot access value for name globals"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 27,
+                            "durationMicroseconds": 12,
+                            "functionName": "guidedController",
+                            "line": 29,
+                            "message": "Cannot access value for name _guidedController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 0,
+                            "functionName": "actionFileNameFact",
+                            "line": 33,
+                            "message": "Could not find property \"actionFileNameFact\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 43,
+                            "durationMicroseconds": 42,
+                            "functionName": "anyActionAvailable",
+                            "line": 35,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 27,
+                            "durationMicroseconds": 10,
+                            "functionName": "guidedController",
+                            "line": 39,
+                            "message": "Cannot access value for name _guidedController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 13,
+                            "functionName": "additionalActions",
+                            "line": 44,
+                            "message": "Cannot access value for name _additionalActions"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 13,
+                            "functionName": "mavlinkActions",
+                            "line": 45,
+                            "message": "Cannot access value for name _mavlinkActions"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 10,
+                            "functionName": "customActions",
+                            "line": 46,
+                            "message": "Cannot access value for name _customActions"
+                        }
+                    ],
+                    "filePath": "/qgc/src/FlightDisplay/FlyViewAdditionalActionsButton.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.FlightDisplay(FlightDisplayModule)"
+        }
+    ]
+}

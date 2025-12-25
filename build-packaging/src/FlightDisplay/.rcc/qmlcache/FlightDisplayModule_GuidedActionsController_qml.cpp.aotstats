@@ -1,0 +1,823 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 65,
+                            "durationMicroseconds": 199,
+                            "functionName": "setWaypointMessage",
+                            "line": 83,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 65,
+                            "durationMicroseconds": 91,
+                            "functionName": "setFlightModeMessage",
+                            "line": 91,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 3924,
+                            "functionName": "_activeVehicle",
+                            "line": 126,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 380,
+                            "functionName": "_flyViewSettings",
+                            "line": 127,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 352,
+                            "functionName": "_unitsConversion",
+                            "line": 128,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 1771,
+                            "functionName": "_useChecklist",
+                            "line": 129,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 385,
+                            "functionName": "_enforceChecklist",
+                            "line": 130,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 305,
+                            "functionName": "_checklistPassed",
+                            "line": 131,
+                            "message": "Cannot load property checkListState from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 29,
+                            "functionName": "_canArm",
+                            "line": 132,
+                            "message": "Cannot load property healthAndArmingCheckReport from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 24,
+                            "functionName": "_canTakeoff",
+                            "line": 133,
+                            "message": "Cannot load property healthAndArmingCheckReport from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 23,
+                            "functionName": "_canStartMission",
+                            "line": 134,
+                            "message": "Cannot load property healthAndArmingCheckReport from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 10,
+                            "functionName": "_initialConnectComplete",
+                            "line": 135,
+                            "message": "Cannot load property initialConnectComplete from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 123,
+                            "functionName": "showEmergenyStop",
+                            "line": 137,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 67,
+                            "functionName": "showArm",
+                            "line": 138,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 45,
+                            "functionName": "showForceArm",
+                            "line": 139,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 67,
+                            "functionName": "showDisarm",
+                            "line": 140,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 22,
+                            "functionName": "showRTL",
+                            "line": 141,
+                            "message": "Cannot load property guidedModeSupported from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 18,
+                            "functionName": "showTakeoff",
+                            "line": 142,
+                            "message": "Cannot load property takeoffVehicleSupported from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 27,
+                            "functionName": "showLand",
+                            "line": 143,
+                            "message": "Cannot load property guidedModeSupported from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 154,
+                            "functionName": "showStartMission",
+                            "line": 144,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 234,
+                            "functionName": "showContinueMission",
+                            "line": 145,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 29,
+                            "functionName": "showPause",
+                            "line": 146,
+                            "message": "Cannot load property pauseVehicleSupported from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 19,
+                            "functionName": "showChangeAlt",
+                            "line": 147,
+                            "message": "Cannot load property guidedModeSupported from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 31,
+                            "functionName": "showChangeLoiterRadius",
+                            "line": 148,
+                            "message": "Cannot load property guidedModeSupported from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 25,
+                            "functionName": "showChangeSpeed",
+                            "line": 149,
+                            "message": "Cannot load property guidedModeSupported from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 55,
+                            "functionName": "showOrbit",
+                            "line": 150,
+                            "message": "Cannot load property homePosition from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 84,
+                            "functionName": "showROI",
+                            "line": 151,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 67,
+                            "functionName": "showLandAbort",
+                            "line": 152,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 48,
+                            "functionName": "showGotoLocation",
+                            "line": 153,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 23,
+                            "functionName": "showSetHome",
+                            "line": 154,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 400,
+                            "functionName": "showSetEstimatorOrigin",
+                            "line": 155,
+                            "message": "Cannot load property sensorsPresentBits from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 43,
+                            "functionName": "showChangeHeading",
+                            "line": 156,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 50,
+                            "functionName": "changeSpeedTitle",
+                            "line": 158,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 719,
+                            "functionName": "changeSpeedMessage",
+                            "line": 159,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 248,
+                            "functionName": "showResumeMission",
+                            "line": 162,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 12,
+                            "functionName": "guidedUIVisible",
+                            "line": 164,
+                            "message": "Cannot load property visible from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::confirmDialog with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 448,
+                            "functionName": "_corePlugin",
+                            "line": 166,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 369,
+                            "functionName": "_corePluginOptions",
+                            "line": 167,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 3960,
+                            "functionName": "_guidedActionsEnabled",
+                            "line": 168,
+                            "message": "Cannot load property guidedActionsRequireRCRSSI from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_corePluginOptions with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 17,
+                            "functionName": "_flightMode",
+                            "line": 169,
+                            "message": "Cannot load property flightMode from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 8,
+                            "functionName": "_missionAvailable",
+                            "line": 170,
+                            "message": "Cannot load property containsItems from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::missionController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 136,
+                            "functionName": "_missionActive",
+                            "line": 171,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 13,
+                            "functionName": "_vehicleArmed",
+                            "line": 172,
+                            "message": "Cannot load property armed from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 9,
+                            "functionName": "_vehicleFlying",
+                            "line": 173,
+                            "message": "Cannot load property flying from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 9,
+                            "functionName": "_vehicleLanding",
+                            "line": 174,
+                            "message": "Cannot load property landing from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 6,
+                            "functionName": "_missionItemCount",
+                            "line": 179,
+                            "message": "Cannot load property missionItemCount from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::missionController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 5,
+                            "functionName": "_currentMissionIndex",
+                            "line": 180,
+                            "message": "Cannot load property currentMissionIndex from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::missionController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 5,
+                            "functionName": "_resumeMissionIndex",
+                            "line": 181,
+                            "message": "Cannot load property resumeMissionIndex from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::missionController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 10,
+                            "functionName": "_hideEmergenyStop",
+                            "line": 182,
+                            "message": "Cannot load property flyView from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_corePluginOptions with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 8,
+                            "functionName": "_hideOrbit",
+                            "line": 183,
+                            "message": "Cannot load property flyView from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_corePluginOptions with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 8,
+                            "functionName": "_hideROI",
+                            "line": 184,
+                            "message": "Cannot load property flyView from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_corePluginOptions with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 24,
+                            "functionName": "_rcRSSIAvailable",
+                            "line": 186,
+                            "message": "Cannot load property rcRSSI from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 14,
+                            "functionName": "_fixedWingOnApproach",
+                            "line": 187,
+                            "message": "Cannot load property fixedWing from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 9,
+                            "functionName": "_vehicleInFwdFlight",
+                            "line": 188,
+                            "message": "Cannot load property inFwdFlight from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 22,
+                            "functionName": "_speedLimitsAvailable",
+                            "line": 189,
+                            "message": "Cannot load property haveFWSpeedLimits from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 9,
+                            "functionName": "__guidedModeSupported",
+                            "line": 192,
+                            "message": "Cannot load property guidedModeSupported from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 9,
+                            "functionName": "__pauseVehicleSupported",
+                            "line": 193,
+                            "message": "Cannot load property pauseVehicleSupported from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 13,
+                            "functionName": "__roiSupported",
+                            "line": 194,
+                            "message": "Cannot load property roiModeSupported from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 12,
+                            "functionName": "__orbitSupported",
+                            "line": 195,
+                            "message": "Cannot load property orbitModeSupported from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 31,
+                            "functionName": "__flightMode",
+                            "line": 196,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 26,
+                            "functionName": "_customController",
+                            "line": 202,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 464,
+                            "functionName": "_isGuidedActionsControllerLogEnabled",
+                            "line": 204,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 5,
+                            "durationMicroseconds": 104467,
+                            "functionName": "_outputState",
+                            "line": 208,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "setupSlider",
+                            "line": 214,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 50,
+                            "functionName": "on_ActiveVehicleChanged",
+                            "line": 250,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 24,
+                            "functionName": "on_VehicleArmedChanged",
+                            "line": 253,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 20,
+                            "functionName": "on_VehicleInRTLModeChanged",
+                            "line": 254,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 18,
+                            "functionName": "on_VehiclePausedChanged",
+                            "line": 255,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 18,
+                            "functionName": "on__FlightModeChanged",
+                            "line": 256,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 18,
+                            "functionName": "on__GuidedModeSupportedChanged",
+                            "line": 257,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 22,
+                            "functionName": "on__PauseVehicleSupportedChanged",
+                            "line": 258,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 20,
+                            "functionName": "on__RoiSupportedChanged",
+                            "line": 259,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 20,
+                            "functionName": "on__OrbitSupportedChanged",
+                            "line": 260,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 20,
+                            "functionName": "on_MissionItemCountChanged",
+                            "line": 261,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 20,
+                            "functionName": "on_MissionActiveChanged",
+                            "line": 262,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 36,
+                            "durationMicroseconds": 130,
+                            "functionName": "on_CurrentMissionIndexChanged",
+                            "line": 264,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 140,
+                            "functionName": "on_ResumeMissionIndexChanged",
+                            "line": 269,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 157,
+                            "functionName": "onShowResumeMissionChanged",
+                            "line": 274,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 235,
+                            "functionName": "onShowStartMissionChanged",
+                            "line": 280,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 227,
+                            "functionName": "onShowContinueMissionChanged",
+                            "line": 289,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 23,
+                            "durationMicroseconds": 145,
+                            "functionName": "onShowRTLChanged",
+                            "line": 298,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 149,
+                            "functionName": "onShowChangeAltChanged",
+                            "line": 304,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 23,
+                            "durationMicroseconds": 157,
+                            "functionName": "onShowROIChanged",
+                            "line": 310,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 150,
+                            "functionName": "onShowOrbitChanged",
+                            "line": 316,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 32,
+                            "durationMicroseconds": 158,
+                            "functionName": "onShowGotoLocationChanged",
+                            "line": 322,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 97,
+                            "functionName": "onShowLandAbortChanged",
+                            "line": 328,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 94,
+                            "functionName": "on_VehicleFlyingChanged",
+                            "line": 334,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 27,
+                            "durationMicroseconds": 101,
+                            "functionName": "on_FlightModeChanged",
+                            "line": 345,
+                            "message": "Cannot load property pauseFlightMode from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 487,
+                            "functionName": "armVehicleRequest",
+                            "line": 364,
+                            "message": "Cannot load property armingAllowed from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::redZoneArmPrevention with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 295,
+                            "functionName": "forceArmVehicleRequest",
+                            "line": 374,
+                            "message": "Cannot load property armingAllowed from (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::redZoneArmPrevention with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 111,
+                            "functionName": "disarmVehicleRequest",
+                            "line": 384,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 18,
+                            "functionName": "closeAll",
+                            "line": 393,
+                            "message": "Type (component in /qgc/src/FlightDisplay/GuidedActionsController.qml)::confirmDialog with type QVariant does not have a property visible for writing"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "confirmAction",
+                            "line": 399,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "executeAction",
+                            "line": 587,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 38,
+                            "functionName": "onCompleted",
+                            "line": 252,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 19,
+                            "functionName": "target",
+                            "line": 353,
+                            "message": "Cannot access value for name missionController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 39,
+                            "functionName": "onResumeMissionUploadFail",
+                            "line": 354,
+                            "message": "Cannot access value for name actionResumeMissionUploadFail"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 32,
+                            "functionName": "target",
+                            "line": 358,
+                            "message": "Cannot access value for name mainWindow"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 31,
+                            "functionName": "onArmVehicleRequest",
+                            "line": 359,
+                            "message": "method armVehicleRequest cannot be resolved."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 31,
+                            "functionName": "onForceArmVehicleRequest",
+                            "line": 360,
+                            "message": "method forceArmVehicleRequest cannot be resolved."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 28,
+                            "functionName": "onDisarmVehicleRequest",
+                            "line": 361,
+                            "message": "method disarmVehicleRequest cannot be resolved."
+                        }
+                    ],
+                    "filePath": "/qgc/src/FlightDisplay/GuidedActionsController.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.FlightDisplay(FlightDisplayModule)"
+        }
+    ]
+}

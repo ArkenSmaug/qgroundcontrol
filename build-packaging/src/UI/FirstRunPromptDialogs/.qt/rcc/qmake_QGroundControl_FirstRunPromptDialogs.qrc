@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qml/QGroundControl/FirstRunPromptDialogs">
+    <file alias="qmldir">/qgc/build-packaging/qml/QGroundControl/FirstRunPromptDialogs/qmldir</file>
+  </qresource>
+</RCC>
+

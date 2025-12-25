@@ -1,0 +1,63 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 187,
+                            "functionName": "z",
+                            "line": 26,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 102,
+                            "functionName": "path",
+                            "line": 27,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method _calcMissionLinePath, returning QVariant -> QList<QGeoCoordinate> stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 181,
+                            "functionName": "_terrainCollision",
+                            "line": 29,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 139,
+                            "functionName": "_showSpecialVisual",
+                            "line": 30,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 1244,
+                            "functionName": "_calcMissionLinePath",
+                            "line": 34,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 120,
+                            "functionName": "color",
+                            "line": 23,
+                            "message": "Cannot access value for name QGroundControl"
+                        }
+                    ],
+                    "filePath": "/qgc/src/FlightMap/MapItems/MissionLineView.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.FlightMap(FlightMapModule)"
+        }
+    ]
+}

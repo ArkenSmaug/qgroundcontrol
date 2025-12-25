@@ -1,0 +1,1127 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 146,
+                            "functionName": "_missionItem",
+                            "line": 35,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 64,
+                            "functionName": "_dragAreas",
+                            "line": 37,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 16,
+                            "functionName": "_landingAltitudeMeters",
+                            "line": 43,
+                            "message": "Cannot load property landingAltitude from (component in /qgc/src/QmlControls/FWLandingPatternMapVisual.qml)::_missionItem with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 8,
+                            "functionName": "_finalApproachAltitudeMeters",
+                            "line": 44,
+                            "message": "Cannot load property finalApproachAltitude from (component in /qgc/src/QmlControls/FWLandingPatternMapVisual.qml)::_missionItem with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 8,
+                            "functionName": "_useLoiterToAlt",
+                            "line": 45,
+                            "message": "Cannot load property useLoiterToAlt from (component in /qgc/src/QmlControls/FWLandingPatternMapVisual.qml)::_missionItem with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 18,
+                            "functionName": "_landingAreaBearing",
+                            "line": 46,
+                            "message": "Cannot load property landingCoordinate from (component in /qgc/src/QmlControls/FWLandingPatternMapVisual.qml)::_missionItem with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 74,
+                            "functionName": "_calcGlideSlopeHeights",
+                            "line": 48,
+                            "message": "Cannot load property landingCoordinate from (component in /qgc/src/QmlControls/FWLandingPatternMapVisual.qml)::_missionItem with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 5,
+                            "durationMicroseconds": 57,
+                            "functionName": "hideItemVisuals",
+                            "line": 64,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 88,
+                            "functionName": "showItemVisuals",
+                            "line": 68,
+                            "message": "Cannot load property length from QGCDynamicObjectManager::rgDynamicObjects with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 84,
+                            "functionName": "hideMouseArea",
+                            "line": 80,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 5,
+                            "durationMicroseconds": 109,
+                            "functionName": "showMouseArea",
+                            "line": 87,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 106,
+                            "functionName": "hideDragAreas",
+                            "line": 93,
+                            "message": "Cannot load property length from (component in /qgc/src/QmlControls/FWLandingPatternMapVisual.qml)::_dragAreas with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 52,
+                            "functionName": "showDragAreas",
+                            "line": 100,
+                            "message": "Cannot load property length from (component in /qgc/src/QmlControls/FWLandingPatternMapVisual.qml)::_dragAreas with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 28,
+                            "functionName": "_setFlightPath",
+                            "line": 107,
+                            "message": "Cannot load property slopeStartCoordinate from (component in /qgc/src/QmlControls/FWLandingPatternMapVisual.qml)::_missionItem with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 28,
+                            "functionName": "on_LandingAltitudeMetersChanged",
+                            "line": 137,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 22,
+                            "functionName": "on_FinalApproachAltitudeMetersChanged",
+                            "line": 138,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 28,
+                            "functionName": "on_UseLoiterToAltChanged",
+                            "line": 139,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 28,
+                            "durationMicroseconds": 60,
+                            "functionName": "onCompleted",
+                            "line": 119,
+                            "message": "Cannot load property landingCoordSet from (component in /qgc/src/QmlControls/FWLandingPatternMapVisual.qml)::_missionItem with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 52,
+                            "functionName": "onDestruction",
+                            "line": 131,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 18,
+                            "functionName": "target",
+                            "line": 142,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "onIsCurrentItemChanged",
+                            "line": 144,
+                            "message": "Could not find signal \"isCurrentItemChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "onLandingCoordSetChanged",
+                            "line": 160,
+                            "message": "Could not find signal \"landingCoordSetChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "onLandingCoordinateChanged",
+                            "line": 175,
+                            "message": "Could not find signal \"landingCoordinateChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 40,
+                            "durationMicroseconds": 0,
+                            "functionName": "onSlopeStartCoordinateChanged",
+                            "line": 180,
+                            "message": "Could not find signal \"slopeStartCoordinateChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 43,
+                            "durationMicroseconds": 0,
+                            "functionName": "onFinalApproachCoordinateChanged",
+                            "line": 185,
+                            "message": "Could not find signal \"finalApproachCoordinateChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 174,
+                            "functionName": "z",
+                            "line": 197,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 17,
+                            "functionName": "visible",
+                            "line": 198,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 74,
+                            "functionName": "onClicked",
+                            "line": 202,
+                            "message": "Cannot access value for name map"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 32,
+                            "functionName": "onClicked",
+                            "line": 202,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 14,
+                            "functionName": "fill",
+                            "line": 196,
+                            "message": "Cannot access value for name map"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 19,
+                            "functionName": "mapControl",
+                            "line": 218,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 13,
+                            "functionName": "itemIndicator",
+                            "line": 219,
+                            "message": "Cannot access value for name _loiterPointObject"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 13,
+                            "functionName": "itemCoordinate",
+                            "line": 220,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 12,
+                            "functionName": "visible",
+                            "line": 221,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 165,
+                            "functionName": "onItemCoordinateChanged",
+                            "line": 225,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 21,
+                            "functionName": "mapControl",
+                            "line": 244,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 11,
+                            "functionName": "itemIndicator",
+                            "line": 245,
+                            "message": "Cannot access value for name _landingPointObject"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 12,
+                            "functionName": "itemCoordinate",
+                            "line": 246,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 12,
+                            "functionName": "visible",
+                            "line": 247,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 19,
+                            "functionName": "onItemCoordinateChanged",
+                            "line": 249,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 158,
+                            "functionName": "z",
+                            "line": 258,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 12,
+                            "functionName": "path",
+                            "line": 261,
+                            "message": "Cannot access value for name _flightPath"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 107,
+                            "functionName": "z",
+                            "line": 272,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 13,
+                            "functionName": "coordinate",
+                            "line": 273,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 36,
+                            "functionName": "x",
+                            "line": 270,
+                            "message": "Cannot load property anchorPointX from (component in /qgc/src/QmlControls/FWLandingPatternMapVisual.qml)::sourceItem with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 29,
+                            "functionName": "y",
+                            "line": 271,
+                            "message": "Cannot load property anchorPointY from (component in /qgc/src/QmlControls/FWLandingPatternMapVisual.qml)::sourceItem with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 18,
+                            "functionName": "index",
+                            "line": 277,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 31,
+                            "functionName": "label",
+                            "line": 278,
+                            "message": "Cannot access value for name _useLoiterToAlt"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 13,
+                            "functionName": "checked",
+                            "line": 279,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 28,
+                            "durationMicroseconds": 28,
+                            "functionName": "onClicked",
+                            "line": 281,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 131,
+                            "functionName": "z",
+                            "line": 293,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 13,
+                            "functionName": "coordinate",
+                            "line": 294,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 53,
+                            "functionName": "x",
+                            "line": 291,
+                            "message": "Cannot load property anchorPointX from (component in /qgc/src/QmlControls/FWLandingPatternMapVisual.qml)::sourceItem with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 31,
+                            "functionName": "y",
+                            "line": 292,
+                            "message": "Cannot load property anchorPointY from (component in /qgc/src/QmlControls/FWLandingPatternMapVisual.qml)::sourceItem with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 21,
+                            "functionName": "index",
+                            "line": 298,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 14,
+                            "functionName": "checked",
+                            "line": 299,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 28,
+                            "durationMicroseconds": 33,
+                            "functionName": "onClicked",
+                            "line": 301,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 144,
+                            "functionName": "z",
+                            "line": 310,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 13,
+                            "functionName": "center",
+                            "line": 311,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 14,
+                            "functionName": "radius",
+                            "line": 312,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 10,
+                            "functionName": "visible",
+                            "line": 316,
+                            "message": "Cannot access value for name _useLoiterToAlt"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 108,
+                            "functionName": "z",
+                            "line": 326,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 13,
+                            "functionName": "coordinate",
+                            "line": 327,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 12,
+                            "functionName": "visible",
+                            "line": 328,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 38,
+                            "functionName": "x",
+                            "line": 324,
+                            "message": "Cannot load property contentWidth from (component in /qgc/src/QmlControls/FWLandingPatternMapVisual.qml)::sourceItem with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 34,
+                            "functionName": "y",
+                            "line": 325,
+                            "message": "Cannot load property contentHeight from (component in /qgc/src/QmlControls/FWLandingPatternMapVisual.qml)::sourceItem with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 17,
+                            "functionName": "_rawBearing",
+                            "line": 335,
+                            "message": "Cannot access value for name _landingAreaBearing"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 39,
+                            "durationMicroseconds": 336,
+                            "functionName": "on_RawBearingChanged",
+                            "line": 338,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 46,
+                            "functionName": "angle",
+                            "line": 352,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 64,
+                            "functionName": "x",
+                            "line": 350,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 61,
+                            "functionName": "y",
+                            "line": 351,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 148,
+                            "functionName": "z",
+                            "line": 364,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 15,
+                            "functionName": "visible",
+                            "line": 365,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 13,
+                            "durationMicroseconds": 45,
+                            "functionName": "recalc",
+                            "line": 394,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 68,
+                            "functionName": "x",
+                            "line": 362,
+                            "message": "Cannot load property _rawBearing from (component in /qgc/src/QmlControls/FWLandingPatternMapVisual.qml)::sourceItem with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 34,
+                            "functionName": "y",
+                            "line": 363,
+                            "message": "Cannot load property contentHeight from (component in /qgc/src/QmlControls/FWLandingPatternMapVisual.qml)::sourceItem with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 17,
+                            "functionName": "_rawBearing",
+                            "line": 373,
+                            "message": "Cannot access value for name _landingAreaBearing"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 39,
+                            "durationMicroseconds": 282,
+                            "functionName": "on_RawBearingChanged",
+                            "line": 376,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 38,
+                            "functionName": "angle",
+                            "line": 390,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 38,
+                            "functionName": "x",
+                            "line": 388,
+                            "message": "Cannot access value for name sourceItem"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 72,
+                            "functionName": "y",
+                            "line": 389,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 36,
+                            "durationMicroseconds": 42,
+                            "functionName": "onCompleted",
+                            "line": 398,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 15,
+                            "functionName": "target",
+                            "line": 401,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "onLandingCoordinateChanged",
+                            "line": 402,
+                            "message": "Could not find signal \"landingCoordinateChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "onSlopeStartCoordinateChanged",
+                            "line": 403,
+                            "message": "Could not find signal \"slopeStartCoordinateChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "onFinalApproachCoordinateChanged",
+                            "line": 404,
+                            "message": "Could not find signal \"finalApproachCoordinateChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 176,
+                            "functionName": "z",
+                            "line": 413,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 35,
+                            "functionName": "angleRadians",
+                            "line": 419,
+                            "message": "Cannot access value for name _landingWidthMeters"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 73,
+                            "functionName": "angleDegrees",
+                            "line": 420,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 23,
+                            "functionName": "hypotenuse",
+                            "line": 421,
+                            "message": "Cannot access value for name _landingWidthMeters"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 13,
+                            "durationMicroseconds": 159,
+                            "functionName": "recalc",
+                            "line": 423,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 36,
+                            "durationMicroseconds": 34,
+                            "functionName": "onCompleted",
+                            "line": 431,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 13,
+                            "functionName": "target",
+                            "line": 434,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "onLandingCoordinateChanged",
+                            "line": 435,
+                            "message": "Could not find signal \"landingCoordinateChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "onSlopeStartCoordinateChanged",
+                            "line": 436,
+                            "message": "Could not find signal \"slopeStartCoordinateChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "onFinalApproachCoordinateChanged",
+                            "line": 437,
+                            "message": "Could not find signal \"finalApproachCoordinateChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 3189,
+                            "functionName": "z",
+                            "line": 446,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 46,
+                            "functionName": "color",
+                            "line": 449,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 42,
+                            "functionName": "angleRadians",
+                            "line": 452,
+                            "message": "Cannot access value for name _landingWidthMeters"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 95,
+                            "functionName": "angleDegrees",
+                            "line": 453,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 25,
+                            "functionName": "hypotenuse",
+                            "line": 454,
+                            "message": "Cannot access value for name _landingWidthMeters"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 13,
+                            "durationMicroseconds": 150,
+                            "functionName": "recalc",
+                            "line": 456,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 36,
+                            "durationMicroseconds": 43,
+                            "functionName": "onCompleted",
+                            "line": 463,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 16,
+                            "functionName": "target",
+                            "line": 466,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "onLandingCoordinateChanged",
+                            "line": 467,
+                            "message": "Could not find signal \"landingCoordinateChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "onSlopeStartCoordinateChanged",
+                            "line": 468,
+                            "message": "Could not find signal \"slopeStartCoordinateChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "onFinalApproachCoordinateChanged",
+                            "line": 469,
+                            "message": "Could not find signal \"finalApproachCoordinateChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 16,
+                            "functionName": "target",
+                            "line": 473,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "onRawValueChanged",
+                            "line": 474,
+                            "message": "Could not find signal \"rawValueChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 158,
+                            "functionName": "z",
+                            "line": 485,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 15,
+                            "functionName": "visible",
+                            "line": 486,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 13,
+                            "durationMicroseconds": 82,
+                            "functionName": "recalc",
+                            "line": 494,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 64,
+                            "functionName": "x",
+                            "line": 483,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 25,
+                            "functionName": "map",
+                            "line": 489,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 236,
+                            "functionName": "heightText",
+                            "line": 490,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 36,
+                            "durationMicroseconds": 35,
+                            "functionName": "onCompleted",
+                            "line": 500,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 15,
+                            "functionName": "target",
+                            "line": 503,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "onLandingCoordinateChanged",
+                            "line": 504,
+                            "message": "Could not find signal \"landingCoordinateChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "onSlopeStartCoordinateChanged",
+                            "line": 505,
+                            "message": "Could not find signal \"slopeStartCoordinateChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "onFinalApproachCoordinateChanged",
+                            "line": 506,
+                            "message": "Could not find signal \"finalApproachCoordinateChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 128,
+                            "functionName": "z",
+                            "line": 517,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 14,
+                            "functionName": "visible",
+                            "line": 518,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 13,
+                            "durationMicroseconds": 133,
+                            "functionName": "recalc",
+                            "line": 526,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 77,
+                            "functionName": "x",
+                            "line": 515,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 20,
+                            "functionName": "map",
+                            "line": 521,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 238,
+                            "functionName": "heightText",
+                            "line": 522,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 36,
+                            "durationMicroseconds": 34,
+                            "functionName": "onCompleted",
+                            "line": 534,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 3045,
+                            "functionName": "target",
+                            "line": 537,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "onLandingCoordinateChanged",
+                            "line": 538,
+                            "message": "Could not find signal \"landingCoordinateChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "onSlopeStartCoordinateChanged",
+                            "line": 539,
+                            "message": "Could not find signal \"slopeStartCoordinateChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "onFinalApproachCoordinateChanged",
+                            "line": 540,
+                            "message": "Could not find signal \"finalApproachCoordinateChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 24,
+                            "functionName": "target",
+                            "line": 544,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "onRawValueChanged",
+                            "line": 545,
+                            "message": "Could not find signal \"rawValueChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 162,
+                            "functionName": "z",
+                            "line": 556,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 14,
+                            "functionName": "visible",
+                            "line": 557,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 13,
+                            "functionName": "coordinate",
+                            "line": 558,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 70,
+                            "functionName": "x",
+                            "line": 554,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 24,
+                            "functionName": "map",
+                            "line": 561,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 152,
+                            "functionName": "heightText",
+                            "line": 562,
+                            "message": "Cannot access value for name _missionItem"
+                        }
+                    ],
+                    "filePath": "/qgc/src/QmlControls/FWLandingPatternMapVisual.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Controls(QGroundControlControlsModule)"
+        }
+    ]
+}

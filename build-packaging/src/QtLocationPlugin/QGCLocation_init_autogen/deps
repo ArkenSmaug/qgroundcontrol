@@ -1,0 +1,4 @@
+QGCLocation_init_autogen/timestamp: \
+	/qgc/build-packaging/src/QtLocationPlugin/QGCLocation_init.cpp \
+	/qgc/src/QtLocationPlugin/CMakeLists.txt \
+	/usr/local/bin/cmake

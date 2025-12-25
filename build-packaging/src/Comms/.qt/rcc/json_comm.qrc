@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/json">
+    <file alias="USBBoardInfo.json">/qgc/src/Comms/USBBoardInfo.json</file>
+  </qresource>
+</RCC>
+

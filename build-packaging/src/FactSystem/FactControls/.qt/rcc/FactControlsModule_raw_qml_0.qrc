@@ -1,0 +1,17 @@
+<RCC>
+  <qresource prefix="/qml/QGroundControl/FactControls/">
+    <file alias="AltitudeFactTextField.qml">/qgc/src/FactSystem/FactControls/AltitudeFactTextField.qml</file>
+    <file alias="FactBitmask.qml">/qgc/src/FactSystem/FactControls/FactBitmask.qml</file>
+    <file alias="FactCheckBox.qml">/qgc/src/FactSystem/FactControls/FactCheckBox.qml</file>
+    <file alias="FactCheckBoxSlider.qml">/qgc/src/FactSystem/FactControls/FactCheckBoxSlider.qml</file>
+    <file alias="FactComboBox.qml">/qgc/src/FactSystem/FactControls/FactComboBox.qml</file>
+    <file alias="FactLabel.qml">/qgc/src/FactSystem/FactControls/FactLabel.qml</file>
+    <file alias="FactTextField.qml">/qgc/src/FactSystem/FactControls/FactTextField.qml</file>
+    <file alias="FactTextFieldGrid.qml">/qgc/src/FactSystem/FactControls/FactTextFieldGrid.qml</file>
+    <file alias="FactValueSlider.qml">/qgc/src/FactSystem/FactControls/FactValueSlider.qml</file>
+    <file alias="LabelledFactComboBox.qml">/qgc/src/FactSystem/FactControls/LabelledFactComboBox.qml</file>
+    <file alias="LabelledFactLabel.qml">/qgc/src/FactSystem/FactControls/LabelledFactLabel.qml</file>
+    <file alias="LabelledFactTextField.qml">/qgc/src/FactSystem/FactControls/LabelledFactTextField.qml</file>
+  </qresource>
+</RCC>
+

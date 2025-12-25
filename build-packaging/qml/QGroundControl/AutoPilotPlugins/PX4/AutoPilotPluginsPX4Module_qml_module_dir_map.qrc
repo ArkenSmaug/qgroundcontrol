@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qml/QGroundControl/AutoPilotPlugins/PX4">/qgc/build-packaging/qml/QGroundControl/AutoPilotPlugins/PX4</file>
+
+  </qresource>
+</RCC>

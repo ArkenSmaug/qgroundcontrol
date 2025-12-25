@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qml/QGroundControl/UTMSP/">
+    <file alias="dummy/qmldir">/qgc/build-packaging/qml/QGroundControl/UTMSP/dummy/qmldir</file>
+  </qresource>
+</RCC>
+

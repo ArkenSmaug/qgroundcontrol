@@ -1,0 +1,87 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 146,
+                            "functionName": "_availableHeight",
+                            "line": 22,
+                            "message": "Cannot access value for name availableHeight"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 84,
+                            "functionName": "_availableWidth",
+                            "line": 23,
+                            "message": "Cannot access value for name availableWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 12,
+                            "functionName": "availableWidth",
+                            "line": 27,
+                            "message": "Cannot access value for name _availableWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 24,
+                            "functionName": "availableHeight",
+                            "line": 28,
+                            "message": "Cannot access value for name _availableHeight"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 104,
+                            "functionName": "tuningMode",
+                            "line": 82,
+                            "message": "Cannot access value for name Vehicle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 15,
+                            "durationMicroseconds": 120,
+                            "functionName": "axis",
+                            "line": 84,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 62,
+                            "functionName": "plot",
+                            "line": 32,
+                            "message": "Cannot access value for name globals"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 52,
+                            "functionName": "plot",
+                            "line": 49,
+                            "message": "Cannot access value for name globals"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 51,
+                            "functionName": "plot",
+                            "line": 66,
+                            "message": "Cannot access value for name globals"
+                        }
+                    ],
+                    "filePath": "/qgc/src/AutoPilotPlugins/PX4/PX4TuningComponentCopterAttitude.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.AutoPilotPlugins.PX4(AutoPilotPluginsPX4Module)"
+        }
+    ]
+}

@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qml/QGroundControl/">
+    <file alias="MainWindow.qml">/qgc/src/UI/MainWindow.qml</file>
+  </qresource>
+</RCC>
+

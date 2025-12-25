@@ -1,0 +1,55 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 31,
+                            "durationMicroseconds": 93,
+                            "functionName": "polygonPath",
+                            "line": 15,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 27,
+                            "durationMicroseconds": 100,
+                            "functionName": "onPolygonPathChanged",
+                            "line": 29,
+                            "message": "Cannot load property length from (component in /qgc/src/KMLMapLayerPlugin/qml/KMLMapPolygon.qml)::polygonPath with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 12,
+                            "durationMicroseconds": 50,
+                            "functionName": "color",
+                            "line": 36,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 28,
+                            "durationMicroseconds": 87,
+                            "functionName": "onCompleted",
+                            "line": 20,
+                            "message": "Cannot load property length from (component in /qgc/src/KMLMapLayerPlugin/qml/KMLMapPolygon.qml)::polygonPath with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 19,
+                            "durationMicroseconds": 34,
+                            "functionName": "color",
+                            "line": 37,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "/qgc/src/KMLMapLayerPlugin/qml/KMLMapPolygon.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.KMLMapLayerPlugin(KMLMapLayerPluginModule)"
+        }
+    ]
+}

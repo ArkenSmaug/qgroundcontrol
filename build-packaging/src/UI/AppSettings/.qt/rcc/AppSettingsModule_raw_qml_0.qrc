@@ -1,0 +1,28 @@
+<RCC>
+  <qresource prefix="/qml/QGroundControl/AppSettings/">
+    <file alias="ADSBServerSettings.qml">/qgc/src/UI/AppSettings/ADSBServerSettings.qml</file>
+    <file alias="BluetoothSettings.qml">/qgc/src/UI/AppSettings/BluetoothSettings.qml</file>
+    <file alias="DebugWindow.qml">/qgc/src/UI/AppSettings/DebugWindow.qml</file>
+    <file alias="FlyViewSettings.qml">/qgc/src/UI/AppSettings/FlyViewSettings.qml</file>
+    <file alias="GeneralSettings.qml">/qgc/src/UI/AppSettings/GeneralSettings.qml</file>
+    <file alias="HelpSettings.qml">/qgc/src/UI/AppSettings/HelpSettings.qml</file>
+    <file alias="LinkSettings.qml">/qgc/src/UI/AppSettings/LinkSettings.qml</file>
+    <file alias="LogReplaySettings.qml">/qgc/src/UI/AppSettings/LogReplaySettings.qml</file>
+    <file alias="MapSettings.qml">/qgc/src/UI/AppSettings/MapSettings.qml</file>
+    <file alias="NTRIPSettings.qml">/qgc/src/UI/AppSettings/NTRIPSettings.qml</file>
+    <file alias="MockLink.qml">/qgc/src/UI/AppSettings/MockLink.qml</file>
+    <file alias="MockLinkSettings.qml">/qgc/src/UI/AppSettings/MockLinkSettings.qml</file>
+    <file alias="PlanViewSettings.qml">/qgc/src/UI/AppSettings/PlanViewSettings.qml</file>
+    <file alias="PX4LogTransferSettings.qml">/qgc/src/UI/AppSettings/PX4LogTransferSettings.qml</file>
+    <file alias="QmlTest.qml">/qgc/src/UI/AppSettings/QmlTest.qml</file>
+    <file alias="RemoteIDSettings.qml">/qgc/src/UI/AppSettings/RemoteIDSettings.qml</file>
+    <file alias="SerialSettings.qml">/qgc/src/UI/AppSettings/SerialSettings.qml</file>
+    <file alias="SettingsPage.qml">/qgc/src/UI/AppSettings/SettingsPage.qml</file>
+    <file alias="SettingsPagesModel.qml">/qgc/src/UI/AppSettings/SettingsPagesModel.qml</file>
+    <file alias="TcpSettings.qml">/qgc/src/UI/AppSettings/TcpSettings.qml</file>
+    <file alias="TelemetrySettings.qml">/qgc/src/UI/AppSettings/TelemetrySettings.qml</file>
+    <file alias="UdpSettings.qml">/qgc/src/UI/AppSettings/UdpSettings.qml</file>
+    <file alias="VideoSettings.qml">/qgc/src/UI/AppSettings/VideoSettings.qml</file>
+  </qresource>
+</RCC>
+

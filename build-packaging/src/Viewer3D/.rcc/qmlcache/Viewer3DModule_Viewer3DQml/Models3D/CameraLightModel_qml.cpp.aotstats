@@ -1,0 +1,87 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 5,
+                            "durationMicroseconds": 924,
+                            "functionName": "resetCamera",
+                            "line": 23,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 37,
+                            "functionName": "brightness",
+                            "line": 42,
+                            "message": "Cannot access value for name lightsBrightness"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 11,
+                            "functionName": "brightness",
+                            "line": 52,
+                            "message": "Cannot access value for name lightsBrightness"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 8,
+                            "functionName": "brightness",
+                            "line": 57,
+                            "message": "Cannot access value for name lightsBrightness"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 8,
+                            "functionName": "brightness",
+                            "line": 62,
+                            "message": "Cannot access value for name lightsBrightness"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 8,
+                            "functionName": "brightness",
+                            "line": 67,
+                            "message": "Cannot access value for name lightsBrightness"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 45,
+                            "functionName": "x",
+                            "line": 81,
+                            "message": "Cannot access value for name _zoom"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 38,
+                            "functionName": "z",
+                            "line": 82,
+                            "message": "Cannot access value for name _zoom"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 23,
+                            "functionName": "y",
+                            "line": 83,
+                            "message": "Cannot access value for name _zoom"
+                        }
+                    ],
+                    "filePath": "/qgc/src/Viewer3D/Viewer3DQml/Models3D/CameraLightModel.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Viewer3D(Viewer3DModule)"
+        }
+    ]
+}

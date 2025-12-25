@@ -1,0 +1,15 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The download step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+method=git
+command=/usr/local/bin/cmake;-P;/qgc/build-packaging/_deps/ardupilotparams-subbuild/ardupilotparams-populate-prefix/tmp/ardupilotparams-populate-gitclone.cmake
+source_dir=/qgc/build-packaging/cpm_modules/ardupilotparams/99f31686265f851862b674590cdea924986f3f8b
+work_dir=/qgc/build-packaging/cpm_modules/ardupilotparams
+repository=https://github.com/ArduPilot/ParameterRepository.git
+remote=origin
+init_submodules=TRUE
+recurse_submodules=--recursive
+submodules=
+CMP0097=NEW
+

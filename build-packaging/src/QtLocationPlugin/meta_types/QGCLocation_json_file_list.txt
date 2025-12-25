@@ -1,0 +1,11 @@
+/qgc/build-packaging/src/QtLocationPlugin/QGCLocation_autogen/include/../EWIEGA46WW/moc_QGCCachedTileSet.cpp.json
+/qgc/build-packaging/src/QtLocationPlugin/QGCLocation_autogen/include/../EWIEGA46WW/moc_QGCMapEngine.cpp.json
+/qgc/build-packaging/src/QtLocationPlugin/QGCLocation_autogen/include/../EWIEGA46WW/moc_QGCMapEngineManager.cpp.json
+/qgc/build-packaging/src/QtLocationPlugin/QGCLocation_autogen/include/../EWIEGA46WW/moc_QGCMapTasks.cpp.json
+/qgc/build-packaging/src/QtLocationPlugin/QGCLocation_autogen/include/../EWIEGA46WW/moc_QGCTileCacheWorker.cpp.json
+/qgc/build-packaging/src/QtLocationPlugin/QGCLocation_autogen/include/../EWIEGA46WW/moc_QGeoFileTileCacheQGC.cpp.json
+/qgc/build-packaging/src/QtLocationPlugin/QGCLocation_autogen/include/../EWIEGA46WW/moc_QGeoMapReplyQGC.cpp.json
+/qgc/build-packaging/src/QtLocationPlugin/QGCLocation_autogen/include/../EWIEGA46WW/moc_QGeoServiceProviderPluginQGC.cpp.json
+/qgc/build-packaging/src/QtLocationPlugin/QGCLocation_autogen/include/../EWIEGA46WW/moc_QGeoTileFetcherQGC.cpp.json
+/qgc/build-packaging/src/QtLocationPlugin/QGCLocation_autogen/include/../EWIEGA46WW/moc_QGeoTiledMapQGC.cpp.json
+/qgc/build-packaging/src/QtLocationPlugin/QGCLocation_autogen/include/../EWIEGA46WW/moc_QGeoTiledMappingManagerEngineQGC.cpp.json

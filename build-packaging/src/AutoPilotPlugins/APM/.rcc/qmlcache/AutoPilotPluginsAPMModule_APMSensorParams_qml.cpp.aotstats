@@ -1,0 +1,615 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 131,
+                            "functionName": "compassPrimaryFactAvailable",
+                            "line": 21,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compassPrimaryFact",
+                            "line": 22,
+                            "message": "Cannot resolve property type Fact for binding on compassPrimaryFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 32,
+                            "functionName": "compass1Primary",
+                            "line": 23,
+                            "message": "Cannot access value for name compassPrimaryFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 16,
+                            "functionName": "compass2Primary",
+                            "line": 24,
+                            "message": "Cannot access value for name compassPrimaryFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 16,
+                            "functionName": "compass3Primary",
+                            "line": 25,
+                            "message": "Cannot access value for name compassPrimaryFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 88,
+                            "functionName": "rgCompassPrimary",
+                            "line": 26,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compass1Id",
+                            "line": 28,
+                            "message": "Cannot resolve property type Fact for binding on compass1Id."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compass2Id",
+                            "line": 29,
+                            "message": "Cannot resolve property type Fact for binding on compass2Id."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compass3Id",
+                            "line": 30,
+                            "message": "Cannot resolve property type Fact for binding on compass3Id."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 23,
+                            "functionName": "rgCompassId",
+                            "line": 31,
+                            "message": "Cannot access value for name compass1Id"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 85,
+                            "functionName": "compassPrioFactsAvailable",
+                            "line": 33,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compassPrio1Fact",
+                            "line": 34,
+                            "message": "Cannot resolve property type Fact for binding on compassPrio1Fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compassPrio2Fact",
+                            "line": 35,
+                            "message": "Cannot resolve property type Fact for binding on compassPrio2Fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compassPrio3Fact",
+                            "line": 36,
+                            "message": "Cannot resolve property type Fact for binding on compassPrio3Fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 23,
+                            "functionName": "rgCompassPrio",
+                            "line": 37,
+                            "message": "Cannot access value for name compassPrio1Fact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 14,
+                            "functionName": "compass1Available",
+                            "line": 39,
+                            "message": "Cannot access value for name compass1Id"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 9,
+                            "functionName": "compass2Available",
+                            "line": 40,
+                            "message": "Cannot access value for name compass2Id"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 8,
+                            "functionName": "compass3Available",
+                            "line": 41,
+                            "message": "Cannot access value for name compass3Id"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 79,
+                            "functionName": "rgCompassAvailable",
+                            "line": 42,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 60,
+                            "functionName": "compass1RotParamAvailable",
+                            "line": 44,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 54,
+                            "functionName": "compass2RotParamAvailable",
+                            "line": 45,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 54,
+                            "functionName": "compass3RotParamAvailable",
+                            "line": 46,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 59,
+                            "functionName": "rgCompassRotParamAvailable",
+                            "line": 47,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compass1RotFact",
+                            "line": 49,
+                            "message": "Cannot resolve property type Fact for binding on compass1RotFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compass2RotFact",
+                            "line": 50,
+                            "message": "Cannot resolve property type Fact for binding on compass2RotFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compass3RotFact",
+                            "line": 51,
+                            "message": "Cannot resolve property type Fact for binding on compass3RotFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 23,
+                            "functionName": "rgCompassRotFact",
+                            "line": 52,
+                            "message": "Cannot access value for name compass1RotFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 60,
+                            "functionName": "compass1UseParamAvailable",
+                            "line": 54,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 55,
+                            "functionName": "compass2UseParamAvailable",
+                            "line": 55,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 54,
+                            "functionName": "compass3UseParamAvailable",
+                            "line": 56,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 62,
+                            "functionName": "rgCompassUseParamAvailable",
+                            "line": 57,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compass1UseFact",
+                            "line": 59,
+                            "message": "Cannot resolve property type Fact for binding on compass1UseFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compass2UseFact",
+                            "line": 60,
+                            "message": "Cannot resolve property type Fact for binding on compass2UseFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compass3UseFact",
+                            "line": 61,
+                            "message": "Cannot resolve property type Fact for binding on compass3UseFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 17,
+                            "functionName": "rgCompassUseFact",
+                            "line": 62,
+                            "message": "Cannot access value for name compass1UseFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 15,
+                            "functionName": "compass1Use",
+                            "line": 64,
+                            "message": "Cannot access value for name compass1UseFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 11,
+                            "functionName": "compass2Use",
+                            "line": 65,
+                            "message": "Cannot access value for name compass2UseFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 10,
+                            "functionName": "compass3Use",
+                            "line": 66,
+                            "message": "Cannot access value for name compass3UseFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 61,
+                            "functionName": "compass1ExternalParamAvailable",
+                            "line": 68,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 65,
+                            "functionName": "compass2ExternalParamAvailable",
+                            "line": 69,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 69,
+                            "functionName": "compass3ExternalParamAvailable",
+                            "line": 70,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 76,
+                            "functionName": "rgCompassExternalParamAvailable",
+                            "line": 71,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compass1ExternalFact",
+                            "line": 73,
+                            "message": "Cannot resolve property type Fact for binding on compass1ExternalFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compass2ExternalFact",
+                            "line": 74,
+                            "message": "Cannot resolve property type Fact for binding on compass2ExternalFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compass3ExternalFact",
+                            "line": 75,
+                            "message": "Cannot resolve property type Fact for binding on compass3ExternalFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 16,
+                            "functionName": "compass1External",
+                            "line": 77,
+                            "message": "Cannot access value for name compass1ExternalFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 11,
+                            "functionName": "compass2External",
+                            "line": 78,
+                            "message": "Cannot access value for name compass2ExternalFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 10,
+                            "functionName": "compass3External",
+                            "line": 79,
+                            "message": "Cannot access value for name compass3ExternalFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 83,
+                            "functionName": "rgCompassExternal",
+                            "line": 80,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compass1OfsXFact",
+                            "line": 82,
+                            "message": "Cannot resolve property type Fact for binding on compass1OfsXFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compass1OfsYFact",
+                            "line": 83,
+                            "message": "Cannot resolve property type Fact for binding on compass1OfsYFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compass1OfsZFact",
+                            "line": 84,
+                            "message": "Cannot resolve property type Fact for binding on compass1OfsZFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compass2OfsXFact",
+                            "line": 85,
+                            "message": "Cannot resolve property type Fact for binding on compass2OfsXFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compass2OfsYFact",
+                            "line": 86,
+                            "message": "Cannot resolve property type Fact for binding on compass2OfsYFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compass2OfsZFact",
+                            "line": 87,
+                            "message": "Cannot resolve property type Fact for binding on compass2OfsZFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compass3OfsXFact",
+                            "line": 88,
+                            "message": "Cannot resolve property type Fact for binding on compass3OfsXFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compass3OfsYFact",
+                            "line": 89,
+                            "message": "Cannot resolve property type Fact for binding on compass3OfsYFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "compass3OfsZFact",
+                            "line": 90,
+                            "message": "Cannot resolve property type Fact for binding on compass3OfsZFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 49,
+                            "functionName": "compass1Calibrated",
+                            "line": 92,
+                            "message": "Cannot access value for name compass1OfsXFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 39,
+                            "functionName": "compass2Calibrated",
+                            "line": 93,
+                            "message": "Cannot access value for name compass2OfsXFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 35,
+                            "functionName": "compass3Calibrated",
+                            "line": 94,
+                            "message": "Cannot access value for name compass3OfsXFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 84,
+                            "functionName": "rgCompassCalibrated",
+                            "line": 95,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "declinationFact",
+                            "line": 97,
+                            "message": "Cannot resolve property type Fact for binding on declinationFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 71,
+                            "functionName": "ins1IdParamAvailable",
+                            "line": 100,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 68,
+                            "functionName": "ins2IdParamAvailable",
+                            "line": 101,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 67,
+                            "functionName": "ins3IdParamAvailable",
+                            "line": 102,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "ins1Id",
+                            "line": 104,
+                            "message": "Cannot resolve property type Fact for binding on ins1Id."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "ins2Id",
+                            "line": 105,
+                            "message": "Cannot resolve property type Fact for binding on ins2Id."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "ins3Id",
+                            "line": 106,
+                            "message": "Cannot resolve property type Fact for binding on ins3Id."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 20,
+                            "functionName": "rgInsId",
+                            "line": 107,
+                            "message": "Cannot access value for name ins1Id"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 67,
+                            "functionName": "baroIdAvailable",
+                            "line": 109,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "baro1Id",
+                            "line": 111,
+                            "message": "Cannot resolve property type Fact for binding on baro1Id."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "baro2Id",
+                            "line": 112,
+                            "message": "Cannot resolve property type Fact for binding on baro2Id."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "baro3Id",
+                            "line": 113,
+                            "message": "Cannot resolve property type Fact for binding on baro3Id."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 20,
+                            "functionName": "rgBaroId",
+                            "line": 114,
+                            "message": "Cannot access value for name baro1Id"
+                        }
+                    ],
+                    "filePath": "/qgc/src/AutoPilotPlugins/APM/APMSensorParams.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.AutoPilotPlugins.APM(AutoPilotPluginsAPMModule)"
+        }
+    ]
+}

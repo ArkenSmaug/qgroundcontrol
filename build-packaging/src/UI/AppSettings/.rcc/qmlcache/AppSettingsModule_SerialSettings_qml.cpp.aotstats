@@ -1,0 +1,303 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 14,
+                            "durationMicroseconds": 143,
+                            "functionName": "spacing",
+                            "line": 20,
+                            "message": "Cannot access value for name _rowSpacing"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 5,
+                            "durationMicroseconds": 45,
+                            "functionName": "saveSettings",
+                            "line": 22,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 107,
+                            "functionName": "rowSpacing",
+                            "line": 28,
+                            "message": "Cannot access value for name _rowSpacing"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 88,
+                            "functionName": "columnSpacing",
+                            "line": 29,
+                            "message": "Cannot access value for name _colSpacing"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 248,
+                            "functionName": "enabled",
+                            "line": 35,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 26,
+                            "durationMicroseconds": 816,
+                            "functionName": "onActivated",
+                            "line": 37,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 36,
+                            "functionName": "onActivated",
+                            "line": 37,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 226,
+                            "functionName": "preferredWidth",
+                            "line": 34,
+                            "message": "Cannot access value for name _secondColumnWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 36,
+                            "durationMicroseconds": 12460,
+                            "functionName": "onCompleted",
+                            "line": 48,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 4367,
+                            "functionName": "model",
+                            "line": 77,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 26,
+                            "durationMicroseconds": 478,
+                            "functionName": "onActivated",
+                            "line": 79,
+                            "message": "Cannot access value for name subEditConfig"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 46,
+                            "functionName": "onActivated",
+                            "line": 79,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 253,
+                            "functionName": "preferredWidth",
+                            "line": 76,
+                            "message": "Cannot access value for name _secondColumnWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 36,
+                            "durationMicroseconds": 4110,
+                            "functionName": "onCompleted",
+                            "line": 85,
+                            "message": "Cannot access value for name subEditConfig"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 122,
+                            "functionName": "rowSpacing",
+                            "line": 108,
+                            "message": "Cannot access value for name _rowSpacing"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 91,
+                            "functionName": "columnSpacing",
+                            "line": 109,
+                            "message": "Cannot access value for name _colSpacing"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 27,
+                            "functionName": "visible",
+                            "line": 110,
+                            "message": "Cannot retrieve a non-object type by ID: advancedSettings"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "checked",
+                            "line": 115,
+                            "message": "Could not find property \"checked\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "onCheckedChanged",
+                            "line": 116,
+                            "message": "Could not find signal \"checkedChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "checked",
+                            "line": 122,
+                            "message": "Could not find property \"checked\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "onCheckedChanged",
+                            "line": 123,
+                            "message": "Could not find signal \"checkedChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 222,
+                            "functionName": "model",
+                            "line": 129,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 26,
+                            "durationMicroseconds": 678,
+                            "functionName": "onActivated",
+                            "line": 131,
+                            "message": "Cannot access value for name subEditConfig"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 29,
+                            "functionName": "onActivated",
+                            "line": 131,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 229,
+                            "functionName": "preferredWidth",
+                            "line": 128,
+                            "message": "Cannot access value for name _secondColumnWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 36,
+                            "durationMicroseconds": 480,
+                            "functionName": "onCompleted",
+                            "line": 146,
+                            "message": "Cannot access value for name subEditConfig"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 95,
+                            "functionName": "model",
+                            "line": 167,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 262,
+                            "functionName": "currentIndex",
+                            "line": 168,
+                            "message": "Cannot access value for name subEditConfig"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 26,
+                            "durationMicroseconds": 3265,
+                            "functionName": "onActivated",
+                            "line": 169,
+                            "message": "Cannot access value for name subEditConfig"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 38,
+                            "functionName": "onActivated",
+                            "line": 169,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 262,
+                            "functionName": "preferredWidth",
+                            "line": 166,
+                            "message": "Cannot access value for name _secondColumnWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 78,
+                            "functionName": "model",
+                            "line": 175,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 254,
+                            "functionName": "currentIndex",
+                            "line": 176,
+                            "message": "Cannot access value for name subEditConfig"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 26,
+                            "durationMicroseconds": 198,
+                            "functionName": "onActivated",
+                            "line": 177,
+                            "message": "Cannot access value for name subEditConfig"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 26,
+                            "functionName": "onActivated",
+                            "line": 177,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 233,
+                            "functionName": "preferredWidth",
+                            "line": 174,
+                            "message": "Cannot access value for name _secondColumnWidth"
+                        }
+                    ],
+                    "filePath": "/qgc/src/UI/AppSettings/SerialSettings.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.AppSettings(AppSettingsModule)"
+        }
+    ]
+}

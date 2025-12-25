@@ -1,0 +1,15 @@
+<RCC>
+  <qresource prefix="/qml/QGroundControl/VehicleSetup/">
+    <file alias="FirmwareUpgrade.qml">/qgc/src/Vehicle/VehicleSetup/FirmwareUpgrade.qml</file>
+    <file alias="JoystickConfig.qml">/qgc/src/Vehicle/VehicleSetup/JoystickConfig.qml</file>
+    <file alias="JoystickConfigAdvanced.qml">/qgc/src/Vehicle/VehicleSetup/JoystickConfigAdvanced.qml</file>
+    <file alias="JoystickConfigButtons.qml">/qgc/src/Vehicle/VehicleSetup/JoystickConfigButtons.qml</file>
+    <file alias="JoystickConfigCalibration.qml">/qgc/src/Vehicle/VehicleSetup/JoystickConfigCalibration.qml</file>
+    <file alias="JoystickConfigGeneral.qml">/qgc/src/Vehicle/VehicleSetup/JoystickConfigGeneral.qml</file>
+    <file alias="OpticalFlowSensor.qml">/qgc/src/Vehicle/VehicleSetup/OpticalFlowSensor.qml</file>
+    <file alias="SetupParameterEditor.qml">/qgc/src/Vehicle/VehicleSetup/SetupParameterEditor.qml</file>
+    <file alias="SetupView.qml">/qgc/src/Vehicle/VehicleSetup/SetupView.qml</file>
+    <file alias="VehicleSummary.qml">/qgc/src/Vehicle/VehicleSetup/VehicleSummary.qml</file>
+  </qresource>
+</RCC>
+

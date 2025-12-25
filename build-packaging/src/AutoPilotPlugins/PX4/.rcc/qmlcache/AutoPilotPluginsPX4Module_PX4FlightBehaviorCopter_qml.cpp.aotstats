@@ -1,0 +1,303 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 98,
+                            "functionName": "pageComponent",
+                            "line": 22,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 2810,
+                            "functionName": "_margins",
+                            "line": 24,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 39,
+                            "durationMicroseconds": 0,
+                            "functionName": "_sys_vehicle_resp",
+                            "line": 34,
+                            "message": "Cannot resolve property type Fact for binding on _sys_vehicle_resp."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 39,
+                            "durationMicroseconds": 0,
+                            "functionName": "_mpc_xy_vel_all",
+                            "line": 35,
+                            "message": "Cannot resolve property type Fact for binding on _mpc_xy_vel_all."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 39,
+                            "durationMicroseconds": 0,
+                            "functionName": "_mpc_z_vel_all",
+                            "line": 36,
+                            "message": "Cannot resolve property type Fact for binding on _mpc_z_vel_all."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 52,
+                            "functionName": "width",
+                            "line": 42,
+                            "message": "Cannot access value for name availableWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 14,
+                            "functionName": "spacing",
+                            "line": 43,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 13,
+                            "functionName": "visible",
+                            "line": 47,
+                            "message": "Cannot access value for name _sys_vehicle_resp"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 29,
+                            "functionName": "enabled",
+                            "line": 51,
+                            "message": "Cannot retrieve a non-object type by ID: responsivenessCheckbox"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 72,
+                            "functionName": "value",
+                            "line": 62,
+                            "message": "Cannot access value for name _sys_vehicle_resp"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 27,
+                            "functionName": "decimalPlaces",
+                            "line": 63,
+                            "message": "Cannot access value for name _sys_vehicle_resp"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 47,
+                            "functionName": "onValueChanged",
+                            "line": 69,
+                            "message": "Cannot access value for name enabled"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 48,
+                            "durationMicroseconds": 46,
+                            "functionName": "onCompleted",
+                            "line": 67,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "checked",
+                            "line": 81,
+                            "message": "Could not find property \"checked\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 82,
+                            "message": "Could not find signal \"clicked\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 36,
+                            "functionName": "visible",
+                            "line": 87,
+                            "message": "Cannot access value for name _sys_vehicle_resp"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 16,
+                            "functionName": "color",
+                            "line": 88,
+                            "message": "Cannot access value for name qgcPal"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 13,
+                            "functionName": "visible",
+                            "line": 95,
+                            "message": "Cannot access value for name _mpc_xy_vel_all"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 20,
+                            "functionName": "enabled",
+                            "line": 99,
+                            "message": "Cannot retrieve a non-object type by ID: xyVelCheckbox"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 57,
+                            "functionName": "value",
+                            "line": 110,
+                            "message": "Cannot access value for name _mpc_xy_vel_all"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 26,
+                            "functionName": "decimalPlaces",
+                            "line": 111,
+                            "message": "Cannot access value for name _mpc_xy_vel_all"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 39,
+                            "functionName": "onValueChanged",
+                            "line": 117,
+                            "message": "Cannot access value for name enabled"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 48,
+                            "durationMicroseconds": 39,
+                            "functionName": "onCompleted",
+                            "line": 115,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "checked",
+                            "line": 129,
+                            "message": "Could not find property \"checked\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 130,
+                            "message": "Could not find signal \"clicked\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 14,
+                            "functionName": "visible",
+                            "line": 136,
+                            "message": "Cannot access value for name _mpc_z_vel_all"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 18,
+                            "functionName": "enabled",
+                            "line": 140,
+                            "message": "Cannot retrieve a non-object type by ID: zVelCheckbox"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 53,
+                            "functionName": "value",
+                            "line": 151,
+                            "message": "Cannot access value for name _mpc_z_vel_all"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 26,
+                            "functionName": "decimalPlaces",
+                            "line": 152,
+                            "message": "Cannot access value for name _mpc_z_vel_all"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 45,
+                            "functionName": "onValueChanged",
+                            "line": 158,
+                            "message": "Cannot access value for name enabled"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 48,
+                            "durationMicroseconds": 48,
+                            "functionName": "onCompleted",
+                            "line": 156,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "checked",
+                            "line": 170,
+                            "message": "Could not find property \"checked\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 171,
+                            "message": "Could not find signal \"clicked\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 97,
+                            "functionName": "from",
+                            "line": 182,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 73,
+                            "functionName": "to",
+                            "line": 183,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 185,
+                            "message": "Cannot resolve property type Fact for binding on fact."
+                        }
+                    ],
+                    "filePath": "/qgc/src/AutoPilotPlugins/PX4/PX4FlightBehaviorCopter.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.AutoPilotPlugins.PX4(AutoPilotPluginsPX4Module)"
+        }
+    ]
+}

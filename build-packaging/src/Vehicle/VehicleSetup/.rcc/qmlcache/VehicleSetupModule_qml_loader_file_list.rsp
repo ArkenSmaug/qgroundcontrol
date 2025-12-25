@@ -1,0 +1,14 @@
+--resource
+/qgc/build-packaging/src/Vehicle/VehicleSetup/.qt/rcc/qmake_QGroundControl_VehicleSetup.qrc
+--resource
+/qgc/build-packaging/src/Vehicle/VehicleSetup/.qt/rcc/VehicleSetupModule_raw_qml_0.qrc
+/qml/QGroundControl/VehicleSetup/FirmwareUpgrade.qml
+/qml/QGroundControl/VehicleSetup/JoystickConfig.qml
+/qml/QGroundControl/VehicleSetup/JoystickConfigAdvanced.qml
+/qml/QGroundControl/VehicleSetup/JoystickConfigButtons.qml
+/qml/QGroundControl/VehicleSetup/JoystickConfigCalibration.qml
+/qml/QGroundControl/VehicleSetup/JoystickConfigGeneral.qml
+/qml/QGroundControl/VehicleSetup/OpticalFlowSensor.qml
+/qml/QGroundControl/VehicleSetup/SetupParameterEditor.qml
+/qml/QGroundControl/VehicleSetup/SetupView.qml
+/qml/QGroundControl/VehicleSetup/VehicleSummary.qml

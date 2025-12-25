@@ -1,0 +1,23 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 16,
+                            "durationMicroseconds": 125,
+                            "functionName": "color",
+                            "line": 11,
+                            "message": "Cannot access value for name qgcPal"
+                        }
+                    ],
+                    "filePath": "/qgc/src/QmlControls/QGCTabBar.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Controls(QGroundControlControlsModule)"
+        }
+    ]
+}

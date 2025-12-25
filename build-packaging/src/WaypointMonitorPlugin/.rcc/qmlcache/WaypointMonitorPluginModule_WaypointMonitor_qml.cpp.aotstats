@@ -1,0 +1,159 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 104,
+                            "functionName": "zoneViolations",
+                            "line": 24,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 32,
+                            "functionName": "altitudeViolations",
+                            "line": 25,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 6779,
+                            "functionName": "checkWaypoints",
+                            "line": 29,
+                            "message": "Cannot load property visualItems from (component in /qgc/src/WaypointMonitorPlugin/WaypointMonitor.qml)::missionController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "isPointInPolygon",
+                            "line": 110,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "hasViolation",
+                            "line": 141,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 31,
+                            "functionName": "target",
+                            "line": 156,
+                            "message": "Cannot access value for name missionController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 57,
+                            "functionName": "onVisualItemsChanged",
+                            "line": 157,
+                            "message": "Cannot access value for name checkWaypoints"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 33,
+                            "functionName": "onRecalcTerrainProfile",
+                            "line": 160,
+                            "message": "Cannot access value for name checkWaypoints"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 16,
+                            "durationMicroseconds": 42,
+                            "functionName": "model",
+                            "line": 167,
+                            "message": "Cannot access value for name missionController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 33,
+                            "functionName": "target",
+                            "line": 169,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 13,
+                            "durationMicroseconds": 36,
+                            "functionName": "onTerrainAltitudeChanged",
+                            "line": 170,
+                            "message": "Cannot access value for name checkWaypoints"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 13,
+                            "durationMicroseconds": 32,
+                            "functionName": "onCoordinateChanged",
+                            "line": 173,
+                            "message": "Cannot access value for name checkWaypoints"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 13,
+                            "durationMicroseconds": 28,
+                            "functionName": "onAmslEntryAltChanged",
+                            "line": 176,
+                            "message": "Cannot access value for name checkWaypoints"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 15,
+                            "functionName": "target",
+                            "line": 183,
+                            "message": "Cannot access value for name kmlParser"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 34,
+                            "functionName": "onPolygonCountChanged",
+                            "line": 184,
+                            "message": "Cannot access value for name checkWaypoints"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 18,
+                            "durationMicroseconds": 25,
+                            "functionName": "running",
+                            "line": 192,
+                            "message": "Cannot access value for name missionController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 49,
+                            "functionName": "onTriggered",
+                            "line": 194,
+                            "message": "method checkWaypoints cannot be resolved."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 61,
+                            "functionName": "onCompleted",
+                            "line": 197,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "/qgc/src/WaypointMonitorPlugin/WaypointMonitor.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.WaypointMonitorPlugin(WaypointMonitorPluginModule)"
+        }
+    ]
+}

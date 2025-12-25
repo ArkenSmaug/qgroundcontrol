@@ -1,0 +1,111 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 186,
+                            "functionName": "activeVehicle",
+                            "line": 27,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 25,
+                            "functionName": "gimbalController",
+                            "line": 28,
+                            "message": "Cannot load property gimbalController from (component in /qgc/src/FlightDisplay/OnScreenGimbalController.qml)::activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 11,
+                            "functionName": "activeGimbal",
+                            "line": 29,
+                            "message": "Cannot load property activeGimbal from (component in /qgc/src/FlightDisplay/OnScreenGimbalController.qml)::gimbalController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 91,
+                            "functionName": "gimbalAvailable",
+                            "line": 30,
+                            "message": "Cannot generate efficient code for incomparable types void and (component in /qgc/src/FlightDisplay/OnScreenGimbalController.qml)::activeGimbal with type QVariant (adjusted to QVariant)"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 108,
+                            "functionName": "gimbalControllerSettings",
+                            "line": 31,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 22,
+                            "functionName": "shouldProcessClicks",
+                            "line": 33,
+                            "message": "Cannot load property EnableOnScreenControl from (component in /qgc/src/FlightDisplay/OnScreenGimbalController.qml)::gimbalControllerSettings with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 28,
+                            "functionName": "clickControl",
+                            "line": 35,
+                            "message": "Cannot load property ControlType from (component in /qgc/src/FlightDisplay/OnScreenGimbalController.qml)::gimbalControllerSettings with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 361,
+                            "functionName": "clickAndPoint",
+                            "line": 47,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 47,
+                            "functionName": "pressControl",
+                            "line": 60,
+                            "message": "Cannot load property ControlType from (component in /qgc/src/FlightDisplay/OnScreenGimbalController.qml)::gimbalControllerSettings with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 21,
+                            "functionName": "releaseControl",
+                            "line": 73,
+                            "message": "Cannot load property ControlType from (component in /qgc/src/FlightDisplay/OnScreenGimbalController.qml)::gimbalControllerSettings with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 35,
+                            "functionName": "fill",
+                            "line": 20,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 122,
+                            "functionName": "onTriggered",
+                            "line": 90,
+                            "message": "Cannot access value for name screenX"
+                        }
+                    ],
+                    "filePath": "/qgc/src/FlightDisplay/OnScreenGimbalController.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.FlightDisplay(FlightDisplayModule)"
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+--resource
+/qgc/build-packaging/src/FactSystem/FactControls/.qt/rcc/qmake_QGroundControl_FactControls.qrc
+--resource
+/qgc/build-packaging/src/FactSystem/FactControls/.qt/rcc/FactControlsModule_raw_qml_0.qrc
+/qml/QGroundControl/FactControls/AltitudeFactTextField.qml
+/qml/QGroundControl/FactControls/FactBitmask.qml
+/qml/QGroundControl/FactControls/FactCheckBox.qml
+/qml/QGroundControl/FactControls/FactCheckBoxSlider.qml
+/qml/QGroundControl/FactControls/FactComboBox.qml
+/qml/QGroundControl/FactControls/FactLabel.qml
+/qml/QGroundControl/FactControls/FactTextField.qml
+/qml/QGroundControl/FactControls/FactTextFieldGrid.qml
+/qml/QGroundControl/FactControls/FactValueSlider.qml
+/qml/QGroundControl/FactControls/LabelledFactComboBox.qml
+/qml/QGroundControl/FactControls/LabelledFactLabel.qml
+/qml/QGroundControl/FactControls/LabelledFactTextField.qml

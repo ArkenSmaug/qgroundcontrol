@@ -1,0 +1,95 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "mag0IdFact",
+                            "line": 19,
+                            "message": "Cannot resolve property type Fact for binding on mag0IdFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "gyro0IdFact",
+                            "line": 20,
+                            "message": "Cannot resolve property type Fact for binding on gyro0IdFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "accel0IdFact",
+                            "line": 21,
+                            "message": "Cannot resolve property type Fact for binding on accel0IdFact."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 95,
+                            "functionName": "fill",
+                            "line": 15,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 25,
+                            "functionName": "fill",
+                            "line": 24,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 73,
+                            "functionName": "valueText",
+                            "line": 28,
+                            "message": "Cannot access value for name mag0IdFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 44,
+                            "functionName": "valueText",
+                            "line": 33,
+                            "message": "Cannot access value for name gyro0IdFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 41,
+                            "functionName": "valueText",
+                            "line": 38,
+                            "message": "Cannot access value for name accel0IdFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 124,
+                            "functionName": "visible",
+                            "line": 43,
+                            "message": "Cannot access value for name vehicleComponent"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 116,
+                            "functionName": "valueText",
+                            "line": 44,
+                            "message": "Cannot access value for name vehicleComponent"
+                        }
+                    ],
+                    "filePath": "/qgc/src/AutoPilotPlugins/PX4/SensorsComponentSummaryFixedWing.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.AutoPilotPlugins.PX4(AutoPilotPluginsPX4Module)"
+        }
+    ]
+}

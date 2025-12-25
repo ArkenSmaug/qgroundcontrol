@@ -1,0 +1,12 @@
+-I
+/qgc/build-packaging/qml
+-I
+/qgc/build-packaging/qml
+-I
+/qt/6.10.1/gcc_64/qml
+--resource
+/qgc/build-packaging/src/AutoPilotPlugins/Common/.qt/rcc/qmake_QGroundControl_AutoPilotPlugins_Common.qrc
+--resource
+/qgc/build-packaging/src/AutoPilotPlugins/Common/.qt/rcc/AutoPilotPluginsCommonModule_raw_qml_0.qrc
+--module
+QGroundControl.AutoPilotPlugins.Common

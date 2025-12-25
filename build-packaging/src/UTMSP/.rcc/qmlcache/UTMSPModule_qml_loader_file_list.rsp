@@ -1,0 +1,13 @@
+--resource
+/qgc/build-packaging/src/UTMSP/.qt/rcc/qmake_QGroundControl_UTMSP.qrc
+--resource
+/qgc/build-packaging/src/UTMSP/.qt/rcc/UTMSPModule_raw_qml_0.qrc
+--resource
+/qgc/build-packaging/src/UTMSP/.qt/rcc/UTMSPModule_raw_qml_0_extra_qmldirs.qrc
+/qml/QGroundControl/UTMSP/dummy/UTMSPActivationStatusBar.qml
+/qml/QGroundControl/UTMSP/dummy/UTMSPAdapterEditor.qml
+/qml/QGroundControl/UTMSP/dummy/UTMSPFlightStatusIndicator.qml
+/qml/QGroundControl/UTMSP/dummy/UTMSPMapPolygonVisuals.qml
+/qml/QGroundControl/UTMSP/dummy/UTMSPMapVisuals.qml
+/qml/QGroundControl/UTMSP/dummy/UTMSPNotificationSlider.qml
+/qml/QGroundControl/UTMSP/dummy/UTMSPStateStorage.qml

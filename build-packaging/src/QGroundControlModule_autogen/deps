@@ -1,0 +1,8 @@
+QGroundControlModule_autogen/timestamp: \
+	/qgc/cmake/Coverage.cmake \
+	/qgc/src/CMakeLists.txt \
+	/qt/6.10.1/gcc_64/lib/cmake/Qt6Core/Qt6CoreConfigureFileTemplate.in \
+	/qt/6.10.1/gcc_64/lib/cmake/Qt6Core/Qt6CoreResourceInit.in.cpp \
+	/qt/6.10.1/gcc_64/lib/cmake/Qt6Qml/Qt6QmlModuleDirMappingTemplate.qrc.in \
+	/qt/6.10.1/gcc_64/lib/cmake/Qt6Qml/Qt6qmldirTemplate.cmake.in \
+	/usr/local/bin/cmake

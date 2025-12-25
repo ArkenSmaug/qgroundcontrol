@@ -1,0 +1,79 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 62,
+                            "functionName": "alternateText",
+                            "line": 24,
+                            "message": "Cannot load property flightMode from (component in /qgc/src/UI/toolbar/ModeIndicator.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 68,
+                            "functionName": "model",
+                            "line": 25,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 265,
+                            "functionName": "_activeVehicle",
+                            "line": 32,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 19,
+                            "functionName": "_flightModes",
+                            "line": 33,
+                            "message": "Cannot load property flightModes from (component in /qgc/src/UI/toolbar/ModeIndicator.qml)::_activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 18,
+                            "durationMicroseconds": 20,
+                            "functionName": "onActivated",
+                            "line": 35,
+                            "message": "Type (component in /qgc/src/UI/toolbar/ModeIndicator.qml)::_activeVehicle with type QVariant does not have a property flightMode for writing"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 18,
+                            "durationMicroseconds": 29,
+                            "functionName": "onActivated",
+                            "line": 35,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 72,
+                            "functionName": "verticalCenter",
+                            "line": 23,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 2271,
+                            "functionName": "pointSize",
+                            "line": 26,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "/qgc/src/UI/toolbar/ModeIndicator.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Toolbar(ToolbarModule)"
+        }
+    ]
+}

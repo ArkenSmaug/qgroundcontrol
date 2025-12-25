@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qml/QGroundControl/FirmwarePlugin/APM">/qgc/build-packaging/qml/QGroundControl/FirmwarePlugin/APM</file>
+
+  </qresource>
+</RCC>

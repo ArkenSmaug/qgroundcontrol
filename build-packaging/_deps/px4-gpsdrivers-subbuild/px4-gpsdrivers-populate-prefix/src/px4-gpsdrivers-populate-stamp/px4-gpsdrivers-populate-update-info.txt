@@ -1,0 +1,7 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The patch step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+command (connected)=/usr/local/bin/cmake;-Dcan_fetch=YES;-P;/qgc/build-packaging/_deps/px4-gpsdrivers-subbuild/px4-gpsdrivers-populate-prefix/tmp/px4-gpsdrivers-populate-gitupdate.cmake
+command (disconnected)=/usr/local/bin/cmake;-Dcan_fetch=NO;-P;/qgc/build-packaging/_deps/px4-gpsdrivers-subbuild/px4-gpsdrivers-populate-prefix/tmp/px4-gpsdrivers-populate-gitupdate.cmake
+work_dir=/qgc/build-packaging/cpm_modules/px4-gpsdrivers/ace289105774a9d05d40a1d89798051a4e2937e7

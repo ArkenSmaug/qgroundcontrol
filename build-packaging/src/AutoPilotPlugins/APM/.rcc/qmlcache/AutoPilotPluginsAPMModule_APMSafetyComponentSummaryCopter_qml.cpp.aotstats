@@ -1,0 +1,279 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 12,
+                            "message": "Could not find property \"color\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafeThrEnable",
+                            "line": 16,
+                            "message": "Cannot resolve property type Fact for binding on _failsafeThrEnable."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "_fenceAction",
+                            "line": 18,
+                            "message": "Cannot resolve property type Fact for binding on _fenceAction."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "_fenceEnable",
+                            "line": 19,
+                            "message": "Cannot resolve property type Fact for binding on _fenceEnable."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "_fenceType",
+                            "line": 20,
+                            "message": "Cannot resolve property type Fact for binding on _fenceType."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "_rtlAltFact",
+                            "line": 22,
+                            "message": "Cannot resolve property type Fact for binding on _rtlAltFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "_armingCheck",
+                            "line": 24,
+                            "message": "Cannot resolve property type Fact for binding on _armingCheck."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "_batt1Monitor",
+                            "line": 26,
+                            "message": "Cannot resolve property type Fact for binding on _batt1Monitor."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "_batt2Monitor",
+                            "line": 27,
+                            "message": "Cannot resolve property type Fact for binding on _batt2Monitor."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 32,
+                            "functionName": "_batt2MonitorAvailable",
+                            "line": 28,
+                            "message": "Cannot retrieve a non-object type by ID: controller"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 16,
+                            "functionName": "_batt1MonitorEnabled",
+                            "line": 29,
+                            "message": "Cannot access value for name _batt1Monitor"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 20,
+                            "functionName": "_batt2MonitorEnabled",
+                            "line": 30,
+                            "message": "Cannot access value for name _batt2Monitor"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "_batt1FSLowAct",
+                            "line": 32,
+                            "message": "Cannot resolve property type Fact for binding on _batt1FSLowAct."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "_batt1FSCritAct",
+                            "line": 33,
+                            "message": "Cannot resolve property type Fact for binding on _batt1FSCritAct."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "_batt2FSLowAct",
+                            "line": 34,
+                            "message": "Cannot resolve property type Fact for binding on _batt2FSLowAct."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "_batt2FSCritAct",
+                            "line": 35,
+                            "message": "Cannot resolve property type Fact for binding on _batt2FSCritAct."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 48,
+                            "functionName": "_batt1FSCritActAvailable",
+                            "line": 36,
+                            "message": "Cannot retrieve a non-object type by ID: controller"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 47,
+                            "functionName": "fill",
+                            "line": 11,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 24,
+                            "functionName": "fill",
+                            "line": 39,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 42,
+                            "functionName": "valueText",
+                            "line": 43,
+                            "message": "Cannot access value for name _armingCheck"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 16,
+                            "functionName": "valueText",
+                            "line": 48,
+                            "message": "Cannot access value for name _failsafeThrEnable"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 27,
+                            "functionName": "valueText",
+                            "line": 53,
+                            "message": "Cannot access value for name _batt1MonitorEnabled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 10,
+                            "functionName": "visible",
+                            "line": 54,
+                            "message": "Cannot access value for name _batt1MonitorEnabled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 29,
+                            "functionName": "valueText",
+                            "line": 59,
+                            "message": "Cannot access value for name _batt1FSCritActAvailable"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 10,
+                            "functionName": "visible",
+                            "line": 60,
+                            "message": "Cannot access value for name _batt1FSCritActAvailable"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 27,
+                            "functionName": "valueText",
+                            "line": 65,
+                            "message": "Cannot access value for name _batt2MonitorEnabled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 10,
+                            "functionName": "visible",
+                            "line": 66,
+                            "message": "Cannot access value for name _batt2MonitorEnabled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 26,
+                            "functionName": "valueText",
+                            "line": 71,
+                            "message": "Cannot access value for name _batt2MonitorEnabled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 10,
+                            "functionName": "visible",
+                            "line": 72,
+                            "message": "Cannot access value for name _batt2MonitorEnabled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 81,
+                            "functionName": "valueText",
+                            "line": 77,
+                            "message": "Cannot access value for name _fenceEnable"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 45,
+                            "functionName": "valueText",
+                            "line": 86,
+                            "message": "Cannot access value for name _fenceAction"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 15,
+                            "functionName": "visible",
+                            "line": 89,
+                            "message": "Cannot access value for name _fenceEnable"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 52,
+                            "functionName": "valueText",
+                            "line": 94,
+                            "message": "Cannot access value for name _rtlAltFact"
+                        }
+                    ],
+                    "filePath": "/qgc/src/AutoPilotPlugins/APM/APMSafetyComponentSummaryCopter.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.AutoPilotPlugins.APM(AutoPilotPluginsAPMModule)"
+        }
+    ]
+}

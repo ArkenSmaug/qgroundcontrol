@@ -1,0 +1,5 @@
+--resource
+/qgc/build-packaging/src/ElevationProfilePlugin/.qt/rcc/qmake_QGroundControl_ElevationProfilePlugin.qrc
+--resource
+/qgc/build-packaging/src/ElevationProfilePlugin/.qt/rcc/ElevationProfilePluginModule_raw_qml_0.qrc
+/qml/QGroundControl/ElevationProfilePlugin/ElevationProfileLineSeries.qml

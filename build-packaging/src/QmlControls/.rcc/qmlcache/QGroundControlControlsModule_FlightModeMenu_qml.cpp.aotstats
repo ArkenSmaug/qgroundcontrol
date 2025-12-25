@@ -1,0 +1,127 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 13,
+                            "durationMicroseconds": 77,
+                            "functionName": "text",
+                            "line": 20,
+                            "message": "Cannot load property flightMode from (component in /qgc/src/QmlControls/FlightModeMenu.qml)::currentVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 210,
+                            "functionName": "currentVehicle",
+                            "line": 22,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 40,
+                            "durationMicroseconds": 72,
+                            "functionName": "flightModesMenuItems",
+                            "line": 38,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 736,
+                            "functionName": "updateFlightModesMenu",
+                            "line": 40,
+                            "message": "Cannot load property flightModeSetAvailable from (component in /qgc/src/QmlControls/FlightModeMenu.qml)::currentVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 26,
+                            "durationMicroseconds": 0,
+                            "functionName": "onTriggered",
+                            "line": 34,
+                            "message": "Could not find signal \"triggered\"."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 76,
+                            "functionName": "onCompleted",
+                            "line": 57,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 48,
+                            "functionName": "target",
+                            "line": 60,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 0,
+                            "functionName": "onActiveVehicleChanged",
+                            "line": 61,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 16,
+                            "functionName": "target",
+                            "line": 65,
+                            "message": "Cannot access value for name currentVehicle"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 9,
+                            "durationMicroseconds": 61,
+                            "functionName": "onFlightModesChanged",
+                            "line": 66,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 43,
+                            "functionName": "visible",
+                            "line": 71,
+                            "message": "Cannot access value for name currentVehicle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 45,
+                            "functionName": "onClicked",
+                            "line": 74,
+                            "message": "Cannot retrieve a non-object type by ID: flightModesMenu"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 13,
+                            "functionName": "leftMargin",
+                            "line": 72,
+                            "message": "Cannot access value for name mouseAreaLeftMargin"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 44,
+                            "functionName": "fill",
+                            "line": 73,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "/qgc/src/QmlControls/FlightModeMenu.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Controls(QGroundControlControlsModule)"
+        }
+    ]
+}

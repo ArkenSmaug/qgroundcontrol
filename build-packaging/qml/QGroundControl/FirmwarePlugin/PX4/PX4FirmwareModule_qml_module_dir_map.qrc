@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qml/QGroundControl/FirmwarePlugin/PX4">/qgc/build-packaging/qml/QGroundControl/FirmwarePlugin/PX4</file>
+
+  </qresource>
+</RCC>

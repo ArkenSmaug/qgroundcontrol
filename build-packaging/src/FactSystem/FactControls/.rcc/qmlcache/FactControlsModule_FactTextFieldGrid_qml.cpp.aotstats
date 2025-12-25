@@ -1,0 +1,63 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 11,
+                            "durationMicroseconds": 40,
+                            "functionName": "rows",
+                            "line": 13,
+                            "message": "Cannot load property length from (component in /qgc/src/FactSystem/FactControls/FactTextFieldGrid.qml)::factList with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 11,
+                            "durationMicroseconds": 92,
+                            "functionName": "flow",
+                            "line": 14,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 16,
+                            "durationMicroseconds": 44,
+                            "functionName": "model",
+                            "line": 17,
+                            "message": "Cannot load property factList from (component in /qgc/src/FactSystem/FactControls/FactTextFieldGrid.qml)::parent with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 19,
+                            "durationMicroseconds": 327,
+                            "functionName": "text",
+                            "line": 20,
+                            "message": "Cannot access value for name factLabels"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 16,
+                            "durationMicroseconds": 37,
+                            "functionName": "model",
+                            "line": 33,
+                            "message": "Cannot load property factList from (component in /qgc/src/FactSystem/FactControls/FactTextFieldGrid.qml)::parent with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 37,
+                            "message": "Cannot resolve property type Fact for binding on fact."
+                        }
+                    ],
+                    "filePath": "/qgc/src/FactSystem/FactControls/FactTextFieldGrid.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.FactControls(FactControlsModule)"
+        }
+    ]
+}

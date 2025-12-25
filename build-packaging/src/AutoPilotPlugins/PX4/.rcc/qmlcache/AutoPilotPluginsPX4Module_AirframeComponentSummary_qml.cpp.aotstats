@@ -1,0 +1,103 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "sysIdFact",
+                            "line": 16,
+                            "message": "Cannot resolve property type Fact for binding on sysIdFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "sysAutoStartFact",
+                            "line": 17,
+                            "message": "Cannot resolve property type Fact for binding on sysAutoStartFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 58,
+                            "functionName": "autoStartSet",
+                            "line": 19,
+                            "message": "Cannot access value for name sysAutoStartFact"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 70,
+                            "functionName": "fill",
+                            "line": 12,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 27,
+                            "functionName": "fill",
+                            "line": 22,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 38,
+                            "functionName": "valueText",
+                            "line": 25,
+                            "message": "Cannot access value for name sysIdFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 44,
+                            "functionName": "valueText",
+                            "line": 29,
+                            "message": "Cannot access value for name autoStartSet"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 35,
+                            "functionName": "valueText",
+                            "line": 33,
+                            "message": "Cannot access value for name autoStartSet"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 364,
+                            "functionName": "valueText",
+                            "line": 38,
+                            "message": "Cannot access value for name globals"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 62,
+                            "functionName": "visible",
+                            "line": 41,
+                            "message": "Cannot access value for name globals"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 169,
+                            "functionName": "valueText",
+                            "line": 43,
+                            "message": "Cannot access value for name globals"
+                        }
+                    ],
+                    "filePath": "/qgc/src/AutoPilotPlugins/PX4/AirframeComponentSummary.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.AutoPilotPlugins.PX4(AutoPilotPluginsPX4Module)"
+        }
+    ]
+}

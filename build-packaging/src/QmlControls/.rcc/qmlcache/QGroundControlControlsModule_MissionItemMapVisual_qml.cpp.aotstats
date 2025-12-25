@@ -1,0 +1,31 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 19,
+                            "durationMicroseconds": 117,
+                            "functionName": "onLoaded",
+                            "line": 45,
+                            "message": "Cannot access value for name map"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 129,
+                            "functionName": "onCompleted",
+                            "line": 36,
+                            "message": "Cannot access value for name object"
+                        }
+                    ],
+                    "filePath": "/qgc/src/QmlControls/MissionItemMapVisual.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Controls(QGroundControlControlsModule)"
+        }
+    ]
+}

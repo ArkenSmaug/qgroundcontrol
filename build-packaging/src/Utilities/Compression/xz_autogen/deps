@@ -1,0 +1,16 @@
+xz_autogen/timestamp: \
+	/qgc/build-packaging/cpm_modules/xz-embedded/89e65918af62198be203b1131c88f91ffdee79cf/linux/include/linux/xz.h \
+	/qgc/build-packaging/cpm_modules/xz-embedded/89e65918af62198be203b1131c88f91ffdee79cf/linux/lib/xz/xz_crc32.c \
+	/qgc/build-packaging/cpm_modules/xz-embedded/89e65918af62198be203b1131c88f91ffdee79cf/linux/lib/xz/xz_crc64.c \
+	/qgc/build-packaging/cpm_modules/xz-embedded/89e65918af62198be203b1131c88f91ffdee79cf/linux/lib/xz/xz_dec_lzma2.c \
+	/qgc/build-packaging/cpm_modules/xz-embedded/89e65918af62198be203b1131c88f91ffdee79cf/linux/lib/xz/xz_dec_stream.c \
+	/qgc/build-packaging/cpm_modules/xz-embedded/89e65918af62198be203b1131c88f91ffdee79cf/linux/lib/xz/xz_lzma2.h \
+	/qgc/build-packaging/cpm_modules/xz-embedded/89e65918af62198be203b1131c88f91ffdee79cf/linux/lib/xz/xz_private.h \
+	/qgc/build-packaging/cpm_modules/xz-embedded/89e65918af62198be203b1131c88f91ffdee79cf/linux/lib/xz/xz_stream.h \
+	/qgc/build-packaging/cpm_modules/xz-embedded/89e65918af62198be203b1131c88f91ffdee79cf/userspace/xz_config.h \
+	/qgc/src/Utilities/Compression/CMakeLists.txt \
+	/usr/local/share/cmake-3.29/Modules/FetchContent/CMakeLists.cmake.in \
+	/usr/local/share/cmake-3.29/Modules/FindGit.cmake \
+	/usr/local/share/cmake-3.29/Modules/FindPackageHandleStandardArgs.cmake \
+	/usr/local/share/cmake-3.29/Modules/FindPackageMessage.cmake \
+	/usr/local/bin/cmake

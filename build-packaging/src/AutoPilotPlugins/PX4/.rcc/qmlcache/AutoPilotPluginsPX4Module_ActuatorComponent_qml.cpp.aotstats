@@ -1,0 +1,1503 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 107,
+                            "functionName": "pageComponent",
+                            "line": 15,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 139,
+                            "functionName": "actuators",
+                            "line": 18,
+                            "message": "Cannot access value for name globals"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 46,
+                            "durationMicroseconds": 10,
+                            "functionName": "_showAdvanced",
+                            "line": 20,
+                            "message": "Cannot access value for name advanced"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 46,
+                            "durationMicroseconds": 2416,
+                            "functionName": "_margins",
+                            "line": 21,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 64,
+                            "functionName": "spacing",
+                            "line": 27,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 47,
+                            "functionName": "_leftColumnWidth",
+                            "line": 28,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 35,
+                            "functionName": "spacing",
+                            "line": 31,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 14,
+                            "functionName": "implicitWidth",
+                            "line": 32,
+                            "message": "Cannot access value for name _leftColumnWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 12,
+                            "functionName": "width",
+                            "line": 36,
+                            "message": "Cannot access value for name _leftColumnWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 24,
+                            "functionName": "visible",
+                            "line": 37,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 53,
+                            "functionName": "text",
+                            "line": 39,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 35,
+                            "functionName": "pointSize",
+                            "line": 40,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 24,
+                            "functionName": "text",
+                            "line": 44,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 16,
+                            "functionName": "visible",
+                            "line": 46,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 38,
+                            "functionName": "textFormat",
+                            "line": 47,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 42,
+                            "durationMicroseconds": 57,
+                            "functionName": "onLinkActivated",
+                            "line": 48,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 42,
+                            "durationMicroseconds": 17,
+                            "functionName": "onLinkActivated",
+                            "line": 48,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 33,
+                            "functionName": "pointSize",
+                            "line": 45,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 14,
+                            "functionName": "implicitWidth",
+                            "line": 55,
+                            "message": "Cannot access value for name _leftColumnWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 20,
+                            "functionName": "implicitHeight",
+                            "line": 56,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 105,
+                            "functionName": "color",
+                            "line": 57,
+                            "message": "Cannot access value for name qgcPal"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 19,
+                            "functionName": "visible",
+                            "line": 58,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 13,
+                            "functionName": "spacing",
+                            "line": 62,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 34,
+                            "functionName": "enabled",
+                            "line": 68,
+                            "message": "Cannot retrieve a non-object type by ID: safetySwitch"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 55,
+                            "functionName": "left",
+                            "line": 64,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 14,
+                            "functionName": "leftMargin",
+                            "line": 65,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 47,
+                            "functionName": "verticalCenter",
+                            "line": 66,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 20,
+                            "functionName": "model",
+                            "line": 70,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 58,
+                            "durationMicroseconds": 104,
+                            "functionName": "mixerGroup",
+                            "line": 72,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 66,
+                            "durationMicroseconds": 19,
+                            "functionName": "text",
+                            "line": 76,
+                            "message": "Cannot access value for name mixerGroup"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 66,
+                            "durationMicroseconds": 56,
+                            "functionName": "rightPadding",
+                            "line": 78,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 66,
+                            "durationMicroseconds": 20,
+                            "functionName": "countParam",
+                            "line": 81,
+                            "message": "Cannot access value for name mixerGroup"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 66,
+                            "durationMicroseconds": 53,
+                            "functionName": "visible",
+                            "line": 82,
+                            "message": "Cannot generate efficient code for incomparable types std::nullptr_t and (component in /qgc/src/AutoPilotPlugins/PX4/ActuatorComponent.qml)::countParam with type QVariant (adjusted to QVariant)"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 66,
+                            "durationMicroseconds": 13,
+                            "functionName": "fact",
+                            "line": 83,
+                            "message": "Cannot load property fact from (component in /qgc/src/AutoPilotPlugins/PX4/ActuatorComponent.qml)::countParam with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 24,
+                            "functionName": "rows",
+                            "line": 88,
+                            "message": "Cannot access value for name mixerGroup"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 18,
+                            "functionName": "columns",
+                            "line": 89,
+                            "message": "Cannot access value for name mixerGroup"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 61,
+                            "durationMicroseconds": 17,
+                            "functionName": "model",
+                            "line": 97,
+                            "message": "Cannot access value for name mixerGroup"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 61,
+                            "durationMicroseconds": 156,
+                            "functionName": "text",
+                            "line": 99,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 61,
+                            "durationMicroseconds": 209,
+                            "functionName": "visible",
+                            "line": 100,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 61,
+                            "durationMicroseconds": 12,
+                            "functionName": "column",
+                            "line": 102,
+                            "message": "Cannot access value for name index"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 61,
+                            "durationMicroseconds": 16,
+                            "functionName": "model",
+                            "line": 107,
+                            "message": "Cannot access value for name mixerGroup"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 61,
+                            "durationMicroseconds": 102,
+                            "functionName": "text",
+                            "line": 109,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 61,
+                            "durationMicroseconds": 13,
+                            "functionName": "row",
+                            "line": 110,
+                            "message": "Cannot access value for name index"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 61,
+                            "durationMicroseconds": 17,
+                            "functionName": "model",
+                            "line": 115,
+                            "message": "Cannot access value for name mixerGroup"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 67,
+                            "durationMicroseconds": 84,
+                            "functionName": "channel",
+                            "line": 117,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 72,
+                            "durationMicroseconds": 10,
+                            "functionName": "channelIndex",
+                            "line": 118,
+                            "message": "Cannot access value for name index"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 64,
+                            "functionName": "model",
+                            "line": 120,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 65,
+                            "durationMicroseconds": 87,
+                            "functionName": "fact",
+                            "line": 123,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 65,
+                            "durationMicroseconds": 214,
+                            "functionName": "visible",
+                            "line": 126,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 65,
+                            "durationMicroseconds": 73,
+                            "functionName": "enabled",
+                            "line": 127,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 65,
+                            "durationMicroseconds": 20,
+                            "functionName": "row",
+                            "line": 124,
+                            "message": "Cannot access value for name channelIndex"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 65,
+                            "durationMicroseconds": 10,
+                            "functionName": "column",
+                            "line": 125,
+                            "message": "Cannot access value for name index"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 16,
+                            "functionName": "model",
+                            "line": 135,
+                            "message": "Cannot access value for name mixerGroup"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 54,
+                            "durationMicroseconds": 48,
+                            "functionName": "spacing",
+                            "line": 138,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 54,
+                            "durationMicroseconds": 149,
+                            "functionName": "text",
+                            "line": 140,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 54,
+                            "durationMicroseconds": 134,
+                            "functionName": "visible",
+                            "line": 141,
+                            "message": "Cannot access value for name _showAdvanced"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 51,
+                            "durationMicroseconds": 75,
+                            "functionName": "fact",
+                            "line": 144,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 54,
+                            "durationMicroseconds": 86,
+                            "functionName": "visible",
+                            "line": 145,
+                            "message": "Cannot access value for name _showAdvanced"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 62,
+                            "functionName": "source",
+                            "line": 157,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 21,
+                            "functionName": "visible",
+                            "line": 163,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 55,
+                            "durationMicroseconds": 14,
+                            "functionName": "refreshFlag",
+                            "line": 166,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 55,
+                            "durationMicroseconds": 55,
+                            "functionName": "imageSize",
+                            "line": 167,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 34,
+                            "functionName": "width",
+                            "line": 158,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 26,
+                            "functionName": "height",
+                            "line": 159,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 30,
+                            "functionName": "preferredWidth",
+                            "line": 160,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 23,
+                            "functionName": "preferredHeight",
+                            "line": 161,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 46,
+                            "functionName": "alignment",
+                            "line": 162,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 36,
+                            "durationMicroseconds": 125,
+                            "functionName": "onClicked",
+                            "line": 171,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 36,
+                            "durationMicroseconds": 29,
+                            "functionName": "onClicked",
+                            "line": 171,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 40,
+                            "durationMicroseconds": 34,
+                            "functionName": "fill",
+                            "line": 170,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 47,
+                            "functionName": "pointSize",
+                            "line": 182,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 17,
+                            "functionName": "implicitWidth",
+                            "line": 186,
+                            "message": "Cannot access value for name _leftColumnWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 26,
+                            "functionName": "implicitHeight",
+                            "line": 187,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 105,
+                            "functionName": "color",
+                            "line": 188,
+                            "message": "Cannot access value for name qgcPal"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 15,
+                            "functionName": "spacing",
+                            "line": 192,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 47,
+                            "durationMicroseconds": 50,
+                            "functionName": "left",
+                            "line": 194,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 16,
+                            "functionName": "leftMargin",
+                            "line": 195,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 47,
+                            "durationMicroseconds": 44,
+                            "functionName": "verticalCenter",
+                            "line": 196,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 30,
+                            "functionName": "visible",
+                            "line": 201,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 38,
+                            "durationMicroseconds": 52,
+                            "functionName": "spacing",
+                            "line": 205,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 28,
+                            "functionName": "visible",
+                            "line": 206,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 42,
+                            "durationMicroseconds": 0,
+                            "functionName": "enabled",
+                            "line": 210,
+                            "message": "Could not find property \"enabled\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 220,
+                            "message": "Could not find signal \"clicked\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 674,
+                            "functionName": "switchUpdated",
+                            "line": 223,
+                            "message": "Cannot access value for name checked"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 19,
+                            "functionName": "target",
+                            "line": 212,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 58,
+                            "durationMicroseconds": 0,
+                            "functionName": "onHadFailureChanged",
+                            "line": 213,
+                            "message": "Could not find signal \"hadFailureChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 141,
+                            "functionName": "color",
+                            "line": 236,
+                            "message": "Cannot access value for name qgcPal"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 39,
+                            "durationMicroseconds": 30,
+                            "functionName": "text",
+                            "line": 237,
+                            "message": "Cannot retrieve a non-object type by ID: safetySwitch"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 38,
+                            "durationMicroseconds": 62,
+                            "functionName": "spacing",
+                            "line": 242,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 14,
+                            "functionName": "enabled",
+                            "line": 243,
+                            "message": "Cannot retrieve a non-object type by ID: safetySwitch"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 36,
+                            "functionName": "sourceComponent",
+                            "line": 248,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 52,
+                            "durationMicroseconds": 39,
+                            "functionName": "alignment",
+                            "line": 249,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 27,
+                            "functionName": "channel",
+                            "line": 254,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 52,
+                            "durationMicroseconds": 78,
+                            "functionName": "rightPadding",
+                            "line": 255,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 61,
+                            "durationMicroseconds": 318,
+                            "functionName": "onActuatorValueChanged",
+                            "line": 256,
+                            "message": "Cannot access value for name sliderRepeater"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 21,
+                            "functionName": "model",
+                            "line": 271,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 46,
+                            "durationMicroseconds": 125,
+                            "functionName": "channel",
+                            "line": 274,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 61,
+                            "durationMicroseconds": 74,
+                            "functionName": "onActuatorValueChanged",
+                            "line": 275,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 61,
+                            "durationMicroseconds": 24,
+                            "functionName": "onActuatorValueChanged",
+                            "line": 275,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 22,
+                            "functionName": "visible",
+                            "line": 289,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 31,
+                            "functionName": "enabled",
+                            "line": 290,
+                            "message": "Cannot retrieve a non-object type by ID: safetySwitch"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 42,
+                            "durationMicroseconds": 73,
+                            "functionName": "spacing",
+                            "line": 292,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 20,
+                            "functionName": "model",
+                            "line": 294,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 67,
+                            "durationMicroseconds": 44,
+                            "functionName": "actionGroup",
+                            "line": 297,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 56,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 298,
+                            "message": "Could not find property \"text\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 56,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 299,
+                            "message": "Could not find signal \"clicked\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 69,
+                            "durationMicroseconds": 19,
+                            "functionName": "model",
+                            "line": 304,
+                            "message": "Cannot access value for name actionGroup"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 69,
+                            "durationMicroseconds": 28,
+                            "functionName": "onObjectAdded",
+                            "line": 309,
+                            "message": "Cannot retrieve a non-object type by ID: actionMenu"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 69,
+                            "durationMicroseconds": 15,
+                            "functionName": "onObjectRemoved",
+                            "line": 310,
+                            "message": "Cannot retrieve a non-object type by ID: actionMenu"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 69,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 306,
+                            "message": "Could not find property \"text\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 69,
+                            "durationMicroseconds": 0,
+                            "functionName": "onTriggered",
+                            "line": 307,
+                            "message": "Could not find signal \"triggered\"."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 48,
+                            "functionName": "bottomPadding",
+                            "line": 328,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 41,
+                            "functionName": "pointSize",
+                            "line": 327,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 36,
+                            "durationMicroseconds": 19,
+                            "functionName": "visible",
+                            "line": 332,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 36,
+                            "durationMicroseconds": 121,
+                            "functionName": "color",
+                            "line": 333,
+                            "message": "Cannot access value for name qgcPal"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 36,
+                            "durationMicroseconds": 42,
+                            "functionName": "bottomPadding",
+                            "line": 334,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "onCurrentIndexChanged",
+                            "line": 347,
+                            "message": "Could not find signal \"currentIndexChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 18,
+                            "functionName": "model",
+                            "line": 341,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 40,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 343,
+                            "message": "Could not find property \"text\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 40,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 344,
+                            "message": "Could not find property \"width\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 22,
+                            "functionName": "implicitWidth",
+                            "line": 355,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 21,
+                            "functionName": "implicitHeight",
+                            "line": 356,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 83,
+                            "functionName": "color",
+                            "line": 357,
+                            "message": "Cannot access value for name qgcPal"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 13,
+                            "functionName": "actuatorOutput",
+                            "line": 359,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 43,
+                            "durationMicroseconds": 12,
+                            "functionName": "spacing",
+                            "line": 363,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 43,
+                            "durationMicroseconds": 29,
+                            "functionName": "centerIn",
+                            "line": 364,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 18,
+                            "functionName": "visible",
+                            "line": 368,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 13,
+                            "functionName": "enabled",
+                            "line": 369,
+                            "message": "Cannot retrieve a non-object type by ID: safetySwitch"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 13,
+                            "functionName": "spacing",
+                            "line": 371,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 48,
+                            "durationMicroseconds": 53,
+                            "functionName": "right",
+                            "line": 370,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 374,
+                            "message": "Could not find property \"visible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 0,
+                            "functionName": "enabled",
+                            "line": 375,
+                            "message": "Could not find property \"enabled\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 376,
+                            "message": "Could not find signal \"clicked\"."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 92,
+                            "functionName": "buttons",
+                            "line": 388,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 22,
+                            "functionName": "text",
+                            "line": 390,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 54,
+                            "durationMicroseconds": 38,
+                            "functionName": "onButtonClicked",
+                            "line": 391,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 54,
+                            "durationMicroseconds": 22,
+                            "functionName": "onButtonClicked",
+                            "line": 391,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 42,
+                            "functionName": "buttons",
+                            "line": 403,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 19,
+                            "functionName": "text",
+                            "line": 405,
+                            "message": "Cannot access value for name actuators"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 410,
+                            "message": "Could not find property \"visible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 411,
+                            "message": "Could not find signal \"clicked\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 417,
+                            "message": "Could not find property \"visible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 418,
+                            "message": "Could not find signal \"clicked\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 41,
+                            "functionName": "enabled",
+                            "line": 425,
+                            "message": "Cannot retrieve a non-object type by ID: safetySwitch"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 13,
+                            "functionName": "spacing",
+                            "line": 426,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 63,
+                            "durationMicroseconds": 10,
+                            "functionName": "enableParam",
+                            "line": 429,
+                            "message": "Cannot load property enableParam from (component in /qgc/src/AutoPilotPlugins/PX4/ActuatorComponent.qml)::actuatorOutput with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 63,
+                            "durationMicroseconds": 46,
+                            "functionName": "visible",
+                            "line": 431,
+                            "message": "Cannot load property enableParam from (component in /qgc/src/AutoPilotPlugins/PX4/ActuatorComponent.qml)::parent with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 63,
+                            "durationMicroseconds": 65,
+                            "functionName": "text",
+                            "line": 432,
+                            "message": "Cannot load property enableParam from (component in /qgc/src/AutoPilotPlugins/PX4/ActuatorComponent.qml)::parent with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 63,
+                            "durationMicroseconds": 36,
+                            "functionName": "visible",
+                            "line": 435,
+                            "message": "Cannot load property enableParam from (component in /qgc/src/AutoPilotPlugins/PX4/ActuatorComponent.qml)::parent with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 63,
+                            "durationMicroseconds": 62,
+                            "functionName": "fact",
+                            "line": 436,
+                            "message": "Cannot load property enableParam from (component in /qgc/src/AutoPilotPlugins/PX4/ActuatorComponent.qml)::parent with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 40,
+                            "durationMicroseconds": 9,
+                            "functionName": "model",
+                            "line": 442,
+                            "message": "Cannot load property subgroups from (component in /qgc/src/AutoPilotPlugins/PX4/ActuatorComponent.qml)::actuatorOutput with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 60,
+                            "durationMicroseconds": 103,
+                            "functionName": "subgroup",
+                            "line": 445,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 60,
+                            "durationMicroseconds": 20,
+                            "functionName": "visible",
+                            "line": 446,
+                            "message": "Cannot access value for name selActuatorOutput"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 21,
+                            "functionName": "visible",
+                            "line": 449,
+                            "message": "Cannot access value for name subgroup"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 70,
+                            "durationMicroseconds": 18,
+                            "functionName": "text",
+                            "line": 451,
+                            "message": "Cannot access value for name subgroup"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 70,
+                            "durationMicroseconds": 61,
+                            "functionName": "rightPadding",
+                            "line": 453,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 72,
+                            "durationMicroseconds": 21,
+                            "functionName": "primaryParam",
+                            "line": 456,
+                            "message": "Cannot access value for name subgroup"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 72,
+                            "durationMicroseconds": 61,
+                            "functionName": "visible",
+                            "line": 457,
+                            "message": "Cannot generate efficient code for incomparable types std::nullptr_t and (component in /qgc/src/AutoPilotPlugins/PX4/ActuatorComponent.qml)::primaryParam with type QVariant (adjusted to QVariant)"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 72,
+                            "durationMicroseconds": 13,
+                            "functionName": "fact",
+                            "line": 458,
+                            "message": "Cannot load property fact from (component in /qgc/src/AutoPilotPlugins/PX4/ActuatorComponent.qml)::primaryParam with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 24,
+                            "functionName": "rows",
+                            "line": 463,
+                            "message": "Cannot access value for name subgroup"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 20,
+                            "functionName": "columns",
+                            "line": 464,
+                            "message": "Cannot access value for name subgroup"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 18,
+                            "functionName": "model",
+                            "line": 472,
+                            "message": "Cannot access value for name subgroup"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 65,
+                            "durationMicroseconds": 157,
+                            "functionName": "text",
+                            "line": 474,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 65,
+                            "durationMicroseconds": 212,
+                            "functionName": "visible",
+                            "line": 475,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 65,
+                            "durationMicroseconds": 13,
+                            "functionName": "column",
+                            "line": 477,
+                            "message": "Cannot access value for name index"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 29,
+                            "functionName": "model",
+                            "line": 482,
+                            "message": "Cannot access value for name subgroup"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 66,
+                            "durationMicroseconds": 121,
+                            "functionName": "text",
+                            "line": 484,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 66,
+                            "durationMicroseconds": 14,
+                            "functionName": "row",
+                            "line": 485,
+                            "message": "Cannot access value for name index"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 18,
+                            "functionName": "model",
+                            "line": 490,
+                            "message": "Cannot access value for name subgroup"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 76,
+                            "durationMicroseconds": 87,
+                            "functionName": "channel",
+                            "line": 492,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 76,
+                            "durationMicroseconds": 9,
+                            "functionName": "channelIndex",
+                            "line": 493,
+                            "message": "Cannot access value for name index"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 76,
+                            "durationMicroseconds": 69,
+                            "functionName": "model",
+                            "line": 494,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 69,
+                            "durationMicroseconds": 84,
+                            "functionName": "fact",
+                            "line": 496,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 69,
+                            "durationMicroseconds": 155,
+                            "functionName": "visible",
+                            "line": 499,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 69,
+                            "durationMicroseconds": 21,
+                            "functionName": "row",
+                            "line": 497,
+                            "message": "Cannot access value for name channelIndex"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 69,
+                            "durationMicroseconds": 10,
+                            "functionName": "column",
+                            "line": 498,
+                            "message": "Cannot access value for name index"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 17,
+                            "functionName": "model",
+                            "line": 507,
+                            "message": "Cannot access value for name subgroup"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 55,
+                            "durationMicroseconds": 149,
+                            "functionName": "text",
+                            "line": 511,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 55,
+                            "durationMicroseconds": 72,
+                            "functionName": "fact",
+                            "line": 514,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 40,
+                            "durationMicroseconds": 10,
+                            "functionName": "model",
+                            "line": 524,
+                            "message": "Cannot load property configParams from (component in /qgc/src/AutoPilotPlugins/PX4/ActuatorComponent.qml)::actuatorOutput with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 110,
+                            "functionName": "text",
+                            "line": 528,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 70,
+                            "functionName": "fact",
+                            "line": 531,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 40,
+                            "durationMicroseconds": 9,
+                            "functionName": "model",
+                            "line": 538,
+                            "message": "Cannot load property notes from (component in /qgc/src/AutoPilotPlugins/PX4/ActuatorComponent.qml)::actuatorOutput with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 46,
+                            "durationMicroseconds": 45,
+                            "functionName": "spacing",
+                            "line": 540,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 143,
+                            "functionName": "text",
+                            "line": 542,
+                            "message": "Cannot access value for name modelData"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 91,
+                            "functionName": "color",
+                            "line": 543,
+                            "message": "Cannot access value for name qgcPal"
+                        }
+                    ],
+                    "filePath": "/qgc/src/AutoPilotPlugins/PX4/ActuatorComponent.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.AutoPilotPlugins.PX4(AutoPilotPluginsPX4Module)"
+        }
+    ]
+}

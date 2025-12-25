@@ -1,0 +1,5 @@
+module QGroundControl.MissionLogPlugin
+typeinfo MissionLogPluginModule.qmltypes
+prefer :/qml/QGroundControl/MissionLogPlugin/
+MissionLogMonitor 1.0 MissionLogMonitor.qml
+

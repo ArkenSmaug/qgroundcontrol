@@ -1,0 +1,103 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 45,
+                            "functionName": "value",
+                            "line": 22,
+                            "message": "Cannot access value for name _fact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 11,
+                            "functionName": "from",
+                            "line": 23,
+                            "message": "Cannot access value for name _fact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 8,
+                            "functionName": "to",
+                            "line": 24,
+                            "message": "Cannot access value for name _fact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 8,
+                            "functionName": "unitsString",
+                            "line": 25,
+                            "message": "Cannot access value for name _fact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 10,
+                            "functionName": "decimalPlaces",
+                            "line": 26,
+                            "message": "Cannot access value for name _fact"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 2751,
+                            "functionName": "_minMaxVisibilityPadding",
+                            "line": 30,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "_fact",
+                            "line": 32,
+                            "message": "Cannot resolve property type Fact for binding on _fact."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 127,
+                            "functionName": "onValueChanged",
+                            "line": 61,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 28,
+                            "durationMicroseconds": 172,
+                            "functionName": "onCompleted",
+                            "line": 36,
+                            "message": "Cannot access value for name fact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 30,
+                            "durationMicroseconds": 56,
+                            "functionName": "onDestruction",
+                            "line": 46,
+                            "message": "Cannot access value for name _fact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 35,
+                            "functionName": "onTriggered",
+                            "line": 58,
+                            "message": "Cannot access value for name _fact"
+                        }
+                    ],
+                    "filePath": "/qgc/src/QmlControls/FactSlider.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Controls(QGroundControlControlsModule)"
+        }
+    ]
+}

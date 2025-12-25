@@ -1,0 +1,34 @@
+<RCC>
+  <qresource prefix="/qml/QGroundControl/FlightMap/">
+    <file alias="MapItems/CameraTriggerIndicator.qml">/qgc/src/FlightMap/MapItems/CameraTriggerIndicator.qml</file>
+    <file alias="MapItems/CustomMapItems.qml">/qgc/src/FlightMap/MapItems/CustomMapItems.qml</file>
+    <file alias="MapItems/MapLineArrow.qml">/qgc/src/FlightMap/MapItems/MapLineArrow.qml</file>
+    <file alias="MapItems/MissionItemIndicator.qml">/qgc/src/FlightMap/MapItems/MissionItemIndicator.qml</file>
+    <file alias="MapItems/MissionItemIndicatorDrag.qml">/qgc/src/FlightMap/MapItems/MissionItemIndicatorDrag.qml</file>
+    <file alias="MapItems/MissionLineView.qml">/qgc/src/FlightMap/MapItems/MissionLineView.qml</file>
+    <file alias="MapItems/PlanMapItems.qml">/qgc/src/FlightMap/MapItems/PlanMapItems.qml</file>
+    <file alias="MapItems/ProximityRadarMapView.qml">/qgc/src/FlightMap/MapItems/ProximityRadarMapView.qml</file>
+    <file alias="MapItems/QGCMapCircleVisuals.qml">/qgc/src/FlightMap/MapItems/QGCMapCircleVisuals.qml</file>
+    <file alias="MapItems/QGCMapPolygonVisuals.qml">/qgc/src/FlightMap/MapItems/QGCMapPolygonVisuals.qml</file>
+    <file alias="MapItems/QGCMapPolylineVisuals.qml">/qgc/src/FlightMap/MapItems/QGCMapPolylineVisuals.qml</file>
+    <file alias="MapItems/SplitIndicator.qml">/qgc/src/FlightMap/MapItems/SplitIndicator.qml</file>
+    <file alias="MapItems/VehicleMapItem.qml">/qgc/src/FlightMap/MapItems/VehicleMapItem.qml</file>
+    <file alias="Widgets/CenterMapDropButton.qml">/qgc/src/FlightMap/Widgets/CenterMapDropButton.qml</file>
+    <file alias="Widgets/CenterMapDropPanel.qml">/qgc/src/FlightMap/Widgets/CenterMapDropPanel.qml</file>
+    <file alias="Widgets/CompassDial.qml">/qgc/src/FlightMap/Widgets/CompassDial.qml</file>
+    <file alias="Widgets/CompassHeadingIndicator.qml">/qgc/src/FlightMap/Widgets/CompassHeadingIndicator.qml</file>
+    <file alias="Widgets/HorizontalCompassAttitude.qml">/qgc/src/FlightMap/Widgets/HorizontalCompassAttitude.qml</file>
+    <file alias="Widgets/IntegratedAttitudeIndicator.qml">/qgc/src/FlightMap/Widgets/IntegratedAttitudeIndicator.qml</file>
+    <file alias="Widgets/IntegratedCompassAttitude.qml">/qgc/src/FlightMap/Widgets/IntegratedCompassAttitude.qml</file>
+    <file alias="Widgets/MapFitFunctions.qml">/qgc/src/FlightMap/Widgets/MapFitFunctions.qml</file>
+    <file alias="Widgets/PhotoVideoControl.qml">/qgc/src/FlightMap/Widgets/PhotoVideoControl.qml</file>
+    <file alias="Widgets/QGCArtificialHorizon.qml">/qgc/src/FlightMap/Widgets/QGCArtificialHorizon.qml</file>
+    <file alias="Widgets/QGCAttitudeWidget.qml">/qgc/src/FlightMap/Widgets/QGCAttitudeWidget.qml</file>
+    <file alias="Widgets/QGCCompassWidget.qml">/qgc/src/FlightMap/Widgets/QGCCompassWidget.qml</file>
+    <file alias="Widgets/QGCPitchIndicator.qml">/qgc/src/FlightMap/Widgets/QGCPitchIndicator.qml</file>
+    <file alias="Widgets/VerticalCompassAttitude.qml">/qgc/src/FlightMap/Widgets/VerticalCompassAttitude.qml</file>
+    <file alias="FlightMap.qml">/qgc/src/FlightMap/FlightMap.qml</file>
+    <file alias="MapScale.qml">/qgc/src/FlightMap/MapScale.qml</file>
+  </qresource>
+</RCC>
+

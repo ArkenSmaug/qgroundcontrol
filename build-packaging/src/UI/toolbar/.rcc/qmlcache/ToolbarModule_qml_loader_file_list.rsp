@@ -1,0 +1,17 @@
+--resource
+/qgc/build-packaging/src/UI/toolbar/.qt/rcc/qmake_QGroundControl_Toolbar.qrc
+--resource
+/qgc/build-packaging/src/UI/toolbar/.qt/rcc/ToolbarModule_raw_qml_0.qrc
+/qml/QGroundControl/Toolbar/ArmedIndicator.qml
+/qml/QGroundControl/Toolbar/EscIndicator.qml
+/qml/QGroundControl/Toolbar/EscIndicatorPage.qml
+/qml/QGroundControl/Toolbar/GCSControlIndicator.qml
+/qml/QGroundControl/Toolbar/GimbalIndicator.qml
+/qml/QGroundControl/Toolbar/JoystickIndicator.qml
+/qml/QGroundControl/Toolbar/ModeIndicator.qml
+/qml/QGroundControl/Toolbar/MultiVehicleSelector.qml
+/qml/QGroundControl/Toolbar/RCRSSIIndicator.qml
+/qml/QGroundControl/Toolbar/RemoteIDIndicator.qml
+/qml/QGroundControl/Toolbar/RTKGPSIndicator.qml
+/qml/QGroundControl/Toolbar/TelemetryRSSIIndicator.qml
+/qml/QGroundControl/Toolbar/VehicleGPSIndicator.qml

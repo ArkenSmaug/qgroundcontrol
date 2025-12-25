@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qml/QGroundControl/Controls">
+    <file alias="qmldir">/qgc/build-packaging/qml/QGroundControl/Controls/qmldir</file>
+  </qresource>
+</RCC>
+

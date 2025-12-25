@@ -1,0 +1,2 @@
+/qgc/build-packaging/src/VideoManager/VideoReceiver/GStreamer/gstqml6gl/gstqml6gl_autogen/include/../VHWFXQTXMC/moc_gstqsg6glnode.cpp.json
+/qgc/build-packaging/src/VideoManager/VideoReceiver/GStreamer/gstqml6gl/gstqml6gl_autogen/include/../VHWFXQTXMC/moc_qt6glitem.cpp.json

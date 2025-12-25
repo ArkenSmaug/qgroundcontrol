@@ -1,0 +1,119 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 2501,
+                            "functionName": "_rgFontSizes",
+                            "line": 24,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 141,
+                            "functionName": "_rgFontSizeRatios",
+                            "line": 25,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 66,
+                            "functionName": "_doubleDescent",
+                            "line": 26,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 62,
+                            "functionName": "_tightDefaultFontHeight",
+                            "line": 27,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 354,
+                            "functionName": "_rgFontSizeTightHeights",
+                            "line": 28,
+                            "message": "Cannot generate efficient code for LoadElement with non-list base type (component in /qgc/src/QmlControls/InstrumentValueValue.qml)::_rgFontSizeRatios with type QVariant (adjusted to QJSValue, stored as QJSValue)"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 19,
+                            "functionName": "_tightHeight",
+                            "line": 29,
+                            "message": "Cannot load property factValueGrid from (component in /qgc/src/QmlControls/InstrumentValueValue.qml)::instrumentValueData with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 12,
+                            "functionName": "_fontSize",
+                            "line": 30,
+                            "message": "Cannot load property factValueGrid from (component in /qgc/src/QmlControls/InstrumentValueValue.qml)::instrumentValueData with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 42,
+                            "functionName": "_horizontalLabelSpacing",
+                            "line": 31,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 192,
+                            "functionName": "color",
+                            "line": 39,
+                            "message": "Cannot access value for name instrumentValueData"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 50,
+                            "functionName": "text",
+                            "line": 40,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 84,
+                            "functionName": "valueText",
+                            "line": 42,
+                            "message": "Cannot access value for name instrumentValueData"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 589,
+                            "functionName": "alignment",
+                            "line": 37,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 29,
+                            "functionName": "pointSize",
+                            "line": 38,
+                            "message": "Cannot access value for name _fontSize"
+                        }
+                    ],
+                    "filePath": "/qgc/src/QmlControls/InstrumentValueValue.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Controls(QGroundControlControlsModule)"
+        }
+    ]
+}

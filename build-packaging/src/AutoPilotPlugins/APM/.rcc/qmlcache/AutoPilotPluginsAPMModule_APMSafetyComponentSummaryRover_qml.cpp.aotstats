@@ -1,0 +1,167 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 21,
+                            "message": "Could not find property \"color\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafeThrEnable",
+                            "line": 25,
+                            "message": "Cannot resolve property type Fact for binding on _failsafeThrEnable."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafeThrValue",
+                            "line": 26,
+                            "message": "Cannot resolve property type Fact for binding on _failsafeThrValue."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafeAction",
+                            "line": 27,
+                            "message": "Cannot resolve property type Fact for binding on _failsafeAction."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafeCrashCheck",
+                            "line": 28,
+                            "message": "Cannot resolve property type Fact for binding on _failsafeCrashCheck."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "_armingCheck",
+                            "line": 30,
+                            "message": "Cannot resolve property type Fact for binding on _armingCheck."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 66,
+                            "functionName": "setFailsafeActionText",
+                            "line": 52,
+                            "message": "Cannot access value for name _failsafeAction"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 38,
+                            "functionName": "setFailsafeCrashCheckText",
+                            "line": 68,
+                            "message": "Cannot access value for name _failsafeCrashCheck"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 44,
+                            "functionName": "fill",
+                            "line": 20,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 55,
+                            "functionName": "onCompleted",
+                            "line": 35,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 18,
+                            "functionName": "target",
+                            "line": 41,
+                            "message": "Cannot access value for name _failsafeAction"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 43,
+                            "message": "Could not find signal \"valueChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 13,
+                            "functionName": "target",
+                            "line": 47,
+                            "message": "Cannot access value for name _failsafeCrashCheck"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 49,
+                            "message": "Could not find signal \"valueChanged\"."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 39,
+                            "functionName": "fill",
+                            "line": 85,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 49,
+                            "functionName": "valueText",
+                            "line": 89,
+                            "message": "Cannot access value for name _armingCheck"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 51,
+                            "functionName": "valueText",
+                            "line": 94,
+                            "message": "Cannot access value for name _failsafeThrEnable"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 16,
+                            "functionName": "valueText",
+                            "line": 99,
+                            "message": "Cannot access value for name _failsafeActionText"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 15,
+                            "functionName": "valueText",
+                            "line": 104,
+                            "message": "Cannot access value for name _failsafeCrashCheckText"
+                        }
+                    ],
+                    "filePath": "/qgc/src/AutoPilotPlugins/APM/APMSafetyComponentSummaryRover.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.AutoPilotPlugins.APM(AutoPilotPluginsAPMModule)"
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+module QGroundControl.WaypointMonitorPlugin
+typeinfo WaypointMonitorPluginModule.qmltypes
+prefer :/qml/QGroundControl/WaypointMonitorPlugin/
+WaypointMonitor 1.0 WaypointMonitor.qml
+WaypointViolationWarning 1.0 WaypointViolationWarning.qml
+WaypointViolationOverlay 1.0 WaypointViolationOverlay.qml
+

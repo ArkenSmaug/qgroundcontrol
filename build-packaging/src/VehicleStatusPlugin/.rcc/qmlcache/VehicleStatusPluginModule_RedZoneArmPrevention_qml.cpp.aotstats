@@ -1,0 +1,135 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 168,
+                            "functionName": "activeVehicle",
+                            "line": 20,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 124,
+                            "functionName": "_loadKMLFile",
+                            "line": 30,
+                            "message": "Cannot retrieve a non-object type by ID: _kmlParser"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 597,
+                            "functionName": "isInRedZone",
+                            "line": 60,
+                            "message": "Cannot load property coordinate from (component in /qgc/src/VehicleStatusPlugin/RedZoneArmPrevention.qml)::activeVehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "isPointInPolygon",
+                            "line": 93,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 43,
+                            "durationMicroseconds": 94,
+                            "functionName": "armingAllowed",
+                            "line": 124,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 39,
+                            "functionName": "onCompleted",
+                            "line": 55,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 18,
+                            "durationMicroseconds": 35,
+                            "functionName": "running",
+                            "line": 130,
+                            "message": "Cannot access value for name activeVehicle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 138,
+                            "functionName": "onTriggered",
+                            "line": 132,
+                            "message": "Cannot access value for name activeVehicle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 16,
+                            "functionName": "target",
+                            "line": 142,
+                            "message": "Cannot access value for name activeVehicle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 120,
+                            "functionName": "onCoordinateChanged",
+                            "line": 144,
+                            "message": "Cannot access value for name activeVehicle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 92,
+                            "functionName": "onArmedChanged",
+                            "line": 151,
+                            "message": "Cannot access value for name activeVehicle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 18,
+                            "durationMicroseconds": 17,
+                            "functionName": "running",
+                            "line": 168,
+                            "message": "Cannot access value for name _kmlLoaded"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 50,
+                            "functionName": "onTriggered",
+                            "line": 170,
+                            "message": "Cannot access value for name _kmlLoaded"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 27,
+                            "functionName": "target",
+                            "line": 178,
+                            "message": "Cannot retrieve a non-object type by ID: _kmlParser"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 45,
+                            "functionName": "onPolygonCountChanged",
+                            "line": 179,
+                            "message": "Cannot retrieve a non-object type by ID: _kmlParser"
+                        }
+                    ],
+                    "filePath": "/qgc/src/VehicleStatusPlugin/RedZoneArmPrevention.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.VehicleStatusPlugin(VehicleStatusPluginModule)"
+        }
+    ]
+}

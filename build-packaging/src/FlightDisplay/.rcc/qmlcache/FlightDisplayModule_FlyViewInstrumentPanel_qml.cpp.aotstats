@@ -1,0 +1,55 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 0,
+                            "functionName": "z",
+                            "line": 16,
+                            "message": "Could not find property \"z\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 0,
+                            "functionName": "selectedControl",
+                            "line": 18,
+                            "message": "Cannot resolve property type Fact for binding on selectedControl."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 59,
+                            "functionName": "missionController",
+                            "line": 20,
+                            "message": "Cannot access value for name _missionController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 19,
+                            "functionName": "extraInset",
+                            "line": 21,
+                            "message": "Cannot load property extraInset from (component in /qgc/src/FlightDisplay/FlyViewInstrumentPanel.qml)::innerControl with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 7,
+                            "functionName": "extraValuesWidth",
+                            "line": 22,
+                            "message": "Cannot load property extraValuesWidth from (component in /qgc/src/FlightDisplay/FlyViewInstrumentPanel.qml)::innerControl with type QVariant."
+                        }
+                    ],
+                    "filePath": "/qgc/src/FlightDisplay/FlyViewInstrumentPanel.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.FlightDisplay(FlightDisplayModule)"
+        }
+    ]
+}

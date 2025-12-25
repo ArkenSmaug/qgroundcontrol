@@ -1,0 +1,111 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 3589,
+                            "functionName": "updateLine",
+                            "line": 25,
+                            "message": "Cannot load property visualItems from (component in /qgc/src/ElevationProfilePlugin/ElevationProfileLineSeries.qml)::missionController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "_addSegmentPoints",
+                            "line": 105,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 5,
+                            "durationMicroseconds": 90,
+                            "functionName": "scheduleUpdate",
+                            "line": 204,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 34,
+                            "functionName": "onCompleted",
+                            "line": 167,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 19,
+                            "functionName": "target",
+                            "line": 172,
+                            "message": "Cannot access value for name missionController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 42,
+                            "functionName": "onRecalcTerrainProfile",
+                            "line": 173,
+                            "message": "Cannot access value for name updateLine"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 26,
+                            "functionName": "onVisualItemsChanged",
+                            "line": 177,
+                            "message": "Cannot access value for name updateLine"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 11,
+                            "functionName": "target",
+                            "line": 183,
+                            "message": "Cannot access value for name terrainProfile"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 26,
+                            "functionName": "onMinAMSLAltChanged",
+                            "line": 184,
+                            "message": "Cannot access value for name updateLine"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 23,
+                            "functionName": "onMaxAMSLAltChanged",
+                            "line": 187,
+                            "message": "Cannot access value for name updateLine"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 26,
+                            "functionName": "on_UpdateSignal",
+                            "line": 190,
+                            "message": "Cannot access value for name updateLine"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 28,
+                            "functionName": "onTriggered",
+                            "line": 201,
+                            "message": "method updateLine cannot be resolved."
+                        }
+                    ],
+                    "filePath": "/qgc/src/ElevationProfilePlugin/ElevationProfileLineSeries.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.ElevationProfilePlugin(ElevationProfilePluginModule)"
+        }
+    ]
+}

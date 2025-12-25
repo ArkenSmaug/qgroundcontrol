@@ -1,0 +1,383 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 172,
+                            "functionName": "_settingsManager",
+                            "line": 22,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 111,
+                            "functionName": "_videoManager",
+                            "line": 23,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 13,
+                            "functionName": "_videoSettings",
+                            "line": 24,
+                            "message": "Cannot load property videoSettings from (component in /qgc/src/UI/AppSettings/VideoSettings.qml)::_settingsManager with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 10,
+                            "functionName": "_videoSource",
+                            "line": 25,
+                            "message": "Cannot load property videoSource from (component in /qgc/src/UI/AppSettings/VideoSettings.qml)::_videoSettings with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 6,
+                            "functionName": "_isGST",
+                            "line": 26,
+                            "message": "Cannot load property gstreamerEnabled from (component in /qgc/src/UI/AppSettings/VideoSettings.qml)::_videoManager with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 6,
+                            "functionName": "_isStreamSource",
+                            "line": 27,
+                            "message": "Cannot load property isStreamSource from (component in /qgc/src/UI/AppSettings/VideoSettings.qml)::_videoManager with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 25,
+                            "functionName": "_isUDP264",
+                            "line": 28,
+                            "message": "Cannot load property udp264VideoSource from (component in /qgc/src/UI/AppSettings/VideoSettings.qml)::_videoSettings with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 16,
+                            "functionName": "_isUDP265",
+                            "line": 29,
+                            "message": "Cannot load property udp265VideoSource from (component in /qgc/src/UI/AppSettings/VideoSettings.qml)::_videoSettings with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 14,
+                            "functionName": "_isRTSP",
+                            "line": 30,
+                            "message": "Cannot load property rtspVideoSource from (component in /qgc/src/UI/AppSettings/VideoSettings.qml)::_videoSettings with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 15,
+                            "functionName": "_isTCP",
+                            "line": 31,
+                            "message": "Cannot load property tcpVideoSource from (component in /qgc/src/UI/AppSettings/VideoSettings.qml)::_videoSettings with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 14,
+                            "functionName": "_isMPEGTS",
+                            "line": 32,
+                            "message": "Cannot load property mpegtsVideoSource from (component in /qgc/src/UI/AppSettings/VideoSettings.qml)::_videoSettings with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 6,
+                            "functionName": "_videoAutoStreamConfig",
+                            "line": 33,
+                            "message": "Cannot load property autoStreamConfigured from (component in /qgc/src/UI/AppSettings/VideoSettings.qml)::_videoManager with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 9,
+                            "functionName": "_videoSourceDisabled",
+                            "line": 34,
+                            "message": "Cannot load property disabledVideoSource from (component in /qgc/src/UI/AppSettings/VideoSettings.qml)::_videoSettings with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 2531,
+                            "functionName": "_urlFieldWidth",
+                            "line": 35,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 82,
+                            "functionName": "_requiresUDPUrl",
+                            "line": 36,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 42,
+                            "functionName": "headingDescription",
+                            "line": 41,
+                            "message": "Cannot access value for name _videoAutoStreamConfig"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 14,
+                            "functionName": "enabled",
+                            "line": 42,
+                            "message": "Cannot access value for name _videoAutoStreamConfig"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 48,
+                            "message": "Cannot resolve property type  for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 14,
+                            "functionName": "visible",
+                            "line": 49,
+                            "message": "Cannot access value for name fact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 65,
+                            "functionName": "visible",
+                            "line": 56,
+                            "message": "Cannot access value for name _videoSourceDisabled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 14,
+                            "functionName": "textFieldPreferredWidth",
+                            "line": 60,
+                            "message": "Cannot access value for name _urlFieldWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 62,
+                            "message": "Cannot resolve property type  for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 32,
+                            "functionName": "visible",
+                            "line": 63,
+                            "message": "Cannot access value for name _isRTSP"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 14,
+                            "functionName": "textFieldPreferredWidth",
+                            "line": 69,
+                            "message": "Cannot access value for name _urlFieldWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 70,
+                            "message": "Cannot resolve property type  for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 31,
+                            "functionName": "visible",
+                            "line": 71,
+                            "message": "Cannot access value for name _isTCP"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 14,
+                            "functionName": "textFieldPreferredWidth",
+                            "line": 76,
+                            "message": "Cannot access value for name _urlFieldWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 78,
+                            "message": "Cannot resolve property type  for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 31,
+                            "functionName": "visible",
+                            "line": 79,
+                            "message": "Cannot access value for name _requiresUDPUrl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 14,
+                            "functionName": "visible",
+                            "line": 86,
+                            "message": "Cannot access value for name _videoSourceDisabled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 91,
+                            "message": "Cannot resolve property type  for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 46,
+                            "functionName": "visible",
+                            "line": 92,
+                            "message": "Cannot access value for name _videoAutoStreamConfig"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 98,
+                            "message": "Cannot resolve property type Fact for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 99,
+                            "message": "Could not find property \"visible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 105,
+                            "message": "Cannot resolve property type Fact for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 106,
+                            "message": "Could not find property \"visible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 14,
+                            "functionName": "label",
+                            "line": 111,
+                            "message": "Cannot access value for name fact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 112,
+                            "message": "Cannot resolve property type  for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 9,
+                            "functionName": "visible",
+                            "line": 113,
+                            "message": "Cannot access value for name fact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 125,
+                            "message": "Cannot resolve property type  for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 19,
+                            "functionName": "visible",
+                            "line": 126,
+                            "message": "Cannot access value for name _videoSettings"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 132,
+                            "message": "Cannot resolve property type Fact for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 133,
+                            "message": "Could not find property \"visible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 139,
+                            "message": "Cannot resolve property type  for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 11,
+                            "functionName": "visible",
+                            "line": 140,
+                            "message": "Cannot access value for name fact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 16,
+                            "functionName": "enabled",
+                            "line": 141,
+                            "message": "Cannot access value for name _videoSettings"
+                        }
+                    ],
+                    "filePath": "/qgc/src/UI/AppSettings/VideoSettings.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.AppSettings(AppSettingsModule)"
+        }
+    ]
+}

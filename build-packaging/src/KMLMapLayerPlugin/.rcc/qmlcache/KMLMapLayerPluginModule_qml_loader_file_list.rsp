@@ -1,0 +1,8 @@
+--resource
+/qgc/build-packaging/src/KMLMapLayerPlugin/.qt/rcc/qmake_QGroundControl_KMLMapLayerPlugin.qrc
+--resource
+/qgc/build-packaging/src/KMLMapLayerPlugin/.qt/rcc/KMLMapLayerPluginModule_raw_qml_0.qrc
+--resource
+/qgc/build-packaging/src/KMLMapLayerPlugin/.qt/rcc/KMLMapLayerPluginModule_raw_qml_0_extra_qmldirs.qrc
+/qml/QGroundControl/KMLMapLayerPlugin/qml/KMLMapLayerVisuals.qml
+/qml/QGroundControl/KMLMapLayerPlugin/qml/KMLMapPolygon.qml

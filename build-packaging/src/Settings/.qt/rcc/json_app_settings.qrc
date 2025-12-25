@@ -1,0 +1,27 @@
+<RCC>
+  <qresource prefix="/json">
+    <file alias="ADSBVehicleManager.SettingsGroup.json">/qgc/src/Settings/ADSBVehicleManager.SettingsGroup.json</file>
+    <file alias="APMMavlinkStreamRate.SettingsGroup.json">/qgc/src/Settings/APMMavlinkStreamRate.SettingsGroup.json</file>
+    <file alias="App.SettingsGroup.json">/qgc/src/Settings/App.SettingsGroup.json</file>
+    <file alias="AutoConnect.SettingsGroup.json">/qgc/src/Settings/AutoConnect.SettingsGroup.json</file>
+    <file alias="BatteryIndicator.SettingsGroup.json">/qgc/src/Settings/BatteryIndicator.SettingsGroup.json</file>
+    <file alias="BrandImage.SettingsGroup.json">/qgc/src/Settings/BrandImage.SettingsGroup.json</file>
+    <file alias="FirmwareUpgrade.SettingsGroup.json">/qgc/src/Settings/FirmwareUpgrade.SettingsGroup.json</file>
+    <file alias="FlightMap.SettingsGroup.json">/qgc/src/Settings/FlightMap.SettingsGroup.json</file>
+    <file alias="FlightMode.SettingsGroup.json">/qgc/src/Settings/FlightMode.SettingsGroup.json</file>
+    <file alias="FlyView.SettingsGroup.json">/qgc/src/Settings/FlyView.SettingsGroup.json</file>
+    <file alias="GimbalController.SettingsGroup.json">/qgc/src/Settings/GimbalController.SettingsGroup.json</file>
+    <file alias="Maps.SettingsGroup.json">/qgc/src/Settings/Maps.SettingsGroup.json</file>
+    <file alias="Mavlink.SettingsGroup.json">/qgc/src/Settings/Mavlink.SettingsGroup.json</file>
+    <file alias="MavlinkActions.SettingsGroup.json">/qgc/src/Settings/MavlinkActions.SettingsGroup.json</file>
+    <file alias="NTRIP.SettingsGroup.json">/qgc/src/Settings/NTRIP.SettingsGroup.json</file>
+    <file alias="OfflineMaps.SettingsGroup.json">/qgc/src/Settings/OfflineMaps.SettingsGroup.json</file>
+    <file alias="PlanView.SettingsGroup.json">/qgc/src/Settings/PlanView.SettingsGroup.json</file>
+    <file alias="RTK.SettingsGroup.json">/qgc/src/Settings/RTK.SettingsGroup.json</file>
+    <file alias="RemoteID.SettingsGroup.json">/qgc/src/Settings/RemoteID.SettingsGroup.json</file>
+    <file alias="Units.SettingsGroup.json">/qgc/src/Settings/Units.SettingsGroup.json</file>
+    <file alias="Video.SettingsGroup.json">/qgc/src/Settings/Video.SettingsGroup.json</file>
+    <file alias="Viewer3D.SettingsGroup.json">/qgc/src/Settings/Viewer3D.SettingsGroup.json</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,9 @@
+--resource
+/qgc/build-packaging/src/AutoPilotPlugins/Common/.qt/rcc/qmake_QGroundControl_AutoPilotPlugins_Common.qrc
+--resource
+/qgc/build-packaging/src/AutoPilotPlugins/Common/.qt/rcc/AutoPilotPluginsCommonModule_raw_qml_0.qrc
+/qml/QGroundControl/AutoPilotPlugins/Common/ESP8266Component.qml
+/qml/QGroundControl/AutoPilotPlugins/Common/ESP8266ComponentSummary.qml
+/qml/QGroundControl/AutoPilotPlugins/Common/MotorComponent.qml
+/qml/QGroundControl/AutoPilotPlugins/Common/RadioComponent.qml
+/qml/QGroundControl/AutoPilotPlugins/Common/SyslinkComponent.qml

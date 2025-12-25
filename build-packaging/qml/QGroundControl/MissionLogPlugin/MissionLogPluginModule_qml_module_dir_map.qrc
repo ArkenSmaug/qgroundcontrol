@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qml/QGroundControl/MissionLogPlugin">/qgc/build-packaging/qml/QGroundControl/MissionLogPlugin</file>
+
+  </qresource>
+</RCC>

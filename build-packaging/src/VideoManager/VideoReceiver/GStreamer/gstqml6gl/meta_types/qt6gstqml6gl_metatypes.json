@@ -1,0 +1,157 @@
+[
+    {
+        "classes": [
+            {
+                "className": "GstQSG6OpenGLNode",
+                "lineNumber": 42,
+                "object": true,
+                "qualifiedClassName": "GstQSG6OpenGLNode",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QSGTextureProvider"
+                    },
+                    {
+                        "access": "public",
+                        "name": "QSGSimpleTextureNode"
+                    },
+                    {
+                        "access": "protected",
+                        "name": "QOpenGLFunctions"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "gstqsg6glnode.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "classInfos": [
+                    {
+                        "name": "QML.Element",
+                        "value": "auto"
+                    }
+                ],
+                "className": "Qt6GLVideoItemInterface",
+                "lineNumber": 47,
+                "object": true,
+                "qualifiedClassName": "Qt6GLVideoItemInterface",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            },
+            {
+                "classInfos": [
+                    {
+                        "name": "QML.Element",
+                        "value": "auto"
+                    }
+                ],
+                "className": "Qt6GLVideoItem",
+                "lineNumber": 74,
+                "object": true,
+                "properties": [
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 0,
+                        "lineNumber": 79,
+                        "name": "itemInitialized",
+                        "notify": "itemInitializedChanged",
+                        "read": "itemInitialized",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "bool",
+                        "user": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 1,
+                        "lineNumber": 82,
+                        "name": "forceAspectRatio",
+                        "notify": "forceAspectRatioChanged",
+                        "read": "getForceAspectRatio",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "bool",
+                        "user": false,
+                        "write": "setForceAspectRatio"
+                    }
+                ],
+                "qualifiedClassName": "Qt6GLVideoItem",
+                "signals": [
+                    {
+                        "access": "public",
+                        "index": 0,
+                        "lineNumber": 102,
+                        "name": "itemInitializedChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "type": "bool"
+                            }
+                        ],
+                        "index": 1,
+                        "lineNumber": 103,
+                        "name": "forceAspectRatioChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "win",
+                                "type": "QQuickWindow*"
+                            }
+                        ],
+                        "index": 2,
+                        "lineNumber": 106,
+                        "name": "handleWindowChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "index": 3,
+                        "lineNumber": 107,
+                        "name": "onSceneGraphInitialized",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "index": 4,
+                        "lineNumber": 108,
+                        "name": "onSceneGraphInvalidated",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QQuickItem"
+                    },
+                    {
+                        "access": "protected",
+                        "name": "QOpenGLFunctions"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "qt6glitem.h",
+        "outputRevision": 69
+    }
+]

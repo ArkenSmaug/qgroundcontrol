@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/json/Vehicle">
+    <file alias="GPSRTKFact.json">/qgc/src/GPS/GPSRTKFact.json</file>
+  </qresource>
+</RCC>
+

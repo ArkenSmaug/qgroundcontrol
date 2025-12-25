@@ -1,0 +1,319 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 72,
+                            "functionName": "buttons",
+                            "line": 25,
+                            "message": "Cannot access value for name Dialog"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 2709,
+                            "functionName": "_margin",
+                            "line": 30,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 86,
+                            "functionName": "_textFieldWidth",
+                            "line": 31,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 22,
+                            "functionName": "_showGeographic",
+                            "line": 32,
+                            "message": "Cannot load property currentIndex from LabelledComboBox::comboBox with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 13,
+                            "functionName": "_showUTM",
+                            "line": 33,
+                            "message": "Cannot load property currentIndex from LabelledComboBox::comboBox with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 11,
+                            "functionName": "_showMGRS",
+                            "line": 34,
+                            "message": "Cannot load property currentIndex from LabelledComboBox::comboBox with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 9,
+                            "functionName": "_showVehicle",
+                            "line": 35,
+                            "message": "Cannot load property currentIndex from LabelledComboBox::comboBox with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 21,
+                            "functionName": "onCompleted",
+                            "line": 40,
+                            "message": "method initValues cannot be resolved."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 18,
+                            "durationMicroseconds": 20,
+                            "functionName": "spacing",
+                            "line": 44,
+                            "message": "Cannot access value for name _margin"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 203,
+                            "functionName": "model",
+                            "line": 50,
+                            "message": "Cannot access value for name showSetPositionFromVehicle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 57,
+                            "message": "Cannot resolve property type  for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 20,
+                            "functionName": "textFieldPreferredWidth",
+                            "line": 58,
+                            "message": "Cannot access value for name _textFieldWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 13,
+                            "functionName": "visible",
+                            "line": 60,
+                            "message": "Cannot access value for name _showGeographic"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 65,
+                            "message": "Cannot resolve property type  for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 15,
+                            "functionName": "textFieldPreferredWidth",
+                            "line": 66,
+                            "message": "Cannot access value for name _textFieldWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 12,
+                            "functionName": "visible",
+                            "line": 68,
+                            "message": "Cannot access value for name _showGeographic"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 16,
+                            "functionName": "visible",
+                            "line": 74,
+                            "message": "Cannot access value for name _showGeographic"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 58,
+                            "functionName": "onClicked",
+                            "line": 75,
+                            "message": "Cannot retrieve a non-object type by ID: controller"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 83,
+                            "message": "Cannot resolve property type  for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 18,
+                            "functionName": "textFieldPreferredWidth",
+                            "line": 84,
+                            "message": "Cannot access value for name _textFieldWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 12,
+                            "functionName": "visible",
+                            "line": 86,
+                            "message": "Cannot access value for name _showUTM"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 91,
+                            "message": "Cannot resolve property type  for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 16,
+                            "functionName": "visible",
+                            "line": 94,
+                            "message": "Cannot access value for name _showUTM"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 99,
+                            "message": "Cannot resolve property type  for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 16,
+                            "functionName": "textFieldPreferredWidth",
+                            "line": 100,
+                            "message": "Cannot access value for name _textFieldWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 12,
+                            "functionName": "visible",
+                            "line": 102,
+                            "message": "Cannot access value for name _showUTM"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 107,
+                            "message": "Cannot resolve property type  for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 36,
+                            "functionName": "textFieldPreferredWidth",
+                            "line": 108,
+                            "message": "Cannot access value for name _textFieldWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 15,
+                            "functionName": "visible",
+                            "line": 110,
+                            "message": "Cannot access value for name _showUTM"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 31,
+                            "functionName": "visible",
+                            "line": 116,
+                            "message": "Cannot access value for name _showUTM"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 54,
+                            "functionName": "onClicked",
+                            "line": 117,
+                            "message": "Cannot retrieve a non-object type by ID: controller"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 125,
+                            "message": "Cannot resolve property type  for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 22,
+                            "functionName": "visible",
+                            "line": 126,
+                            "message": "Cannot access value for name _showMGRS"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 13,
+                            "functionName": "textFieldPreferredWidth",
+                            "line": 127,
+                            "message": "Cannot access value for name _textFieldWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 14,
+                            "functionName": "visible",
+                            "line": 134,
+                            "message": "Cannot access value for name _showMGRS"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 47,
+                            "functionName": "onClicked",
+                            "line": 135,
+                            "message": "Cannot retrieve a non-object type by ID: controller"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 19,
+                            "functionName": "visible",
+                            "line": 144,
+                            "message": "Cannot access value for name _showVehicle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 45,
+                            "functionName": "onClicked",
+                            "line": 145,
+                            "message": "Cannot retrieve a non-object type by ID: controller"
+                        }
+                    ],
+                    "filePath": "/qgc/src/QmlControls/EditPositionDialog.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Controls(QGroundControlControlsModule)"
+        }
+    ]
+}

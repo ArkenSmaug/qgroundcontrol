@@ -1,0 +1,119 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 12,
+                            "message": "Could not find property \"color\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafeBattMah",
+                            "line": 16,
+                            "message": "Cannot resolve property type Fact for binding on _failsafeBattMah."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafeBattVoltage",
+                            "line": 17,
+                            "message": "Cannot resolve property type Fact for binding on _failsafeBattVoltage."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafeThrEnable",
+                            "line": 18,
+                            "message": "Cannot resolve property type Fact for binding on _failsafeThrEnable."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafeThrValue",
+                            "line": 19,
+                            "message": "Cannot resolve property type Fact for binding on _failsafeThrValue."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "_failsafeGCSEnable",
+                            "line": 20,
+                            "message": "Cannot resolve property type Fact for binding on _failsafeGCSEnable."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "_rtlAltFact",
+                            "line": 22,
+                            "message": "Cannot resolve property type Fact for binding on _rtlAltFact."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 59,
+                            "functionName": "fill",
+                            "line": 11,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 28,
+                            "functionName": "fill",
+                            "line": 31,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 56,
+                            "functionName": "valueText",
+                            "line": 35,
+                            "message": "Cannot access value for name _failsafeThrEnable"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 62,
+                            "functionName": "valueText",
+                            "line": 40,
+                            "message": "Cannot access value for name _failsafeBattVoltage"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 61,
+                            "functionName": "valueText",
+                            "line": 45,
+                            "message": "Cannot access value for name _failsafeBattMah"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 59,
+                            "functionName": "valueText",
+                            "line": 50,
+                            "message": "Cannot access value for name _rtlAltFact"
+                        }
+                    ],
+                    "filePath": "/qgc/src/AutoPilotPlugins/APM/APMSafetyComponentSummaryPlane.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.AutoPilotPlugins.APM(AutoPilotPluginsAPMModule)"
+        }
+    ]
+}

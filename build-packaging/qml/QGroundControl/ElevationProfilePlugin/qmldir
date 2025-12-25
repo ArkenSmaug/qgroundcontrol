@@ -1,0 +1,5 @@
+module QGroundControl.ElevationProfilePlugin
+typeinfo ElevationProfilePluginModule.qmltypes
+prefer :/qml/QGroundControl/ElevationProfilePlugin/
+ElevationProfileLineSeries 1.0 ElevationProfileLineSeries.qml
+

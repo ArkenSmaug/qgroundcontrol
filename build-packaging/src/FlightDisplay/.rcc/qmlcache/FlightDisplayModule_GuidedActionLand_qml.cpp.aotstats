@@ -1,0 +1,55 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 14,
+                            "message": "Could not find property \"text\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 36,
+                            "functionName": "message",
+                            "line": 15,
+                            "message": "Cannot load property landMessage from (component in /qgc/src/FlightDisplay/GuidedActionLand.qml)::_guidedController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 17,
+                            "message": "Could not find property \"visible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 0,
+                            "functionName": "enabled",
+                            "line": 18,
+                            "message": "Could not find property \"enabled\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 8,
+                            "functionName": "actionID",
+                            "line": 19,
+                            "message": "Cannot load property actionLand from (component in /qgc/src/FlightDisplay/GuidedActionLand.qml)::_guidedController with type QVariant."
+                        }
+                    ],
+                    "filePath": "/qgc/src/FlightDisplay/GuidedActionLand.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.FlightDisplay(FlightDisplayModule)"
+        }
+    ]
+}

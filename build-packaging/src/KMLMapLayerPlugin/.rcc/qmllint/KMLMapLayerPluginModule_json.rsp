@@ -1,0 +1,17 @@
+--bare
+-I
+/qgc/build-packaging/qml
+-I
+/qgc/build-packaging/qml
+-I
+/qt/6.10.1/gcc_64/qml
+--resource
+/qgc/build-packaging/src/KMLMapLayerPlugin/.qt/rcc/qmake_QGroundControl_KMLMapLayerPlugin.qrc
+--resource
+/qgc/build-packaging/src/KMLMapLayerPlugin/.qt/rcc/KMLMapLayerPluginModule_raw_qml_0.qrc
+--resource
+/qgc/build-packaging/src/KMLMapLayerPlugin/.qt/rcc/KMLMapLayerPluginModule_raw_qml_0_extra_qmldirs.qrc
+/qgc/src/KMLMapLayerPlugin/qml/KMLMapLayerVisuals.qml
+/qgc/src/KMLMapLayerPlugin/qml/KMLMapPolygon.qml
+--json
+/qgc/build-packaging/KMLMapLayerPluginModule_qmllint.json

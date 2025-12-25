@@ -1,0 +1,6 @@
+libevents_health_and_arming_checks_autogen/timestamp: \
+	/qgc/build-packaging/cpm_modules/libevents/1ea2d34e1cc3658140fb45034b187e87d60c899b/libs/cpp/parse/CMakeLists.txt \
+	/qgc/build-packaging/cpm_modules/libevents/1ea2d34e1cc3658140fb45034b187e87d60c899b/libs/cpp/parse/health_and_arming_checks.cpp \
+	/qgc/build-packaging/cpm_modules/libevents/1ea2d34e1cc3658140fb45034b187e87d60c899b/libs/cpp/parse/health_and_arming_checks.h \
+	/usr/local/share/cmake-3.29/Modules/GNUInstallDirs.cmake \
+	/usr/local/bin/cmake

@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qml/QGC">
+    <file alias="qmldir">/qgc/build-packaging/qml/QGC/qmldir</file>
+  </qresource>
+</RCC>
+

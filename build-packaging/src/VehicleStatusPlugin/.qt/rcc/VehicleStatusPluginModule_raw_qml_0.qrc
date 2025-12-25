@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qml/QGroundControl/VehicleStatusPlugin/">
+    <file alias="RedZoneArmPrevention.qml">/qgc/src/VehicleStatusPlugin/RedZoneArmPrevention.qml</file>
+  </qresource>
+</RCC>
+

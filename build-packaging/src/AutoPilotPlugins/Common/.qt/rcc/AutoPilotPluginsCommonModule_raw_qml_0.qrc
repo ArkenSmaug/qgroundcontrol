@@ -1,0 +1,10 @@
+<RCC>
+  <qresource prefix="/qml/QGroundControl/AutoPilotPlugins/Common/">
+    <file alias="ESP8266Component.qml">/qgc/src/AutoPilotPlugins/Common/ESP8266Component.qml</file>
+    <file alias="ESP8266ComponentSummary.qml">/qgc/src/AutoPilotPlugins/Common/ESP8266ComponentSummary.qml</file>
+    <file alias="MotorComponent.qml">/qgc/src/AutoPilotPlugins/Common/MotorComponent.qml</file>
+    <file alias="RadioComponent.qml">/qgc/src/AutoPilotPlugins/Common/RadioComponent.qml</file>
+    <file alias="SyslinkComponent.qml">/qgc/src/AutoPilotPlugins/Common/SyslinkComponent.qml</file>
+  </qresource>
+</RCC>
+

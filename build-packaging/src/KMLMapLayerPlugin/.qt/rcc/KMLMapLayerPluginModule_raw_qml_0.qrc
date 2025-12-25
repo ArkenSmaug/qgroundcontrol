@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="/qml/QGroundControl/KMLMapLayerPlugin/">
+    <file alias="qml/KMLMapLayerVisuals.qml">/qgc/src/KMLMapLayerPlugin/qml/KMLMapLayerVisuals.qml</file>
+    <file alias="qml/KMLMapPolygon.qml">/qgc/src/KMLMapLayerPlugin/qml/KMLMapPolygon.qml</file>
+  </qresource>
+</RCC>
+

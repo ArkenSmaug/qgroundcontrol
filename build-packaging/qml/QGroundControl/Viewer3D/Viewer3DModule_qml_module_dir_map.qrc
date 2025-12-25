@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qml/QGroundControl/Viewer3D">/qgc/build-packaging/qml/QGroundControl/Viewer3D</file>
+
+  </qresource>
+</RCC>

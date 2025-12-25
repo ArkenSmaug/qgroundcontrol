@@ -1,0 +1,151 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "mapRollFact",
+                            "line": 15,
+                            "message": "Cannot resolve property type Fact for binding on mapRollFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "mapPitchFact",
+                            "line": 16,
+                            "message": "Cannot resolve property type Fact for binding on mapPitchFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "mapYawFact",
+                            "line": 17,
+                            "message": "Cannot resolve property type Fact for binding on mapYawFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "mapThrottleFact",
+                            "line": 18,
+                            "message": "Cannot resolve property type Fact for binding on mapThrottleFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "mapFlapsFact",
+                            "line": 19,
+                            "message": "Cannot resolve property type Fact for binding on mapFlapsFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "mapAux1Fact",
+                            "line": 20,
+                            "message": "Cannot resolve property type Fact for binding on mapAux1Fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "mapAux2Fact",
+                            "line": 21,
+                            "message": "Cannot resolve property type Fact for binding on mapAux2Fact."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 104,
+                            "functionName": "fill",
+                            "line": 11,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 38,
+                            "functionName": "fill",
+                            "line": 24,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 105,
+                            "functionName": "valueText",
+                            "line": 28,
+                            "message": "Cannot access value for name mapRollFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 64,
+                            "functionName": "valueText",
+                            "line": 33,
+                            "message": "Cannot access value for name mapPitchFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 68,
+                            "functionName": "valueText",
+                            "line": 38,
+                            "message": "Cannot access value for name mapYawFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 70,
+                            "functionName": "valueText",
+                            "line": 43,
+                            "message": "Cannot access value for name mapThrottleFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 72,
+                            "functionName": "valueText",
+                            "line": 48,
+                            "message": "Cannot access value for name mapFlapsFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 24,
+                            "functionName": "visible",
+                            "line": 49,
+                            "message": "Cannot retrieve a non-object type by ID: controller"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 67,
+                            "functionName": "valueText",
+                            "line": 54,
+                            "message": "Cannot access value for name mapAux1Fact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 60,
+                            "functionName": "valueText",
+                            "line": 59,
+                            "message": "Cannot access value for name mapAux2Fact"
+                        }
+                    ],
+                    "filePath": "/qgc/src/AutoPilotPlugins/PX4/PX4RadioComponentSummary.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.AutoPilotPlugins.PX4(AutoPilotPluginsPX4Module)"
+        }
+    ]
+}

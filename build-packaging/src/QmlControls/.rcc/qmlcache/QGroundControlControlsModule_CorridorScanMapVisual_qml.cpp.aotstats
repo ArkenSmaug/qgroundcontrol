@@ -1,0 +1,63 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 159,
+                            "functionName": "_currentItem",
+                            "line": 23,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 12,
+                            "functionName": "mapControl",
+                            "line": 27,
+                            "message": "Cannot access value for name map"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 79,
+                            "functionName": "mapPolyline",
+                            "line": 28,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 55,
+                            "functionName": "interactive",
+                            "line": 29,
+                            "message": "Cannot access value for name _currentItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 10,
+                            "functionName": "visible",
+                            "line": 32,
+                            "message": "Cannot access value for name _currentItem"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 85,
+                            "functionName": "opacity",
+                            "line": 33,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "/qgc/src/QmlControls/CorridorScanMapVisual.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Controls(QGroundControlControlsModule)"
+        }
+    ]
+}

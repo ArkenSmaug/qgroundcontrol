@@ -1,0 +1,18 @@
+<RCC>
+  <qresource prefix="/qml/QGroundControl/Toolbar/">
+    <file alias="ArmedIndicator.qml">/qgc/src/UI/toolbar/ArmedIndicator.qml</file>
+    <file alias="EscIndicator.qml">/qgc/src/UI/toolbar/EscIndicator.qml</file>
+    <file alias="EscIndicatorPage.qml">/qgc/src/UI/toolbar/EscIndicatorPage.qml</file>
+    <file alias="GCSControlIndicator.qml">/qgc/src/UI/toolbar/GCSControlIndicator.qml</file>
+    <file alias="GimbalIndicator.qml">/qgc/src/UI/toolbar/GimbalIndicator.qml</file>
+    <file alias="JoystickIndicator.qml">/qgc/src/UI/toolbar/JoystickIndicator.qml</file>
+    <file alias="ModeIndicator.qml">/qgc/src/UI/toolbar/ModeIndicator.qml</file>
+    <file alias="MultiVehicleSelector.qml">/qgc/src/UI/toolbar/MultiVehicleSelector.qml</file>
+    <file alias="RCRSSIIndicator.qml">/qgc/src/UI/toolbar/RCRSSIIndicator.qml</file>
+    <file alias="RemoteIDIndicator.qml">/qgc/src/UI/toolbar/RemoteIDIndicator.qml</file>
+    <file alias="RTKGPSIndicator.qml">/qgc/src/UI/toolbar/RTKGPSIndicator.qml</file>
+    <file alias="TelemetryRSSIIndicator.qml">/qgc/src/UI/toolbar/TelemetryRSSIIndicator.qml</file>
+    <file alias="VehicleGPSIndicator.qml">/qgc/src/UI/toolbar/VehicleGPSIndicator.qml</file>
+  </qresource>
+</RCC>
+

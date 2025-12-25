@@ -1,0 +1,15 @@
+--bare
+-I
+/qgc/build-packaging/qml
+-I
+/qgc/build-packaging/qml
+-I
+/qt/6.10.1/gcc_64/qml
+--resource
+/qgc/build-packaging/src/FirmwarePlugin/APM/.qt/rcc/qmake_QGroundControl_FirmwarePlugin_APM.qrc
+--resource
+/qgc/build-packaging/src/FirmwarePlugin/APM/.qt/rcc/APMFirmwareModule_raw_qml_0.qrc
+/qgc/src/FirmwarePlugin/APM/APMBatteryIndicator.qml
+/qgc/src/FirmwarePlugin/APM/APMFlightModeIndicator.qml
+/qgc/src/FirmwarePlugin/APM/APMMainStatusIndicator.qml
+/qgc/src/FirmwarePlugin/APM/APMSupportForwardingIndicator.qml

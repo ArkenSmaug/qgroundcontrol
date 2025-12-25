@@ -1,0 +1,207 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 0,
+                            "functionName": "padding",
+                            "line": 23,
+                            "message": "Could not find property \"padding\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 0,
+                            "functionName": "leftPadding",
+                            "line": 24,
+                            "message": "Could not find property \"leftPadding\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 0,
+                            "functionName": "rightPadding",
+                            "line": 25,
+                            "message": "Could not find property \"rightPadding\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 0,
+                            "functionName": "closePolicy",
+                            "line": 28,
+                            "message": "Could not find property \"closePolicy\"."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 159,
+                            "functionName": "clickRect",
+                            "line": 33,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 56,
+                            "functionName": "dropViewPort",
+                            "line": 34,
+                            "message": "Cannot access value for name parent"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 22,
+                            "functionName": "_qgcPal",
+                            "line": 36,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 2474,
+                            "functionName": "_innerMargin",
+                            "line": 37,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 65,
+                            "functionName": "_arrowPointWidth",
+                            "line": 38,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 25,
+                            "functionName": "_arrowPointPositionY",
+                            "line": 39,
+                            "message": "Cannot access value for name height"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 20,
+                            "durationMicroseconds": 0,
+                            "functionName": "onAboutToShow",
+                            "line": 42,
+                            "message": "Could not find signal \"aboutToShow\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 120,
+                            "functionName": "implicitWidth",
+                            "line": 69,
+                            "message": "Cannot access value for name contentItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 85,
+                            "functionName": "implicitHeight",
+                            "line": 70,
+                            "message": "Cannot access value for name contentItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 30,
+                            "functionName": "x",
+                            "line": 73,
+                            "message": "Cannot access value for name _dropRight"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 64,
+                            "functionName": "radius",
+                            "line": 74,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 18,
+                            "functionName": "width",
+                            "line": 75,
+                            "message": "Cannot access value for name _arrowPointWidth"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 45,
+                            "functionName": "height",
+                            "line": 76,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 16,
+                            "functionName": "color",
+                            "line": 77,
+                            "message": "Cannot access value for name _qgcPal"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 38,
+                            "functionName": "x",
+                            "line": 82,
+                            "message": "Cannot access value for name _dropRight"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 19,
+                            "functionName": "y",
+                            "line": 83,
+                            "message": "Cannot access value for name _arrowPointPositionY"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 9,
+                            "functionName": "width",
+                            "line": 84,
+                            "message": "Cannot access value for name _arrowPointWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 10,
+                            "functionName": "height",
+                            "line": 85,
+                            "message": "Cannot access value for name _arrowPointWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 126,
+                            "functionName": "onPaint",
+                            "line": 87,
+                            "message": "Cannot access value for name _dropRight"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 30,
+                            "durationMicroseconds": 15,
+                            "functionName": "sourceComponent",
+                            "line": 103,
+                            "message": "Cannot access value for name _root"
+                        }
+                    ],
+                    "filePath": "/qgc/src/QmlControls/DropPanel.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Controls(QGroundControlControlsModule)"
+        }
+    ]
+}

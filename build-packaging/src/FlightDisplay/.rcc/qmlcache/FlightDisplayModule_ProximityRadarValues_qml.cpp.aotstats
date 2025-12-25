@@ -1,0 +1,247 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 1266,
+                            "functionName": "telemetryAvailable",
+                            "line": 16,
+                            "message": "Cannot load property distanceSensors from (component in /qgc/src/FlightDisplay/ProximityRadarValues.qml)::vehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 29,
+                            "functionName": "rotationNoneValue",
+                            "line": 20,
+                            "message": "Cannot load property rotationNone from (component in /qgc/src/FlightDisplay/ProximityRadarValues.qml)::_distanceSensors with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 17,
+                            "functionName": "rotationYaw45Value",
+                            "line": 21,
+                            "message": "Cannot load property rotationYaw45 from (component in /qgc/src/FlightDisplay/ProximityRadarValues.qml)::_distanceSensors with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 15,
+                            "functionName": "rotationYaw90Value",
+                            "line": 22,
+                            "message": "Cannot load property rotationYaw90 from (component in /qgc/src/FlightDisplay/ProximityRadarValues.qml)::_distanceSensors with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 15,
+                            "functionName": "rotationYaw135Value",
+                            "line": 23,
+                            "message": "Cannot load property rotationYaw135 from (component in /qgc/src/FlightDisplay/ProximityRadarValues.qml)::_distanceSensors with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 16,
+                            "functionName": "rotationYaw180Value",
+                            "line": 24,
+                            "message": "Cannot load property rotationYaw180 from (component in /qgc/src/FlightDisplay/ProximityRadarValues.qml)::_distanceSensors with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 15,
+                            "functionName": "rotationYaw225Value",
+                            "line": 25,
+                            "message": "Cannot load property rotationYaw225 from (component in /qgc/src/FlightDisplay/ProximityRadarValues.qml)::_distanceSensors with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 16,
+                            "functionName": "rotationYaw270Value",
+                            "line": 26,
+                            "message": "Cannot load property rotationYaw270 from (component in /qgc/src/FlightDisplay/ProximityRadarValues.qml)::_distanceSensors with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 14,
+                            "functionName": "rotationYaw315Value",
+                            "line": 27,
+                            "message": "Cannot load property rotationYaw315 from (component in /qgc/src/FlightDisplay/ProximityRadarValues.qml)::_distanceSensors with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 15,
+                            "functionName": "maxDistance",
+                            "line": 28,
+                            "message": "Cannot load property maxDistance from (component in /qgc/src/FlightDisplay/ProximityRadarValues.qml)::_distanceSensors with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 15,
+                            "functionName": "rotationNoneValueString",
+                            "line": 30,
+                            "message": "Cannot load property rotationNone from (component in /qgc/src/FlightDisplay/ProximityRadarValues.qml)::_distanceSensors with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 13,
+                            "functionName": "rotationYaw45ValueString",
+                            "line": 31,
+                            "message": "Cannot load property rotationYaw45 from (component in /qgc/src/FlightDisplay/ProximityRadarValues.qml)::_distanceSensors with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 14,
+                            "functionName": "rotationYaw90ValueString",
+                            "line": 32,
+                            "message": "Cannot load property rotationYaw90 from (component in /qgc/src/FlightDisplay/ProximityRadarValues.qml)::_distanceSensors with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 14,
+                            "functionName": "rotationYaw135ValueString",
+                            "line": 33,
+                            "message": "Cannot load property rotationYaw135 from (component in /qgc/src/FlightDisplay/ProximityRadarValues.qml)::_distanceSensors with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 14,
+                            "functionName": "rotationYaw180ValueString",
+                            "line": 34,
+                            "message": "Cannot load property rotationYaw180 from (component in /qgc/src/FlightDisplay/ProximityRadarValues.qml)::_distanceSensors with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 13,
+                            "functionName": "rotationYaw225ValueString",
+                            "line": 35,
+                            "message": "Cannot load property rotationYaw225 from (component in /qgc/src/FlightDisplay/ProximityRadarValues.qml)::_distanceSensors with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 13,
+                            "functionName": "rotationYaw270ValueString",
+                            "line": 36,
+                            "message": "Cannot load property rotationYaw270 from (component in /qgc/src/FlightDisplay/ProximityRadarValues.qml)::_distanceSensors with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 13,
+                            "functionName": "rotationYaw315ValueString",
+                            "line": 37,
+                            "message": "Cannot load property rotationYaw315 from (component in /qgc/src/FlightDisplay/ProximityRadarValues.qml)::_distanceSensors with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 212,
+                            "functionName": "rgRotationValues",
+                            "line": 39,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 157,
+                            "functionName": "rgRotationValueStrings",
+                            "line": 40,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 17,
+                            "functionName": "_distanceSensors",
+                            "line": 42,
+                            "message": "Cannot load property distanceSensors from (component in /qgc/src/FlightDisplay/ProximityRadarValues.qml)::vehicle with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 45,
+                            "functionName": "onRotationNoneValueChanged",
+                            "line": 45,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 26,
+                            "functionName": "onRotationYaw45ValueChanged",
+                            "line": 46,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 22,
+                            "functionName": "onRotationYaw90ValueChanged",
+                            "line": 47,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 24,
+                            "functionName": "onRotationYaw135ValueChanged",
+                            "line": 48,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 21,
+                            "functionName": "onRotationYaw180ValueChanged",
+                            "line": 49,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 20,
+                            "functionName": "onRotationYaw225ValueChanged",
+                            "line": 50,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 22,
+                            "functionName": "onRotationYaw270ValueChanged",
+                            "line": 51,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 21,
+                            "functionName": "onRotationYaw315ValueChanged",
+                            "line": 52,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "/qgc/src/FlightDisplay/ProximityRadarValues.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.FlightDisplay(FlightDisplayModule)"
+        }
+    ]
+}

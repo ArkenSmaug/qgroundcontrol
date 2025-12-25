@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="/qml/QGroundControl/WaypointMonitorPlugin/">
+    <file alias="WaypointMonitor.qml">/qgc/src/WaypointMonitorPlugin/WaypointMonitor.qml</file>
+    <file alias="WaypointViolationWarning.qml">/qgc/src/WaypointMonitorPlugin/WaypointViolationWarning.qml</file>
+    <file alias="WaypointViolationOverlay.qml">/qgc/src/WaypointMonitorPlugin/WaypointViolationOverlay.qml</file>
+  </qresource>
+</RCC>
+

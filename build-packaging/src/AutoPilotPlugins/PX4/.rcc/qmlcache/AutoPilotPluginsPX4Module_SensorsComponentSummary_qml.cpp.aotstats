@@ -1,0 +1,111 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "mag0IdFact",
+                            "line": 19,
+                            "message": "Cannot resolve property type Fact for binding on mag0IdFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "mag1IdFact",
+                            "line": 20,
+                            "message": "Cannot resolve property type Fact for binding on mag1IdFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "mag2IdFact",
+                            "line": 21,
+                            "message": "Cannot resolve property type Fact for binding on mag2IdFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "gyro0IdFact",
+                            "line": 22,
+                            "message": "Cannot resolve property type Fact for binding on gyro0IdFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "accel0IdFact",
+                            "line": 23,
+                            "message": "Cannot resolve property type Fact for binding on accel0IdFact."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 95,
+                            "functionName": "fill",
+                            "line": 15,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 28,
+                            "functionName": "fill",
+                            "line": 26,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 76,
+                            "functionName": "valueText",
+                            "line": 30,
+                            "message": "Cannot access value for name mag0IdFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 17,
+                            "functionName": "visible",
+                            "line": 35,
+                            "message": "Cannot access value for name mag1IdFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 14,
+                            "functionName": "visible",
+                            "line": 41,
+                            "message": "Cannot access value for name mag2IdFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 43,
+                            "functionName": "valueText",
+                            "line": 47,
+                            "message": "Cannot access value for name gyro0IdFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 42,
+                            "functionName": "valueText",
+                            "line": 52,
+                            "message": "Cannot access value for name accel0IdFact"
+                        }
+                    ],
+                    "filePath": "/qgc/src/AutoPilotPlugins/PX4/SensorsComponentSummary.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.AutoPilotPlugins.PX4(AutoPilotPluginsPX4Module)"
+        }
+    ]
+}

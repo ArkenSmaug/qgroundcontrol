@@ -1,0 +1,6 @@
+--resource
+/qgc/build-packaging/src/UI/FirstRunPromptDialogs/.qt/rcc/qmake_QGroundControl_FirstRunPromptDialogs.qrc
+--resource
+/qgc/build-packaging/src/UI/FirstRunPromptDialogs/.qt/rcc/FirstRunPromptDialogsModule_raw_qml_0.qrc
+/qml/QGroundControl/FirstRunPromptDialogs/OfflineVehicleFirstRunPrompt.qml
+/qml/QGroundControl/FirstRunPromptDialogs/UnitsFirstRunPrompt.qml

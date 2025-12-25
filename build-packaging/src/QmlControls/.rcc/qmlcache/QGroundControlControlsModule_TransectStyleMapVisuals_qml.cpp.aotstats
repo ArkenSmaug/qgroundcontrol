@@ -1,0 +1,535 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 135,
+                            "functionName": "_missionItem",
+                            "line": 30,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 87,
+                            "functionName": "_mapPolygon",
+                            "line": 31,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 71,
+                            "functionName": "_currentItem",
+                            "line": 32,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 12,
+                            "functionName": "_transectPoints",
+                            "line": 33,
+                            "message": "Cannot load property visualTransectPoints from (component in /qgc/src/QmlControls/TransectStyleMapVisuals.qml)::_missionItem with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 26,
+                            "functionName": "_transectCount",
+                            "line": 34,
+                            "message": "Cannot load property length from (component in /qgc/src/QmlControls/TransectStyleMapVisuals.qml)::_transectPoints with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 12,
+                            "functionName": "_hasTurnaround",
+                            "line": 35,
+                            "message": "Cannot load property turnAroundDistance from (component in /qgc/src/QmlControls/TransectStyleMapVisuals.qml)::_missionItem with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 104,
+                            "functionName": "_firstTrueTransectIndex",
+                            "line": 36,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 20,
+                            "functionName": "_lastTrueTransectIndex",
+                            "line": 37,
+                            "message": "Cannot load property length from (component in /qgc/src/QmlControls/TransectStyleMapVisuals.qml)::_transectPoints with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 9,
+                            "functionName": "_lastPointIndex",
+                            "line": 38,
+                            "message": "Cannot load property length from (component in /qgc/src/QmlControls/TransectStyleMapVisuals.qml)::_transectPoints with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 20,
+                            "functionName": "_showPartialEntryExit",
+                            "line": 39,
+                            "message": "Cannot load property length from (component in /qgc/src/QmlControls/TransectStyleMapVisuals.qml)::_transectPoints with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 253,
+                            "functionName": "_addVisualElements",
+                            "line": 48,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 5,
+                            "durationMicroseconds": 51,
+                            "functionName": "_destroyVisualElements",
+                            "line": 54,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 34,
+                            "functionName": "onCompleted",
+                            "line": 58,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 25,
+                            "functionName": "onDestruction",
+                            "line": 62,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 16,
+                            "functionName": "mapControl",
+                            "line": 73,
+                            "message": "Cannot access value for name map"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 10,
+                            "functionName": "mapPolygon",
+                            "line": 74,
+                            "message": "Cannot access value for name _mapPolygon"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 38,
+                            "functionName": "interactive",
+                            "line": 75,
+                            "message": "Cannot access value for name polygonInteractive"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 154,
+                            "functionName": "interiorColor",
+                            "line": 78,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 134,
+                            "functionName": "altColor",
+                            "line": 79,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 64,
+                            "functionName": "interiorOpacity",
+                            "line": 80,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 16,
+                            "functionName": "path",
+                            "line": 90,
+                            "message": "Cannot access value for name _transectPoints"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 11,
+                            "functionName": "visible",
+                            "line": 91,
+                            "message": "Cannot access value for name _currentItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 14,
+                            "functionName": "opacity",
+                            "line": 92,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 52,
+                            "functionName": "path",
+                            "line": 103,
+                            "message": "Cannot access value for name _showPartialEntryExit"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 10,
+                            "functionName": "visible",
+                            "line": 104,
+                            "message": "Cannot access value for name _showPartialEntryExit"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 13,
+                            "functionName": "opacity",
+                            "line": 105,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 61,
+                            "functionName": "path",
+                            "line": 114,
+                            "message": "Cannot access value for name _showPartialEntryExit"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 10,
+                            "functionName": "visible",
+                            "line": 115,
+                            "message": "Cannot access value for name _showPartialEntryExit"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 12,
+                            "functionName": "opacity",
+                            "line": 116,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 119,
+                            "functionName": "z",
+                            "line": 127,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 14,
+                            "functionName": "coordinate",
+                            "line": 128,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 14,
+                            "functionName": "visible",
+                            "line": 129,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 12,
+                            "functionName": "opacity",
+                            "line": 130,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 37,
+                            "functionName": "x",
+                            "line": 125,
+                            "message": "Cannot load property anchorPointX from (component in /qgc/src/QmlControls/TransectStyleMapVisuals.qml)::sourceItem with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 29,
+                            "functionName": "y",
+                            "line": 126,
+                            "message": "Cannot load property anchorPointY from (component in /qgc/src/QmlControls/TransectStyleMapVisuals.qml)::sourceItem with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 16,
+                            "functionName": "index",
+                            "line": 133,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 12,
+                            "functionName": "checked",
+                            "line": 134,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 48,
+                            "functionName": "onClicked",
+                            "line": 135,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 26,
+                            "functionName": "fromCoord",
+                            "line": 144,
+                            "message": "Cannot access value for name _transectPoints"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 23,
+                            "functionName": "toCoord",
+                            "line": 145,
+                            "message": "Cannot access value for name _transectPoints"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 11,
+                            "functionName": "visible",
+                            "line": 147,
+                            "message": "Cannot access value for name _currentItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 15,
+                            "functionName": "opacity",
+                            "line": 148,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 19,
+                            "functionName": "fromCoord",
+                            "line": 156,
+                            "message": "Cannot access value for name _transectPoints"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 17,
+                            "functionName": "toCoord",
+                            "line": 157,
+                            "message": "Cannot access value for name _transectPoints"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 26,
+                            "functionName": "visible",
+                            "line": 159,
+                            "message": "Cannot access value for name _currentItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 14,
+                            "functionName": "opacity",
+                            "line": 160,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 29,
+                            "functionName": "nextTrueTransectIndex",
+                            "line": 162,
+                            "message": "Cannot access value for name _firstTrueTransectIndex"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 29,
+                            "functionName": "fromCoord",
+                            "line": 170,
+                            "message": "Cannot access value for name _transectPoints"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 20,
+                            "functionName": "toCoord",
+                            "line": 171,
+                            "message": "Cannot access value for name _transectPoints"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 11,
+                            "functionName": "visible",
+                            "line": 173,
+                            "message": "Cannot access value for name _currentItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 14,
+                            "functionName": "opacity",
+                            "line": 174,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 17,
+                            "functionName": "fromCoord",
+                            "line": 182,
+                            "message": "Cannot access value for name _transectPoints"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 13,
+                            "functionName": "toCoord",
+                            "line": 183,
+                            "message": "Cannot access value for name _transectPoints"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 26,
+                            "functionName": "visible",
+                            "line": 185,
+                            "message": "Cannot access value for name _currentItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 13,
+                            "functionName": "opacity",
+                            "line": 186,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 27,
+                            "functionName": "prevTrueTransectIndex",
+                            "line": 188,
+                            "message": "Cannot access value for name _lastTrueTransectIndex"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 129,
+                            "functionName": "z",
+                            "line": 199,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 13,
+                            "functionName": "coordinate",
+                            "line": 200,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 13,
+                            "functionName": "visible",
+                            "line": 201,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 11,
+                            "functionName": "opacity",
+                            "line": 202,
+                            "message": "Cannot access value for name _root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 37,
+                            "functionName": "x",
+                            "line": 197,
+                            "message": "Cannot load property anchorPointX from (component in /qgc/src/QmlControls/TransectStyleMapVisuals.qml)::sourceItem with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 28,
+                            "functionName": "y",
+                            "line": 198,
+                            "message": "Cannot load property anchorPointY from (component in /qgc/src/QmlControls/TransectStyleMapVisuals.qml)::sourceItem with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 15,
+                            "functionName": "index",
+                            "line": 205,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 12,
+                            "functionName": "checked",
+                            "line": 206,
+                            "message": "Cannot access value for name _missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 49,
+                            "functionName": "onClicked",
+                            "line": 207,
+                            "message": "Cannot access value for name _root"
+                        }
+                    ],
+                    "filePath": "/qgc/src/QmlControls/TransectStyleMapVisuals.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Controls(QGroundControlControlsModule)"
+        }
+    ]
+}

@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qml/QGroundControl/WaypointMonitorPlugin">/qgc/build-packaging/qml/QGroundControl/WaypointMonitorPlugin</file>
+
+  </qresource>
+</RCC>

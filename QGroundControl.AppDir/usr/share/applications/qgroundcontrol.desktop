@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=QGroundControl
+Exec=qgroundcontrol
+Icon=qgroundcontrol
+Categories=Utility;

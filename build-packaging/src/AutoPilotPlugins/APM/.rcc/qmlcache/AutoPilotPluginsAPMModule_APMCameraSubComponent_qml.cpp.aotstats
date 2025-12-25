@@ -1,0 +1,1527 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 74,
+                            "functionName": "pageComponent",
+                            "line": 24,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 45,
+                            "functionName": "spacing",
+                            "line": 30,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 25,
+                            "functionName": "width",
+                            "line": 31,
+                            "message": "Cannot access value for name availableWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 480,
+                            "functionName": "_oldFW",
+                            "line": 37,
+                            "message": "Cannot access value for name globals"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_mountRetractX",
+                            "line": 39,
+                            "message": "Cannot resolve property type Fact for binding on _mountRetractX."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_mountRetractY",
+                            "line": 40,
+                            "message": "Cannot resolve property type Fact for binding on _mountRetractY."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_mountRetractZ",
+                            "line": 41,
+                            "message": "Cannot resolve property type Fact for binding on _mountRetractZ."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_mountNeutralX",
+                            "line": 43,
+                            "message": "Cannot resolve property type Fact for binding on _mountNeutralX."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_mountNeutralY",
+                            "line": 44,
+                            "message": "Cannot resolve property type Fact for binding on _mountNeutralY."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_mountNeutralZ",
+                            "line": 45,
+                            "message": "Cannot resolve property type Fact for binding on _mountNeutralZ."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_mountRCInTilt",
+                            "line": 47,
+                            "message": "Cannot resolve property type Fact for binding on _mountRCInTilt."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_mountStabTilt",
+                            "line": 48,
+                            "message": "Cannot resolve property type Fact for binding on _mountStabTilt."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_mountAngMinTilt",
+                            "line": 49,
+                            "message": "Cannot resolve property type Fact for binding on _mountAngMinTilt."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_mountAngMaxTilt",
+                            "line": 50,
+                            "message": "Cannot resolve property type Fact for binding on _mountAngMaxTilt."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_mountRCInRoll",
+                            "line": 52,
+                            "message": "Cannot resolve property type Fact for binding on _mountRCInRoll."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_mountStabRoll",
+                            "line": 53,
+                            "message": "Cannot resolve property type Fact for binding on _mountStabRoll."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_mountAngMinRoll",
+                            "line": 54,
+                            "message": "Cannot resolve property type Fact for binding on _mountAngMinRoll."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_mountAngMaxRoll",
+                            "line": 55,
+                            "message": "Cannot resolve property type Fact for binding on _mountAngMaxRoll."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_mountRCInPan",
+                            "line": 57,
+                            "message": "Cannot resolve property type Fact for binding on _mountRCInPan."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_mountStabPan",
+                            "line": 58,
+                            "message": "Cannot resolve property type Fact for binding on _mountStabPan."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_mountAngMinPan",
+                            "line": 59,
+                            "message": "Cannot resolve property type Fact for binding on _mountAngMinPan."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_mountAngMaxPan",
+                            "line": 60,
+                            "message": "Cannot resolve property type Fact for binding on _mountAngMaxPan."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_rc5Function",
+                            "line": 62,
+                            "message": "Cannot resolve property type Fact for binding on _rc5Function."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_rc6Function",
+                            "line": 63,
+                            "message": "Cannot resolve property type Fact for binding on _rc6Function."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_rc7Function",
+                            "line": 64,
+                            "message": "Cannot resolve property type Fact for binding on _rc7Function."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_rc8Function",
+                            "line": 65,
+                            "message": "Cannot resolve property type Fact for binding on _rc8Function."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_rc9Function",
+                            "line": 66,
+                            "message": "Cannot resolve property type Fact for binding on _rc9Function."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_rc10Function",
+                            "line": 67,
+                            "message": "Cannot resolve property type Fact for binding on _rc10Function."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_rc11Function",
+                            "line": 68,
+                            "message": "Cannot resolve property type Fact for binding on _rc11Function."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_rc12Function",
+                            "line": 69,
+                            "message": "Cannot resolve property type Fact for binding on _rc12Function."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_rc13Function",
+                            "line": 70,
+                            "message": "Cannot resolve property type Fact for binding on _rc13Function."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_rc14Function",
+                            "line": 71,
+                            "message": "Cannot resolve property type Fact for binding on _rc14Function."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_rc15Function",
+                            "line": 72,
+                            "message": "Cannot resolve property type Fact for binding on _rc15Function."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "_rc16Function",
+                            "line": 73,
+                            "message": "Cannot resolve property type Fact for binding on _rc16Function."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 26,
+                            "functionName": "_servoReverseIsBool",
+                            "line": 80,
+                            "message": "Cannot retrieve a non-object type by ID: controller"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 14,
+                            "functionName": "_showGimbaLSettings",
+                            "line": 83,
+                            "message": "Cannot retrieve a non-object type by ID: controller"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 69,
+                            "durationMicroseconds": 2623,
+                            "functionName": "_margins",
+                            "line": 85,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 13,
+                            "durationMicroseconds": 0,
+                            "functionName": "setGimbalSettingsServoInfo",
+                            "line": 105,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 13,
+                            "durationMicroseconds": 635,
+                            "functionName": "calcGimbalOutValues",
+                            "line": 116,
+                            "message": "Cannot retrieve a non-object type by ID: controller"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 13,
+                            "durationMicroseconds": 0,
+                            "functionName": "setRCFunction",
+                            "line": 138,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 36,
+                            "durationMicroseconds": 80,
+                            "functionName": "onCompleted",
+                            "line": 94,
+                            "message": "Cannot retrieve a non-object type by ID: slide"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 19,
+                            "functionName": "target",
+                            "line": 155,
+                            "message": "Cannot access value for name _rc5Function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 65,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 155,
+                            "message": "Could not find signal \"valueChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 12,
+                            "functionName": "target",
+                            "line": 156,
+                            "message": "Cannot access value for name _rc6Function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 65,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 156,
+                            "message": "Could not find signal \"valueChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 12,
+                            "functionName": "target",
+                            "line": 157,
+                            "message": "Cannot access value for name _rc7Function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 65,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 157,
+                            "message": "Could not find signal \"valueChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 13,
+                            "functionName": "target",
+                            "line": 158,
+                            "message": "Cannot access value for name _rc8Function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 65,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 158,
+                            "message": "Could not find signal \"valueChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 12,
+                            "functionName": "target",
+                            "line": 159,
+                            "message": "Cannot access value for name _rc9Function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 65,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 159,
+                            "message": "Could not find signal \"valueChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 12,
+                            "functionName": "target",
+                            "line": 160,
+                            "message": "Cannot access value for name _rc10Function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 66,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 160,
+                            "message": "Could not find signal \"valueChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 13,
+                            "functionName": "target",
+                            "line": 161,
+                            "message": "Cannot access value for name _rc11Function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 66,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 161,
+                            "message": "Could not find signal \"valueChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 12,
+                            "functionName": "target",
+                            "line": 162,
+                            "message": "Cannot access value for name _rc12Function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 66,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 162,
+                            "message": "Could not find signal \"valueChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 12,
+                            "functionName": "target",
+                            "line": 163,
+                            "message": "Cannot access value for name _rc13Function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 66,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 163,
+                            "message": "Could not find signal \"valueChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 13,
+                            "functionName": "target",
+                            "line": 164,
+                            "message": "Cannot access value for name _rc14Function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 66,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 164,
+                            "message": "Could not find signal \"valueChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 12,
+                            "functionName": "target",
+                            "line": 165,
+                            "message": "Cannot access value for name _rc15Function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 66,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 165,
+                            "message": "Could not find signal \"valueChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 13,
+                            "functionName": "target",
+                            "line": 166,
+                            "message": "Cannot access value for name _rc16Function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 66,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 166,
+                            "message": "Could not find signal \"valueChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 14,
+                            "functionName": "target",
+                            "line": 170,
+                            "message": "Cannot access value for name _mountRCInPan"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 171,
+                            "message": "Could not find signal \"valueChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 13,
+                            "functionName": "target",
+                            "line": 175,
+                            "message": "Cannot access value for name _mountRCInRoll"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 176,
+                            "message": "Could not find signal \"valueChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 11,
+                            "functionName": "target",
+                            "line": 180,
+                            "message": "Cannot access value for name _mountRCInTilt"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 181,
+                            "message": "Could not find signal \"valueChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 30,
+                            "durationMicroseconds": 16,
+                            "functionName": "visible",
+                            "line": 207,
+                            "message": "Cannot access value for name _oldFW"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 213,
+                            "message": "Could not find property \"visible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 215,
+                            "message": "Could not find property \"width\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 0,
+                            "functionName": "stepSize",
+                            "line": 216,
+                            "message": "Could not find property \"stepSize\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 19,
+                            "functionName": "_fact",
+                            "line": 218,
+                            "message": "Cannot retrieve a non-object type by ID: controller"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "onValueChanged",
+                            "line": 239,
+                            "message": "Could not find signal \"valueChanged\"."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 64,
+                            "functionName": "onWheel",
+                            "line": 247,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 28,
+                            "functionName": "onWheel",
+                            "line": 247,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 32,
+                            "durationMicroseconds": 38,
+                            "functionName": "onPressed",
+                            "line": 251,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 32,
+                            "durationMicroseconds": 17,
+                            "functionName": "onPressed",
+                            "line": 251,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 36,
+                            "functionName": "onReleased",
+                            "line": 255,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 15,
+                            "functionName": "onReleased",
+                            "line": 255,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 40,
+                            "functionName": "fill",
+                            "line": 246,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 24,
+                            "functionName": "spacing",
+                            "line": 285,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 42,
+                            "durationMicroseconds": 233,
+                            "functionName": "text",
+                            "line": 290,
+                            "message": "Cannot access value for name directionTitle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 30,
+                            "functionName": "height",
+                            "line": 297,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 21,
+                            "functionName": "width",
+                            "line": 298,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 18,
+                            "functionName": "color",
+                            "line": 299,
+                            "message": "Cannot access value for name qgcPal"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 15,
+                            "functionName": "spacing",
+                            "line": 304,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 18,
+                            "functionName": "margins",
+                            "line": 305,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 55,
+                            "functionName": "top",
+                            "line": 306,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 45,
+                            "functionName": "left",
+                            "line": 307,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 46,
+                            "durationMicroseconds": 19,
+                            "functionName": "spacing",
+                            "line": 311,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 16,
+                            "functionName": "spacing",
+                            "line": 315,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 54,
+                            "durationMicroseconds": 15,
+                            "functionName": "spacing",
+                            "line": 318,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 67,
+                            "durationMicroseconds": 67,
+                            "functionName": "baseline",
+                            "line": 322,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 65,
+                            "durationMicroseconds": 35,
+                            "functionName": "width",
+                            "line": 328,
+                            "message": "Cannot retrieve a non-object type by ID: servoPWMMinField"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 65,
+                            "durationMicroseconds": 20,
+                            "functionName": "model",
+                            "line": 329,
+                            "message": "Cannot access value for name gimbalOutModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 65,
+                            "durationMicroseconds": 283,
+                            "functionName": "currentIndex",
+                            "line": 331,
+                            "message": "Cannot access value for name gimbalOutIndex"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 62,
+                            "durationMicroseconds": 402,
+                            "functionName": "onActivated",
+                            "line": 333,
+                            "message": "Cannot access value for name gimbalOutModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 62,
+                            "durationMicroseconds": 25,
+                            "functionName": "onActivated",
+                            "line": 333,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 64,
+                            "durationMicroseconds": 221,
+                            "functionName": "onCompleted",
+                            "line": 337,
+                            "message": "Cannot access value for name mountRcInFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 22,
+                            "functionName": "spacing",
+                            "line": 344,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 109,
+                            "functionName": "enabled",
+                            "line": 345,
+                            "message": "Cannot access value for name directionEnabled"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 61,
+                            "durationMicroseconds": 84,
+                            "functionName": "checkedValue",
+                            "line": 349,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 61,
+                            "durationMicroseconds": 64,
+                            "functionName": "uncheckedValue",
+                            "line": 350,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 61,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 351,
+                            "message": "Cannot resolve property type Fact for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 80,
+                            "durationMicroseconds": 50,
+                            "functionName": "_servoReverseIsBool",
+                            "line": 353,
+                            "message": "Cannot access value for name servoReverseIsBool"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 62,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 359,
+                            "message": "Cannot resolve property type Fact for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 62,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 362,
+                            "message": "Could not find property \"visible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 62,
+                            "durationMicroseconds": 0,
+                            "functionName": "margins",
+                            "line": 357,
+                            "message": "Could not find property \"margins\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 46,
+                            "durationMicroseconds": 23,
+                            "functionName": "spacing",
+                            "line": 370,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 46,
+                            "durationMicroseconds": 151,
+                            "functionName": "enabled",
+                            "line": 371,
+                            "message": "Cannot access value for name directionEnabled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 66,
+                            "durationMicroseconds": 29,
+                            "functionName": "_labelBaseline",
+                            "line": 373,
+                            "message": "Cannot retrieve a non-object type by ID: servoPWMMinField"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 59,
+                            "durationMicroseconds": 51,
+                            "functionName": "width",
+                            "line": 378,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 59,
+                            "durationMicroseconds": 54,
+                            "functionName": "baseline",
+                            "line": 377,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: (component in /qgc/src/AutoPilotPlugins/APM/APMCameraSubComponent.qml)::_labelBaseline with type QVariant (adjusted to QVariant) -> QQuickAnchorLine stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 59,
+                            "durationMicroseconds": 52,
+                            "functionName": "baseline",
+                            "line": 383,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: (component in /qgc/src/AutoPilotPlugins/APM/APMCameraSubComponent.qml)::_labelBaseline with type QVariant (adjusted to QVariant) -> QQuickAnchorLine stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 388,
+                            "message": "Cannot resolve property type Fact for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 59,
+                            "durationMicroseconds": 57,
+                            "functionName": "baseline",
+                            "line": 393,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: (component in /qgc/src/AutoPilotPlugins/APM/APMCameraSubComponent.qml)::_labelBaseline with type QVariant (adjusted to QVariant) -> QQuickAnchorLine stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 397,
+                            "message": "Cannot resolve property type Fact for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 46,
+                            "durationMicroseconds": 23,
+                            "functionName": "spacing",
+                            "line": 404,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 46,
+                            "durationMicroseconds": 145,
+                            "functionName": "enabled",
+                            "line": 405,
+                            "message": "Cannot access value for name directionEnabled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 46,
+                            "durationMicroseconds": 20,
+                            "functionName": "visible",
+                            "line": 406,
+                            "message": "Cannot access value for name _allVisible"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 66,
+                            "durationMicroseconds": 23,
+                            "functionName": "_labelBaseline",
+                            "line": 408,
+                            "message": "Cannot retrieve a non-object type by ID: mountAngMinField"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 61,
+                            "durationMicroseconds": 58,
+                            "functionName": "baseline",
+                            "line": 413,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: (component in /qgc/src/AutoPilotPlugins/APM/APMCameraSubComponent.qml)::_labelBaseline with type QVariant (adjusted to QVariant) -> QQuickAnchorLine stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 61,
+                            "durationMicroseconds": 53,
+                            "functionName": "baseline",
+                            "line": 418,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: (component in /qgc/src/AutoPilotPlugins/APM/APMCameraSubComponent.qml)::_labelBaseline with type QVariant (adjusted to QVariant) -> QQuickAnchorLine stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 423,
+                            "message": "Cannot resolve property type Fact for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 60,
+                            "durationMicroseconds": 62,
+                            "functionName": "baseline",
+                            "line": 428,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: (component in /qgc/src/AutoPilotPlugins/APM/APMCameraSubComponent.qml)::_labelBaseline with type QVariant (adjusted to QVariant) -> QQuickAnchorLine stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 432,
+                            "message": "Cannot resolve property type Fact for binding on fact."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 115,
+                            "functionName": "width",
+                            "line": 445,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 101,
+                            "functionName": "height",
+                            "line": 446,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 57,
+                            "durationMicroseconds": 0,
+                            "functionName": "_mountDefaultMode",
+                            "line": 448,
+                            "message": "Cannot resolve property type Fact for binding on _mountDefaultMode."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 57,
+                            "durationMicroseconds": 0,
+                            "functionName": "_mountType",
+                            "line": 449,
+                            "message": "Cannot resolve property type Fact for binding on _mountType."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 46,
+                            "functionName": "width",
+                            "line": 461,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 30,
+                            "functionName": "height",
+                            "line": 462,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 19,
+                            "functionName": "color",
+                            "line": 463,
+                            "message": "Cannot access value for name qgcPal"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 25,
+                            "functionName": "topMargin",
+                            "line": 459,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 69,
+                            "functionName": "top",
+                            "line": 460,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 24,
+                            "functionName": "margins",
+                            "line": 467,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 64,
+                            "functionName": "left",
+                            "line": 468,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 59,
+                            "functionName": "baseline",
+                            "line": 469,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 51,
+                            "functionName": "width",
+                            "line": 478,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 479,
+                            "message": "Cannot resolve property type Fact for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 22,
+                            "functionName": "topMargin",
+                            "line": 475,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 68,
+                            "functionName": "top",
+                            "line": 476,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 55,
+                            "functionName": "left",
+                            "line": 477,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 48,
+                            "functionName": "wrapMode",
+                            "line": 491,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 28,
+                            "functionName": "topMargin",
+                            "line": 485,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 14,
+                            "functionName": "leftMargin",
+                            "line": 486,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 13,
+                            "functionName": "rightMargin",
+                            "line": 487,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 72,
+                            "functionName": "left",
+                            "line": 488,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 57,
+                            "functionName": "right",
+                            "line": 489,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 55,
+                            "functionName": "top",
+                            "line": 490,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 21,
+                            "functionName": "margins",
+                            "line": 497,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 64,
+                            "functionName": "left",
+                            "line": 498,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 50,
+                            "functionName": "baseline",
+                            "line": 499,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 95,
+                            "functionName": "width",
+                            "line": 508,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "fact",
+                            "line": 509,
+                            "message": "Cannot resolve property type Fact for binding on fact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 21,
+                            "functionName": "margins",
+                            "line": 505,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 60,
+                            "functionName": "top",
+                            "line": 506,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 56,
+                            "functionName": "left",
+                            "line": 507,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 50,
+                            "functionName": "sourceComponent",
+                            "line": 518,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 18,
+                            "functionName": "directionEnabled",
+                            "line": 522,
+                            "message": "Cannot access value for name _tiltEnabled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "mountRcInFact",
+                            "line": 524,
+                            "message": "Cannot resolve property type Fact for binding on mountRcInFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "mountStabFact",
+                            "line": 525,
+                            "message": "Cannot resolve property type Fact for binding on mountStabFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "mountAngMinFact",
+                            "line": 526,
+                            "message": "Cannot resolve property type Fact for binding on mountAngMinFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "mountAngMaxFact",
+                            "line": 527,
+                            "message": "Cannot resolve property type Fact for binding on mountAngMaxFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 13,
+                            "functionName": "servoReverseIsBool",
+                            "line": 531,
+                            "message": "Cannot access value for name _servoReverseIsBool"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 14,
+                            "functionName": "rcFunction",
+                            "line": 532,
+                            "message": "Cannot access value for name _rcFunctionMountTilt"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 45,
+                            "functionName": "sourceComponent",
+                            "line": 537,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 32,
+                            "functionName": "visible",
+                            "line": 538,
+                            "message": "Cannot retrieve a non-object type by ID: _allVisible"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 15,
+                            "functionName": "directionEnabled",
+                            "line": 542,
+                            "message": "Cannot access value for name _rollEnabled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "mountRcInFact",
+                            "line": 544,
+                            "message": "Cannot resolve property type Fact for binding on mountRcInFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "mountStabFact",
+                            "line": 545,
+                            "message": "Cannot resolve property type Fact for binding on mountStabFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "mountAngMinFact",
+                            "line": 546,
+                            "message": "Cannot resolve property type Fact for binding on mountAngMinFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "mountAngMaxFact",
+                            "line": 547,
+                            "message": "Cannot resolve property type Fact for binding on mountAngMaxFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 12,
+                            "functionName": "servoReverseIsBool",
+                            "line": 551,
+                            "message": "Cannot access value for name _servoReverseIsBool"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 11,
+                            "functionName": "rcFunction",
+                            "line": 552,
+                            "message": "Cannot access value for name _rcFunctionMountRoll"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 50,
+                            "functionName": "sourceComponent",
+                            "line": 557,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 30,
+                            "functionName": "visible",
+                            "line": 558,
+                            "message": "Cannot retrieve a non-object type by ID: _allVisible"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 16,
+                            "functionName": "directionEnabled",
+                            "line": 562,
+                            "message": "Cannot access value for name _panEnabled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "mountRcInFact",
+                            "line": 564,
+                            "message": "Cannot resolve property type Fact for binding on mountRcInFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "mountStabFact",
+                            "line": 565,
+                            "message": "Cannot resolve property type Fact for binding on mountStabFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "mountAngMinFact",
+                            "line": 566,
+                            "message": "Cannot resolve property type Fact for binding on mountAngMinFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "mountAngMaxFact",
+                            "line": 567,
+                            "message": "Cannot resolve property type Fact for binding on mountAngMaxFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 12,
+                            "functionName": "servoReverseIsBool",
+                            "line": 571,
+                            "message": "Cannot access value for name _servoReverseIsBool"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 12,
+                            "functionName": "rcFunction",
+                            "line": 572,
+                            "message": "Cannot access value for name _rcFunctionMountPan"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 33,
+                            "functionName": "visible",
+                            "line": 577,
+                            "message": "Cannot retrieve a non-object type by ID: _allVisible"
+                        }
+                    ],
+                    "filePath": "/qgc/src/AutoPilotPlugins/APM/APMCameraSubComponent.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.AutoPilotPlugins.APM(AutoPilotPluginsAPMModule)"
+        }
+    ]
+}

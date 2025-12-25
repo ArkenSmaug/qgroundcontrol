@@ -1,0 +1,847 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 12,
+                            "durationMicroseconds": 135,
+                            "functionName": "width",
+                            "line": 15,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 28,
+                            "functionName": "_planMasterController",
+                            "line": 19,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 20,
+                            "functionName": "_currentMissionItem",
+                            "line": 20,
+                            "message": "Cannot load property missionController from (component in /qgc/src/QmlControls/PlanToolBarIndicators.qml)::_planMasterController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 21,
+                            "functionName": "missionItems",
+                            "line": 22,
+                            "message": "Cannot load property missionController from (component in /qgc/src/QmlControls/PlanToolBarIndicators.qml)::_planMasterController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 20,
+                            "functionName": "missionPlannedDistance",
+                            "line": 23,
+                            "message": "Cannot load property missionController from (component in /qgc/src/QmlControls/PlanToolBarIndicators.qml)::_planMasterController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 12,
+                            "functionName": "missionTime",
+                            "line": 24,
+                            "message": "Cannot load property missionController from (component in /qgc/src/QmlControls/PlanToolBarIndicators.qml)::_planMasterController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 14,
+                            "functionName": "missionMaxTelemetry",
+                            "line": 25,
+                            "message": "Cannot load property missionController from (component in /qgc/src/QmlControls/PlanToolBarIndicators.qml)::_planMasterController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 11,
+                            "functionName": "missionDirty",
+                            "line": 26,
+                            "message": "Cannot load property missionController from (component in /qgc/src/QmlControls/PlanToolBarIndicators.qml)::_planMasterController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 104,
+                            "functionName": "_controllerValid",
+                            "line": 28,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 15,
+                            "functionName": "_controllerOffline",
+                            "line": 29,
+                            "message": "Cannot load property offline from (component in /qgc/src/QmlControls/PlanToolBarIndicators.qml)::_planMasterController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 9,
+                            "functionName": "_controllerDirty",
+                            "line": 30,
+                            "message": "Cannot load property dirty from (component in /qgc/src/QmlControls/PlanToolBarIndicators.qml)::_planMasterController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 8,
+                            "functionName": "_controllerSyncInProgress",
+                            "line": 31,
+                            "message": "Cannot load property syncInProgress from (component in /qgc/src/QmlControls/PlanToolBarIndicators.qml)::_planMasterController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 125,
+                            "functionName": "_currentMissionItemValid",
+                            "line": 33,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 24,
+                            "functionName": "_curreItemIsFlyThrough",
+                            "line": 34,
+                            "message": "Cannot load property specifiesCoordinate from (component in /qgc/src/QmlControls/PlanToolBarIndicators.qml)::_currentMissionItem with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 14,
+                            "functionName": "_currentItemIsVTOLTakeoff",
+                            "line": 35,
+                            "message": "Cannot load property command from (component in /qgc/src/QmlControls/PlanToolBarIndicators.qml)::_currentMissionItem with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 49,
+                            "functionName": "_missionValid",
+                            "line": 36,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 2766,
+                            "functionName": "_dataFontSize",
+                            "line": 38,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 61,
+                            "functionName": "_largeValueWidth",
+                            "line": 39,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 49,
+                            "functionName": "_mediumValueWidth",
+                            "line": 40,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 44,
+                            "functionName": "_smallValueWidth",
+                            "line": 41,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 29,
+                            "functionName": "_labelToValueSpacing",
+                            "line": 42,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 64,
+                            "functionName": "_rowSpacing",
+                            "line": 43,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 22,
+                            "functionName": "_distance",
+                            "line": 44,
+                            "message": "Cannot load property distance from (component in /qgc/src/QmlControls/PlanToolBarIndicators.qml)::_currentMissionItem with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 13,
+                            "functionName": "_altDifference",
+                            "line": 45,
+                            "message": "Cannot load property altDifference from (component in /qgc/src/QmlControls/PlanToolBarIndicators.qml)::_currentMissionItem with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 11,
+                            "functionName": "_azimuth",
+                            "line": 46,
+                            "message": "Cannot load property azimuth from (component in /qgc/src/QmlControls/PlanToolBarIndicators.qml)::_currentMissionItem with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 11,
+                            "functionName": "_heading",
+                            "line": 47,
+                            "message": "Cannot load property missionVehicleYaw from (component in /qgc/src/QmlControls/PlanToolBarIndicators.qml)::_currentMissionItem with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 59,
+                            "functionName": "_missionPlannedDistance",
+                            "line": 48,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 51,
+                            "functionName": "_missionMaxTelemetry",
+                            "line": 49,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 46,
+                            "functionName": "_missionTime",
+                            "line": 50,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 15,
+                            "functionName": "_batteryChangePoint",
+                            "line": 51,
+                            "message": "Cannot load property missionController from (component in /qgc/src/QmlControls/PlanToolBarIndicators.qml)::_planMasterController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 11,
+                            "functionName": "_batteriesRequired",
+                            "line": 52,
+                            "message": "Cannot load property missionController from (component in /qgc/src/QmlControls/PlanToolBarIndicators.qml)::_planMasterController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 110,
+                            "functionName": "_batteryInfoAvailable",
+                            "line": 53,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 80,
+                            "functionName": "_gradient",
+                            "line": 54,
+                            "message": "Cannot load property distance from (component in /qgc/src/QmlControls/PlanToolBarIndicators.qml)::_currentMissionItem with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 460,
+                            "functionName": "_distanceText",
+                            "line": 60,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 314,
+                            "functionName": "_altDifferenceText",
+                            "line": 61,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 169,
+                            "functionName": "_gradientText",
+                            "line": 62,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 172,
+                            "functionName": "_azimuthText",
+                            "line": 63,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 162,
+                            "functionName": "_headingText",
+                            "line": 64,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 373,
+                            "functionName": "_missionPlannedDistanceText",
+                            "line": 65,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 294,
+                            "functionName": "_missionMaxTelemetryText",
+                            "line": 66,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 118,
+                            "functionName": "_batteryChangePointText",
+                            "line": 67,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 53,
+                            "durationMicroseconds": 115,
+                            "functionName": "_batteriesRequiredText",
+                            "line": 68,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 38,
+                            "durationMicroseconds": 36,
+                            "functionName": "_margins",
+                            "line": 70,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 58,
+                            "durationMicroseconds": 196,
+                            "functionName": "_utmspEnabled",
+                            "line": 73,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 137,
+                            "functionName": "getMissionTime",
+                            "line": 75,
+                            "message": "function without return type annotation returns QString. This may prevent proper compilation to Cpp."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 65,
+                            "functionName": "spacing",
+                            "line": 98,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 62,
+                            "functionName": "top",
+                            "line": 94,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 46,
+                            "functionName": "bottom",
+                            "line": 95,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 15,
+                            "functionName": "leftMargin",
+                            "line": 96,
+                            "message": "Cannot access value for name _margins"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 55,
+                            "functionName": "left",
+                            "line": 97,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 26,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 102,
+                            "message": "Could not find property \"text\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 26,
+                            "durationMicroseconds": 0,
+                            "functionName": "enabled",
+                            "line": 103,
+                            "message": "Could not find property \"enabled\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 26,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 104,
+                            "message": "Could not find property \"visible\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 26,
+                            "durationMicroseconds": 14,
+                            "functionName": "primary",
+                            "line": 105,
+                            "message": "Cannot access value for name _controllerDirty"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 106,
+                            "message": "Could not find signal \"clicked\"."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 48,
+                            "functionName": "loops",
+                            "line": 119,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 29,
+                            "functionName": "running",
+                            "line": 120,
+                            "message": "Cannot access value for name _controllerDirty"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 39,
+                            "functionName": "type",
+                            "line": 116,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 16,
+                            "functionName": "rowSpacing",
+                            "line": 128,
+                            "message": "Cannot access value for name _rowSpacing"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 11,
+                            "functionName": "columnSpacing",
+                            "line": 129,
+                            "message": "Cannot access value for name _labelToValueSpacing"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 53,
+                            "functionName": "pointSize",
+                            "line": 134,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 65,
+                            "durationMicroseconds": 15,
+                            "functionName": "pointSize",
+                            "line": 137,
+                            "message": "Cannot access value for name _dataFontSize"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 13,
+                            "functionName": "text",
+                            "line": 139,
+                            "message": "Cannot access value for name _altDifferenceText"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 11,
+                            "functionName": "pointSize",
+                            "line": 140,
+                            "message": "Cannot access value for name _dataFontSize"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 12,
+                            "functionName": "minimumWidth",
+                            "line": 141,
+                            "message": "Cannot access value for name _mediumValueWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 64,
+                            "durationMicroseconds": 12,
+                            "functionName": "pointSize",
+                            "line": 146,
+                            "message": "Cannot access value for name _dataFontSize"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 11,
+                            "functionName": "text",
+                            "line": 148,
+                            "message": "Cannot access value for name _azimuthText"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 11,
+                            "functionName": "pointSize",
+                            "line": 149,
+                            "message": "Cannot access value for name _dataFontSize"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 14,
+                            "functionName": "minimumWidth",
+                            "line": 150,
+                            "message": "Cannot access value for name _smallValueWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 69,
+                            "durationMicroseconds": 12,
+                            "functionName": "pointSize",
+                            "line": 155,
+                            "message": "Cannot access value for name _dataFontSize"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 12,
+                            "functionName": "text",
+                            "line": 157,
+                            "message": "Cannot access value for name _distanceText"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 10,
+                            "functionName": "pointSize",
+                            "line": 158,
+                            "message": "Cannot access value for name _dataFontSize"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 11,
+                            "functionName": "minimumWidth",
+                            "line": 159,
+                            "message": "Cannot access value for name _largeValueWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 65,
+                            "durationMicroseconds": 11,
+                            "functionName": "pointSize",
+                            "line": 162,
+                            "message": "Cannot access value for name _dataFontSize"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 12,
+                            "functionName": "text",
+                            "line": 164,
+                            "message": "Cannot access value for name _gradientText"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 11,
+                            "functionName": "pointSize",
+                            "line": 165,
+                            "message": "Cannot access value for name _dataFontSize"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 13,
+                            "functionName": "minimumWidth",
+                            "line": 166,
+                            "message": "Cannot access value for name _mediumValueWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 64,
+                            "durationMicroseconds": 12,
+                            "functionName": "pointSize",
+                            "line": 171,
+                            "message": "Cannot access value for name _dataFontSize"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 12,
+                            "functionName": "text",
+                            "line": 173,
+                            "message": "Cannot access value for name _headingText"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 11,
+                            "functionName": "pointSize",
+                            "line": 174,
+                            "message": "Cannot access value for name _dataFontSize"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 13,
+                            "functionName": "minimumWidth",
+                            "line": 175,
+                            "message": "Cannot access value for name _smallValueWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 11,
+                            "functionName": "rowSpacing",
+                            "line": 181,
+                            "message": "Cannot access value for name _rowSpacing"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 10,
+                            "functionName": "columnSpacing",
+                            "line": 182,
+                            "message": "Cannot access value for name _labelToValueSpacing"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 54,
+                            "functionName": "pointSize",
+                            "line": 187,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 65,
+                            "durationMicroseconds": 13,
+                            "functionName": "pointSize",
+                            "line": 190,
+                            "message": "Cannot access value for name _dataFontSize"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 12,
+                            "functionName": "text",
+                            "line": 192,
+                            "message": "Cannot access value for name _missionPlannedDistanceText"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 11,
+                            "functionName": "pointSize",
+                            "line": 193,
+                            "message": "Cannot access value for name _dataFontSize"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 11,
+                            "functionName": "minimumWidth",
+                            "line": 194,
+                            "message": "Cannot access value for name _largeValueWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 71,
+                            "durationMicroseconds": 10,
+                            "functionName": "pointSize",
+                            "line": 199,
+                            "message": "Cannot access value for name _dataFontSize"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 11,
+                            "functionName": "text",
+                            "line": 201,
+                            "message": "Cannot access value for name _missionMaxTelemetryText"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 10,
+                            "functionName": "pointSize",
+                            "line": 202,
+                            "message": "Cannot access value for name _dataFontSize"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 12,
+                            "functionName": "minimumWidth",
+                            "line": 203,
+                            "message": "Cannot access value for name _largeValueWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 61,
+                            "durationMicroseconds": 12,
+                            "functionName": "pointSize",
+                            "line": 206,
+                            "message": "Cannot access value for name _dataFontSize"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 208,
+                            "functionName": "text",
+                            "line": 208,
+                            "message": "method getMissionTime cannot be resolved."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 12,
+                            "functionName": "pointSize",
+                            "line": 209,
+                            "message": "Cannot access value for name _dataFontSize"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 11,
+                            "functionName": "minimumWidth",
+                            "line": 210,
+                            "message": "Cannot access value for name _largeValueWidth"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 12,
+                            "functionName": "rowSpacing",
+                            "line": 216,
+                            "message": "Cannot access value for name _rowSpacing"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 10,
+                            "functionName": "columnSpacing",
+                            "line": 217,
+                            "message": "Cannot access value for name _labelToValueSpacing"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 10,
+                            "functionName": "visible",
+                            "line": 218,
+                            "message": "Cannot access value for name _batteryInfoAvailable"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 43,
+                            "functionName": "pointSize",
+                            "line": 223,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 75,
+                            "durationMicroseconds": 14,
+                            "functionName": "pointSize",
+                            "line": 226,
+                            "message": "Cannot access value for name _dataFontSize"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 11,
+                            "functionName": "text",
+                            "line": 228,
+                            "message": "Cannot access value for name _batteriesRequiredText"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 10,
+                            "functionName": "pointSize",
+                            "line": 229,
+                            "message": "Cannot access value for name _dataFontSize"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 11,
+                            "functionName": "minimumWidth",
+                            "line": 230,
+                            "message": "Cannot access value for name _mediumValueWidth"
+                        }
+                    ],
+                    "filePath": "/qgc/src/QmlControls/PlanToolBarIndicators.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Controls(QGroundControlControlsModule)"
+        }
+    ]
+}

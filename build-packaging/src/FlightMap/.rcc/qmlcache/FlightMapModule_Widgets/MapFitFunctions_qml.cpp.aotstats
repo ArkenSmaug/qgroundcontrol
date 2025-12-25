@@ -1,0 +1,127 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 47,
+                            "functionName": "_missionController",
+                            "line": 22,
+                            "message": "Cannot load property missionController from (component in /qgc/src/FlightMap/Widgets/MapFitFunctions.qml)::planMasterController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 7,
+                            "functionName": "_geoFenceController",
+                            "line": 23,
+                            "message": "Cannot load property geoFenceController from (component in /qgc/src/FlightMap/Widgets/MapFitFunctions.qml)::planMasterController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 45,
+                            "durationMicroseconds": 7,
+                            "functionName": "_rallyPointController",
+                            "line": 24,
+                            "message": "Cannot load property rallyPointController from (component in /qgc/src/FlightMap/Widgets/MapFitFunctions.qml)::planMasterController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 208,
+                            "functionName": "fitHomePosition",
+                            "line": 26,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "normalizeLat",
+                            "line": 38,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "normalizeLon",
+                            "line": 43,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "fitMapViewportToAllCoordinates",
+                            "line": 49,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "addMissionItemCoordsForFit",
+                            "line": 99,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 19,
+                            "functionName": "fitMapViewportToMissionItems",
+                            "line": 113,
+                            "message": "Cannot load property visualItems from (component in /qgc/src/FlightMap/Widgets/MapFitFunctions.qml)::_missionController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "addFenceItemCoordsForFit",
+                            "line": 123,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 81,
+                            "functionName": "fitMapViewportToFenceItems",
+                            "line": 140,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "addRallyItemCoordsForFit",
+                            "line": 146,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 47,
+                            "functionName": "fitMapViewportToRallyItems",
+                            "line": 152,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 20,
+                            "functionName": "fitMapViewportToAllItems",
+                            "line": 158,
+                            "message": "Cannot load property visualItems from (component in /qgc/src/FlightMap/Widgets/MapFitFunctions.qml)::_missionController with type QVariant."
+                        }
+                    ],
+                    "filePath": "/qgc/src/FlightMap/Widgets/MapFitFunctions.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.FlightMap(FlightMapModule)"
+        }
+    ]
+}

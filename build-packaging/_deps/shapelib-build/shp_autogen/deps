@@ -1,0 +1,16 @@
+shp_autogen/timestamp: \
+	/qgc/build-packaging/cpm_modules/shapelib/a995950de7c483318cb49c46205161ff77220e22/CMakeLists.txt \
+	/qgc/build-packaging/cpm_modules/shapelib/a995950de7c483318cb49c46205161ff77220e22/cmake/contrib.cmake \
+	/qgc/build-packaging/cpm_modules/shapelib/a995950de7c483318cb49c46205161ff77220e22/cmake/shapelib.pc.cmake.in \
+	/qgc/build-packaging/cpm_modules/shapelib/a995950de7c483318cb49c46205161ff77220e22/dbfopen.c \
+	/qgc/build-packaging/cpm_modules/shapelib/a995950de7c483318cb49c46205161ff77220e22/safileio.c \
+	/qgc/build-packaging/cpm_modules/shapelib/a995950de7c483318cb49c46205161ff77220e22/sbnsearch.c \
+	/qgc/build-packaging/cpm_modules/shapelib/a995950de7c483318cb49c46205161ff77220e22/shapefil.h \
+	/qgc/build-packaging/cpm_modules/shapelib/a995950de7c483318cb49c46205161ff77220e22/shapefil_private.h \
+	/qgc/build-packaging/cpm_modules/shapelib/a995950de7c483318cb49c46205161ff77220e22/shpopen.c \
+	/qgc/build-packaging/cpm_modules/shapelib/a995950de7c483318cb49c46205161ff77220e22/shptree.c \
+	/usr/local/share/cmake-3.29/Modules/CheckIncludeFile.cmake \
+	/usr/local/share/cmake-3.29/Modules/CheckIncludeFileCXX.cmake \
+	/usr/local/share/cmake-3.29/Modules/CheckTypeSize.cmake \
+	/usr/local/share/cmake-3.29/Modules/TestBigEndian.cmake \
+	/usr/local/bin/cmake

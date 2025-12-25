@@ -1,0 +1,24 @@
+<RCC>
+  <qresource prefix="/json">
+    <file alias="BreachReturn.FactMetaData.json">/qgc/src/MissionManager/BreachReturn.FactMetaData.json</file>
+    <file alias="CameraCalc.FactMetaData.json">/qgc/src/MissionManager/CameraCalc.FactMetaData.json</file>
+    <file alias="CameraSection.FactMetaData.json">/qgc/src/MissionManager/CameraSection.FactMetaData.json</file>
+    <file alias="CameraSpec.FactMetaData.json">/qgc/src/MissionManager/CameraSpec.FactMetaData.json</file>
+    <file alias="CorridorScan.SettingsGroup.json">/qgc/src/MissionManager/CorridorScan.SettingsGroup.json</file>
+    <file alias="FWLandingPattern.FactMetaData.json">/qgc/src/MissionManager/FWLandingPattern.FactMetaData.json</file>
+    <file alias="MavCmdInfoCommon.json">/qgc/src/MissionManager/MavCmdInfoCommon.json</file>
+    <file alias="MavCmdInfoFixedWing.json">/qgc/src/MissionManager/MavCmdInfoFixedWing.json</file>
+    <file alias="MavCmdInfoMultiRotor.json">/qgc/src/MissionManager/MavCmdInfoMultiRotor.json</file>
+    <file alias="MavCmdInfoRover.json">/qgc/src/MissionManager/MavCmdInfoRover.json</file>
+    <file alias="MavCmdInfoSub.json">/qgc/src/MissionManager/MavCmdInfoSub.json</file>
+    <file alias="MavCmdInfoVTOL.json">/qgc/src/MissionManager/MavCmdInfoVTOL.json</file>
+    <file alias="MissionSettings.FactMetaData.json">/qgc/src/MissionManager/MissionSettings.FactMetaData.json</file>
+    <file alias="RallyPoint.FactMetaData.json">/qgc/src/MissionManager/RallyPoint.FactMetaData.json</file>
+    <file alias="SpeedSection.FactMetaData.json">/qgc/src/MissionManager/SpeedSection.FactMetaData.json</file>
+    <file alias="StructureScan.SettingsGroup.json">/qgc/src/MissionManager/StructureScan.SettingsGroup.json</file>
+    <file alias="Survey.SettingsGroup.json">/qgc/src/MissionManager/Survey.SettingsGroup.json</file>
+    <file alias="TransectStyle.SettingsGroup.json">/qgc/src/MissionManager/TransectStyle.SettingsGroup.json</file>
+    <file alias="VTOLLandingPattern.FactMetaData.json">/qgc/src/MissionManager/VTOLLandingPattern.FactMetaData.json</file>
+  </qresource>
+</RCC>
+

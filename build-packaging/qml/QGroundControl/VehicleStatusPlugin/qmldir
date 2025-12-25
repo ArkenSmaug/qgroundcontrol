@@ -1,0 +1,5 @@
+module QGroundControl.VehicleStatusPlugin
+typeinfo VehicleStatusPluginModule.qmltypes
+prefer :/qml/QGroundControl/VehicleStatusPlugin/
+RedZoneArmPrevention 1.0 RedZoneArmPrevention.qml
+

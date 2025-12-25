@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qml/QGroundControl/KMLMapLayerPlugin/">
+    <file alias="qml/qmldir">/qgc/build-packaging/qml/QGroundControl/KMLMapLayerPlugin/qml/qmldir</file>
+  </qresource>
+</RCC>
+

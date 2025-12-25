@@ -1,0 +1,191 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 16,
+                            "durationMicroseconds": 92,
+                            "functionName": "model",
+                            "line": 27,
+                            "message": "Cannot access value for name waypointMonitor"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 39,
+                            "durationMicroseconds": 95,
+                            "functionName": "missionItem",
+                            "line": 31,
+                            "message": "Cannot access value for name object"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 25,
+                            "functionName": "seqNum",
+                            "line": 32,
+                            "message": "Cannot load property sequenceNumber from (component in /qgc/src/WaypointMonitorPlugin/WaypointViolationOverlay.qml)::missionItem with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 13,
+                            "durationMicroseconds": 84,
+                            "functionName": "updateViolationStatus",
+                            "line": 48,
+                            "message": "Cannot load property specifiesCoordinate from (component in /qgc/src/WaypointMonitorPlugin/WaypointViolationOverlay.qml)::missionItem with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 36,
+                            "durationMicroseconds": 54,
+                            "functionName": "onCompleted",
+                            "line": 35,
+                            "message": "Cannot access value for name map"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 42,
+                            "functionName": "onDestruction",
+                            "line": 42,
+                            "message": "Cannot access value for name map"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 14,
+                            "functionName": "target",
+                            "line": 62,
+                            "message": "Cannot access value for name waypointMonitor"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 17,
+                            "durationMicroseconds": 92,
+                            "functionName": "onViolationsChanged",
+                            "line": 63,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 18,
+                            "functionName": "target",
+                            "line": 69,
+                            "message": "Cannot access value for name missionItem"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 46,
+                            "functionName": "onCoordinateChanged",
+                            "line": 70,
+                            "message": "Cannot access value for name missionItem"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 17,
+                            "durationMicroseconds": 51,
+                            "functionName": "onSpecifiesCoordinateChanged",
+                            "line": 75,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 71,
+                            "functionName": "coordinate",
+                            "line": 82,
+                            "message": "Cannot access value for name missionItem"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 107,
+                            "functionName": "visible",
+                            "line": 85,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 20,
+                            "durationMicroseconds": 148,
+                            "functionName": "z",
+                            "line": 86,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 32,
+                            "durationMicroseconds": 74,
+                            "functionName": "x",
+                            "line": 83,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 32,
+                            "durationMicroseconds": 63,
+                            "functionName": "y",
+                            "line": 84,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 2644,
+                            "functionName": "width",
+                            "line": 90,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 74,
+                            "functionName": "height",
+                            "line": 91,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 47,
+                            "functionName": "radius",
+                            "line": 92,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 31,
+                            "durationMicroseconds": 121,
+                            "functionName": "text",
+                            "line": 100,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 43,
+                            "durationMicroseconds": 34,
+                            "functionName": "centerIn",
+                            "line": 99,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 40,
+                            "functionName": "pointSize",
+                            "line": 103,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "/qgc/src/WaypointMonitorPlugin/WaypointViolationOverlay.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.WaypointMonitorPlugin(WaypointMonitorPluginModule)"
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+-I
+/qgc/build-packaging/qml
+-I
+/qgc/build-packaging/qml
+-I
+/qt/6.10.1/gcc_64/qml
+--resource
+/qgc/build-packaging/src/ElevationProfilePlugin/.qt/rcc/qmake_QGroundControl_ElevationProfilePlugin.qrc
+--resource
+/qgc/build-packaging/src/ElevationProfilePlugin/.qt/rcc/ElevationProfilePluginModule_raw_qml_0.qrc
+--module
+QGroundControl.ElevationProfilePlugin

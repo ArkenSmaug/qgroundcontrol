@@ -1,0 +1,87 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 149,
+                            "functionName": "actualMap",
+                            "line": 36,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 36,
+                            "durationMicroseconds": 31,
+                            "functionName": "_createdPolygons",
+                            "line": 39,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 19,
+                            "durationMicroseconds": 152,
+                            "functionName": "onMapChanged",
+                            "line": 62,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 26,
+                            "durationMicroseconds": 175,
+                            "functionName": "on_KmlLoadedChanged",
+                            "line": 68,
+                            "message": "Cannot generate efficient code for LoadClosure"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 193,
+                            "functionName": "_loadKMLFile",
+                            "line": 76,
+                            "message": "Cannot retrieve a non-object type by ID: _parser"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 6018,
+                            "functionName": "_createPolygons",
+                            "line": 120,
+                            "message": "Cannot retrieve a non-object type by ID: _parser"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 18,
+                            "durationMicroseconds": 58,
+                            "functionName": "running",
+                            "line": 45,
+                            "message": "Cannot access value for name _kmlLoaded"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 68,
+                            "functionName": "onTriggered",
+                            "line": 46,
+                            "message": "Cannot access value for name actualMap"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 238,
+                            "functionName": "onCompleted",
+                            "line": 53,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "/qgc/src/KMLMapLayerPlugin/qml/KMLMapLayerVisuals.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.KMLMapLayerPlugin(KMLMapLayerPluginModule)"
+        }
+    ]
+}

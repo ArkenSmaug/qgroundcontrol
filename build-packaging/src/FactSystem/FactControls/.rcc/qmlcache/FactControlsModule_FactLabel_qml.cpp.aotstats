@@ -1,0 +1,23 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 11,
+                            "durationMicroseconds": 75,
+                            "functionName": "text",
+                            "line": 13,
+                            "message": "Cannot access value for name fact"
+                        }
+                    ],
+                    "filePath": "/qgc/src/FactSystem/FactControls/FactLabel.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.FactControls(FactControlsModule)"
+        }
+    ]
+}

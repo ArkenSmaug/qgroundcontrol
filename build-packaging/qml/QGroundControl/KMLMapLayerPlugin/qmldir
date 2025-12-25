@@ -1,0 +1,6 @@
+module QGroundControl.KMLMapLayerPlugin
+typeinfo KMLMapLayerPluginModule.qmltypes
+prefer :/qml/QGroundControl/KMLMapLayerPlugin/
+KMLMapLayerVisuals 1.0 qml/KMLMapLayerVisuals.qml
+KMLMapPolygon 1.0 qml/KMLMapPolygon.qml
+

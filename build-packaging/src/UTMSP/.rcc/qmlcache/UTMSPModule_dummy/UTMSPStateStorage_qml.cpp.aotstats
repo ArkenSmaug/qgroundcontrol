@@ -1,0 +1,15 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                    ],
+                    "filePath": "/qgc/src/UTMSP/dummy/UTMSPStateStorage.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.UTMSP(UTMSPModule)"
+        }
+    ]
+}

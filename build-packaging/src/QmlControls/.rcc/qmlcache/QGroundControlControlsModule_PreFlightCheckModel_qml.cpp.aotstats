@@ -1,0 +1,39 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 271,
+                            "functionName": "reset",
+                            "line": 17,
+                            "message": "Type call to method get, returning QObject does not have a property reset for calling"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 163,
+                            "functionName": "isPassed",
+                            "line": 30,
+                            "message": "Cannot load property passed from call to method get, returning QObject."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 50,
+                            "functionName": "onCompleted",
+                            "line": 40,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "/qgc/src/QmlControls/PreFlightCheckModel.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Controls(QGroundControlControlsModule)"
+        }
+    ]
+}

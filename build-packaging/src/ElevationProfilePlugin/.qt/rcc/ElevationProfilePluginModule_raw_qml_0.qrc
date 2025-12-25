@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qml/QGroundControl/ElevationProfilePlugin/">
+    <file alias="ElevationProfileLineSeries.qml">/qgc/src/ElevationProfilePlugin/ElevationProfileLineSeries.qml</file>
+  </qresource>
+</RCC>
+

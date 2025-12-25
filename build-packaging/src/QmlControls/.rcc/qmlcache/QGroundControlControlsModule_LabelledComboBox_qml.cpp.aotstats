@@ -1,0 +1,55 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 73,
+                            "functionName": "comboBox",
+                            "line": 23,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 14,
+                            "durationMicroseconds": 2374,
+                            "functionName": "spacing",
+                            "line": 26,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 67,
+                            "functionName": "onActivated",
+                            "line": 39,
+                            "message": "Type (component in /qgc/src/QmlControls/LabelledComboBox.qml)::parent with type QQuickItem does not have a property activated for calling"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 26,
+                            "functionName": "onActivated",
+                            "line": 39,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 17,
+                            "functionName": "preferredWidth",
+                            "line": 37,
+                            "message": "Cannot access value for name comboBoxPreferredWidth"
+                        }
+                    ],
+                    "filePath": "/qgc/src/QmlControls/LabelledComboBox.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Controls(QGroundControlControlsModule)"
+        }
+    ]
+}

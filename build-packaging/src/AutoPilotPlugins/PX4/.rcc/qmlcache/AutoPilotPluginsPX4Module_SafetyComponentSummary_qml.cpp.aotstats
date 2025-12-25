@@ -1,0 +1,183 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "returnAltFact",
+                            "line": 15,
+                            "message": "Cannot resolve property type Fact for binding on returnAltFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "_descendAltFact",
+                            "line": 16,
+                            "message": "Cannot resolve property type Fact for binding on _descendAltFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "landDelayFact",
+                            "line": 17,
+                            "message": "Cannot resolve property type Fact for binding on landDelayFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "commRCLossFact",
+                            "line": 18,
+                            "message": "Cannot resolve property type Fact for binding on commRCLossFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "lowBattAction",
+                            "line": 19,
+                            "message": "Cannot resolve property type Fact for binding on lowBattAction."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "rcLossAction",
+                            "line": 20,
+                            "message": "Cannot resolve property type Fact for binding on rcLossAction."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "dataLossAction",
+                            "line": 21,
+                            "message": "Cannot resolve property type Fact for binding on dataLossAction."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 0,
+                            "functionName": "_rtlLandDelayFact",
+                            "line": 22,
+                            "message": "Cannot resolve property type Fact for binding on _rtlLandDelayFact."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 24,
+                            "functionName": "_rtlLandDelayValue",
+                            "line": 23,
+                            "message": "Cannot access value for name _rtlLandDelayFact"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 52,
+                            "functionName": "fill",
+                            "line": 11,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 33,
+                            "functionName": "fill",
+                            "line": 26,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 39,
+                            "functionName": "valueText",
+                            "line": 30,
+                            "message": "Cannot access value for name lowBattAction"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 27,
+                            "functionName": "valueText",
+                            "line": 35,
+                            "message": "Cannot access value for name rcLossAction"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 47,
+                            "functionName": "valueText",
+                            "line": 40,
+                            "message": "Cannot access value for name commRCLossFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 33,
+                            "functionName": "valueText",
+                            "line": 45,
+                            "message": "Cannot access value for name dataLossAction"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 50,
+                            "functionName": "valueText",
+                            "line": 50,
+                            "message": "Cannot access value for name returnAltFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 59,
+                            "functionName": "valueText",
+                            "line": 55,
+                            "message": "Cannot access value for name _rtlLandDelayValue"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 36,
+                            "functionName": "valueText",
+                            "line": 65,
+                            "message": "Cannot access value for name _descendAltFact"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 13,
+                            "functionName": "visible",
+                            "line": 66,
+                            "message": "Cannot access value for name _rtlLandDelayValue"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 31,
+                            "functionName": "valueText",
+                            "line": 71,
+                            "message": "Cannot access value for name _rtlLandDelayValue"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 12,
+                            "functionName": "visible",
+                            "line": 72,
+                            "message": "Cannot access value for name _rtlLandDelayValue"
+                        }
+                    ],
+                    "filePath": "/qgc/src/AutoPilotPlugins/PX4/SafetyComponentSummary.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.AutoPilotPlugins.PX4(AutoPilotPluginsPX4Module)"
+        }
+    ]
+}

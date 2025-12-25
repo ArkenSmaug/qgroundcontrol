@@ -1,0 +1,231 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 50,
+                            "functionName": "_missionController",
+                            "line": 21,
+                            "message": "Cannot load property missionController from (component in /qgc/src/Viewer3D/Viewer3DQml/Models3D/Viewer3DVehicleItems.qml)::_planMasterController with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 127,
+                            "functionName": "_viewer3DSetting",
+                            "line": 22,
+                            "message": "Cannot access value for name QGroundControl"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 49,
+                            "durationMicroseconds": 11,
+                            "functionName": "_altitudeBias",
+                            "line": 23,
+                            "message": "Cannot load property altitudeBias from (component in /qgc/src/Viewer3D/Viewer3DQml/Models3D/Viewer3DVehicleItems.qml)::_viewer3DSetting with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "isItemAcceptable",
+                            "line": 27,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "isLaunchItem",
+                            "line": 38,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "isReturnToLaunchItem",
+                            "line": 42,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "getItemName",
+                            "line": 47,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 2603,
+                            "functionName": "addMissionItemsToListModel",
+                            "line": 71,
+                            "message": "Cannot retrieve a non-object type by ID: goe2Enu"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 3301,
+                            "functionName": "addSegmentToMissionPathModel",
+                            "line": 107,
+                            "message": "Cannot retrieve a non-object type by ID: goe2Enu"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 0,
+                            "functionName": "gpsRef",
+                            "line": 158,
+                            "message": "Could not find property \"gpsRef\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 18,
+                            "durationMicroseconds": 23,
+                            "functionName": "vehicle",
+                            "line": 171,
+                            "message": "Cannot access value for name _vehicle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 157,
+                            "functionName": "modelScale",
+                            "line": 172,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method vector3d, returning QVariant -> QVector3D stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 23,
+                            "durationMicroseconds": 15,
+                            "functionName": "altitudeBias",
+                            "line": 173,
+                            "message": "Cannot access value for name _altitudeBias"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 15,
+                            "functionName": "gpsRef",
+                            "line": 174,
+                            "message": "Cannot access value for name _backendQml"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 16,
+                            "durationMicroseconds": 37,
+                            "functionName": "model",
+                            "line": 179,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 26,
+                            "durationMicroseconds": 13,
+                            "functionName": "missionItem",
+                            "line": 183,
+                            "message": "Cannot access value for name model"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 27,
+                            "durationMicroseconds": 11,
+                            "functionName": "altitudeBias",
+                            "line": 184,
+                            "message": "Cannot access value for name _altitudeBias"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 16,
+                            "durationMicroseconds": 31,
+                            "functionName": "model",
+                            "line": 190,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 18,
+                            "durationMicroseconds": 87,
+                            "functionName": "p_1",
+                            "line": 193,
+                            "message": "Cannot access value for name model"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 18,
+                            "durationMicroseconds": 69,
+                            "functionName": "p_2",
+                            "line": 194,
+                            "message": "Cannot access value for name model"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 20,
+                            "durationMicroseconds": 13,
+                            "functionName": "color",
+                            "line": 196,
+                            "message": "Cannot access value for name model"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 11,
+                            "functionName": "target",
+                            "line": 201,
+                            "message": "Cannot access value for name _missionController"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 31,
+                            "durationMicroseconds": 0,
+                            "functionName": "onVisualItemsChanged",
+                            "line": 202,
+                            "message": "Could not find signal \"visualItemsChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 11,
+                            "functionName": "target",
+                            "line": 210,
+                            "message": "Cannot access value for name _backendQml"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 26,
+                            "durationMicroseconds": 0,
+                            "functionName": "onGpsRefChanged",
+                            "line": 211,
+                            "message": "Could not find signal \"gpsRefChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 12,
+                            "functionName": "target",
+                            "line": 219,
+                            "message": "Cannot access value for name _vehicle"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "onHomePositionChanged",
+                            "line": 220,
+                            "message": "Could not find signal \"homePositionChanged\"."
+                        }
+                    ],
+                    "filePath": "/qgc/src/Viewer3D/Viewer3DQml/Models3D/Viewer3DVehicleItems.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Viewer3D(Viewer3DModule)"
+        }
+    ]
+}

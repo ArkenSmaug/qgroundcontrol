@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="/qml/QGroundControl/FirstRunPromptDialogs/">
+    <file alias="OfflineVehicleFirstRunPrompt.qml">/qgc/src/UI/FirstRunPromptDialogs/OfflineVehicleFirstRunPrompt.qml</file>
+    <file alias="UnitsFirstRunPrompt.qml">/qgc/src/UI/FirstRunPromptDialogs/UnitsFirstRunPrompt.qml</file>
+  </qresource>
+</RCC>
+

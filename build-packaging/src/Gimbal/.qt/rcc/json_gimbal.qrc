@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/json/Vehicle">
+    <file alias="GimbalFact.json">/qgc/src/Gimbal/GimbalFact.json</file>
+  </qresource>
+</RCC>
+

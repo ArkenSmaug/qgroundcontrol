@@ -1,0 +1,103 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 29,
+                            "durationMicroseconds": 3911,
+                            "functionName": "_enabled",
+                            "line": 21,
+                            "message": "Cannot load property fakeMobile from ScreenTools."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 5,
+                            "durationMicroseconds": 337,
+                            "functionName": "_setDefaultDesktopWindowSize",
+                            "line": 34,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 391,
+                            "functionName": "saveSettings",
+                            "line": 78,
+                            "message": "Cannot access value for name ApplicationWindow"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 28,
+                            "durationMicroseconds": 496,
+                            "functionName": "onCompleted",
+                            "line": 39,
+                            "message": "Cannot load property fakeMobile from ScreenTools."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 41,
+                            "durationMicroseconds": 20,
+                            "functionName": "target",
+                            "line": 63,
+                            "message": "Cannot access value for name window"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 36,
+                            "functionName": "onXChanged",
+                            "line": 64,
+                            "message": "Cannot access value for name _enabled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 29,
+                            "functionName": "onYChanged",
+                            "line": 65,
+                            "message": "Cannot access value for name _enabled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 25,
+                            "functionName": "onWidthChanged",
+                            "line": 66,
+                            "message": "Cannot access value for name _enabled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 24,
+                            "functionName": "onHeightChanged",
+                            "line": 67,
+                            "message": "Cannot access value for name _enabled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 26,
+                            "functionName": "onVisibilityChanged",
+                            "line": 68,
+                            "message": "Cannot access value for name _enabled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 40,
+                            "functionName": "onTriggered",
+                            "line": 75,
+                            "message": "method saveSettings cannot be resolved."
+                        }
+                    ],
+                    "filePath": "/qgc/src/QmlControls/MainWindowSavedState.qml"
+                }
+            ],
+            "moduleId": "QGroundControl.Controls(QGroundControlControlsModule)"
+        }
+    ]
+}

@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qml/QGroundControl/Toolbar">/qgc/build-packaging/qml/QGroundControl/Toolbar</file>
+
+  </qresource>
+</RCC>

@@ -1,0 +1,7 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The patch step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+command (connected)=/usr/local/bin/cmake;-Dcan_fetch=YES;-P;/qgc/build-packaging/_deps/xz-embedded-subbuild/xz-embedded-populate-prefix/tmp/xz-embedded-populate-gitupdate.cmake
+command (disconnected)=/usr/local/bin/cmake;-Dcan_fetch=NO;-P;/qgc/build-packaging/_deps/xz-embedded-subbuild/xz-embedded-populate-prefix/tmp/xz-embedded-populate-gitupdate.cmake
+work_dir=/qgc/build-packaging/cpm_modules/xz-embedded/89e65918af62198be203b1131c88f91ffdee79cf

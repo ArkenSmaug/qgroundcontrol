@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qml/QGroundControl/VehicleSetup">/qgc/build-packaging/qml/QGroundControl/VehicleSetup</file>
+
+  </qresource>
+</RCC>

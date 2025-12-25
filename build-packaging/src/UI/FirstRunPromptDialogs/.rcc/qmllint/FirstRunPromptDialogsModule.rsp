@@ -1,0 +1,13 @@
+--bare
+-I
+/qgc/build-packaging/qml
+-I
+/qgc/build-packaging/qml
+-I
+/qt/6.10.1/gcc_64/qml
+--resource
+/qgc/build-packaging/src/UI/FirstRunPromptDialogs/.qt/rcc/qmake_QGroundControl_FirstRunPromptDialogs.qrc
+--resource
+/qgc/build-packaging/src/UI/FirstRunPromptDialogs/.qt/rcc/FirstRunPromptDialogsModule_raw_qml_0.qrc
+/qgc/src/UI/FirstRunPromptDialogs/OfflineVehicleFirstRunPrompt.qml
+/qgc/src/UI/FirstRunPromptDialogs/UnitsFirstRunPrompt.qml

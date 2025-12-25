@@ -1,0 +1,5 @@
+[General]
+buildDir="/qgc/build-packaging/qml"
+no-cmake-calls=false
+docDir=/qt/Docs/Qt-6.10.1
+importPaths="/qt/6.10.1/gcc_64/qml"
